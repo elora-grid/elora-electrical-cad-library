@@ -1,0 +1,2766 @@
+{
+  "schemaVersion": 1,
+  "category": "breakers",
+  "page": 75,
+  "entries": [
+    {
+      "id": "schneider-electric-article-c10n3ma013",
+      "name": "C10N3MA013 — Circuit breaker, ComPacT NSX100N, 50kA/415VAC, 3 poles, MA trip unit 12.5A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c10n3ma013",
+      "recordPath": "equipment/schneider-electric-article-c10n3ma013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c10n3ma013.json"
+    },
+    {
+      "id": "schneider-electric-article-c10n3ma025",
+      "name": "C10N3MA025 — ComPacT NSX - Disjoncteur NSX100N - MA 25A - 3P3D - 50kA - montage fixe",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c10n3ma025",
+      "recordPath": "equipment/schneider-electric-article-c10n3ma025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c10n3ma025.json"
+    },
+    {
+      "id": "schneider-electric-article-c10n3ma050",
+      "name": "circuit breaker;Compact NSX;trip unit;3 poles;50 A;415 VAC;C10N3MA050",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c10n3ma050",
+      "recordPath": "equipment/schneider-electric-article-c10n3ma050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c10n3ma050.json"
+    },
+    {
+      "id": "schneider-electric-article-c10b3tm040",
+      "name": "C10B3TM040 — Circuit breaker ComPacT NSX100B, 25kA at 415VAC, TMD trip unit 40A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c10b3tm040",
+      "recordPath": "equipment/schneider-electric-article-c10b3tm040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c10b3tm040.json"
+    },
+    {
+      "id": "schneider-electric-article-c10f3tm016",
+      "name": "C10F3TM016 — Circuit breaker, ComPacT NSX100F, 36kA/415VAC, 3 poles, TMD trip unit 16A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c10f3tm016",
+      "recordPath": "equipment/schneider-electric-article-c10f3tm016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c10f3tm016.json"
+    },
+    {
+      "id": "schneider-electric-article-c10f3tm080",
+      "name": "C10F3TM080 — Wyłącznik, ComPacT NSX, NSX100F, TM80D, 3P, 36kA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c10f3tm080",
+      "recordPath": "equipment/schneider-electric-article-c10f3tm080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c10f3tm080.json"
+    },
+    {
+      "id": "schneider-electric-article-c10b42d100",
+      "name": "C10B42D100 — Kompaktleistungsschalter ComPacT NSX100B mit Micrologic 2.2 4P4D 100A, 25kA/415V AC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c10b42d100",
+      "recordPath": "equipment/schneider-electric-article-c10b42d100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c10b42d100.json"
+    },
+    {
+      "id": "schneider-electric-article-c16f3ma150",
+      "name": "C16F3MA150 — ComPacT NSX - Disjoncteur NSX160F - MA 150A - 3P3D - 36kA - montage fixe",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16f3ma150",
+      "recordPath": "equipment/schneider-electric-article-c16f3ma150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16f3ma150.json"
+    },
+    {
+      "id": "schneider-electric-article-c16h3ma150",
+      "name": "C16H3MA150 — Circuit breaker, ComPacT NSX160H, 70kA/415VAC, 3 poles, MA trip unit 150A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16h3ma150",
+      "recordPath": "equipment/schneider-electric-article-c16h3ma150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16h3ma150.json"
+    },
+    {
+      "id": "schneider-electric-article-c16n3ma100",
+      "name": "C16N3MA100 — Interruptor automatico ComPacT NSX160N 50kA AC 3P3R 100A MA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16n3ma100",
+      "recordPath": "equipment/schneider-electric-article-c16n3ma100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16n3ma100.json"
+    },
+    {
+      "id": "schneider-electric-article-c16n3ma150",
+      "name": "C16N3MA150 — Circuit breaker, ComPacT NSX160N, 50kA/415VAC, 3 poles, MA trip unit 150A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16n3ma150",
+      "recordPath": "equipment/schneider-electric-article-c16n3ma150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16n3ma150.json"
+    },
+    {
+      "id": "schneider-electric-article-c25f3ma150",
+      "name": "C25F3MA150 — ComPacT NSX250F - Disjoncteur - MA 150A - 3P3D - 36kA - montage fixe",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c25f3ma150",
+      "recordPath": "equipment/schneider-electric-article-c25f3ma150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c25f3ma150.json"
+    },
+    {
+      "id": "schneider-electric-article-c25f3ma220",
+      "name": "C25F3MA220 — Circuit breaker ComPacT NSX250F, 36kA at 415VAC, MA trip unit 220A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c25f3ma220",
+      "recordPath": "equipment/schneider-electric-article-c25f3ma220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c25f3ma220.json"
+    },
+    {
+      "id": "schneider-electric-article-c25h3ma220",
+      "name": "C25H3MA220 — Circuit breaker ComPacT NSX250H, 70kA at 415VAC, MA trip unit 220A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c25h3ma220",
+      "recordPath": "equipment/schneider-electric-article-c25h3ma220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c25h3ma220.json"
+    },
+    {
+      "id": "schneider-electric-article-c25n3ma220",
+      "name": "C25N3MA220 — Circuit breaker, ComPacT NSX250N, 50kA/415VAC, 3 poles, MA trip unit 220A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c25n3ma220",
+      "recordPath": "equipment/schneider-electric-article-c25n3ma220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c25n3ma220.json"
+    },
+    {
+      "id": "schneider-electric-article-c25v3ma220",
+      "name": "C25V3MA220 — circuit breaker ComPacT NSX250HB1, 75 kA at 690 VAC, MA trip unit 220 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c25v3ma220",
+      "recordPath": "equipment/schneider-electric-article-c25v3ma220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c25v3ma220.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429807",
+      "name": "LV429807 — circuit breaker Compact NSX100N - Micrologic 2.2 - 40 A - 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429807",
+      "recordPath": "equipment/schneider-electric-article-lv429807.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429807.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431886",
+      "name": "LV431886 — circuit breaker Compact NSX250N - Micrologic 5.2 A - 160 A - 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431886",
+      "recordPath": "equipment/schneider-electric-article-lv431886.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431886.json"
+    },
+    {
+      "id": "schneider-electric-article-c10v45e100",
+      "name": "C10V45E100 — Interruptor Automático ComPacT NSX100HB1 MicroLogic 5.2 E 100 A 4P4D",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c10v45e100",
+      "recordPath": "equipment/schneider-electric-article-c10v45e100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c10v45e100.json"
+    },
+    {
+      "id": "schneider-electric-article-c10w45e100",
+      "name": "C10W45E100 — circuit breaker ComPacT NSX100HB2, 100 kA at 690 VAC, MicroLogic 5.2 E trip unit 100 A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c10w45e100",
+      "recordPath": "equipment/schneider-electric-article-c10w45e100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c10w45e100.json"
+    },
+    {
+      "id": "schneider-electric-article-c25b42d250",
+      "name": "circuit breaker;Compact NSX;Micrologic 2.2;4 poles;250 A;415 VAC;C25B42D250",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c25b42d250",
+      "recordPath": "equipment/schneider-electric-article-c25b42d250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c25b42d250.json"
+    },
+    {
+      "id": "schneider-electric-article-c25h42d250",
+      "name": "C25H42D250 — Circuit breaker, ComPacT NSX250H, 70kA/415VAC, 4 poles, MicroLogic 2.2 trip unit 250A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c25h42d250",
+      "recordPath": "equipment/schneider-electric-article-c25h42d250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c25h42d250.json"
+    },
+    {
+      "id": "schneider-electric-article-c25r42d250",
+      "name": "C25R42D250 — Circuit breaker, ComPacT NSX250R, 200kA/415VAC, 4 poles, MicroLogic 2.2 trip unit 250A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c25r42d250",
+      "recordPath": "equipment/schneider-electric-article-c25r42d250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c25r42d250.json"
+    },
+    {
+      "id": "schneider-electric-article-c16b3",
+      "name": "C16B3 — Circuit breaker basic frame, ComPacT NSX160B, 25kA/415VAC, 3 poles, 160A frame rating, without trip unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16b3",
+      "recordPath": "equipment/schneider-electric-article-c16b3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16b3.json"
+    },
+    {
+      "id": "schneider-electric-article-c16b4",
+      "name": "C16B4 — Circuit breaker basic frame, ComPacT NSX160B, 25kA/415VAC, 4 poles, 160A frame rating, without trip unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16b4",
+      "recordPath": "equipment/schneider-electric-article-c16b4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16b4.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429770",
+      "name": "LV429770 — Compact NSX100F - disjoncteur + déclencheur élect. micrologic 2.2 - 100A - 3P3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429770",
+      "recordPath": "equipment/schneider-electric-article-lv429770.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429770.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429790",
+      "name": "LV429790 — circuit breaker ComPact NSX100H, 70 kA at 415 VAC, MicroLogic 2.2 trip unit 100 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429790",
+      "recordPath": "equipment/schneider-electric-article-lv429790.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429790.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431870",
+      "name": "LV431870 — circuit breaker ComPact NSX250N, 50 kA at 415 VAC, MicroLogic 2.2 trip unit 250 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431870",
+      "recordPath": "equipment/schneider-electric-article-lv431870.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431870.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429880",
+      "name": "LV429880 — Circuit breaker, ComPact NSX100F, 36kA/415VAC, MicroLogic 5.2A trip unit 100A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429880",
+      "recordPath": "equipment/schneider-electric-article-lv429880.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429880.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433281",
+      "name": "LV433281 — Circuit breaker, ComPact NSX100R, 200kA/415VAC, MicroLogic 6.2E trip unit 40A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433281",
+      "recordPath": "equipment/schneider-electric-article-lv433281.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433281.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433283",
+      "name": "LV433283 — Circuit breaker, ComPact NSX100R, 200kA/415VAC, MicroLogic 6.2E trip unit 100A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433283",
+      "recordPath": "equipment/schneider-electric-article-lv433283.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433283.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433285",
+      "name": "LV433285 — circuit breaker Compact NSX100R - Micrologic 6.2 E-M - 25 A - 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433285",
+      "recordPath": "equipment/schneider-electric-article-lv433285.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433285.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433345",
+      "name": "LV433345 — Circuit breaker, ComPact NSX100HB2, 100kA/690VAC, MicroLogic 6.2E-M trip unit 25A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433345",
+      "recordPath": "equipment/schneider-electric-article-lv433345.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433345.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430794",
+      "name": "LV430794 — Circuit breaker, ComPact NSX160H, 70kA/415VAC, MicroLogic 5.2A trip unit 160A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430794",
+      "recordPath": "equipment/schneider-electric-article-lv430794.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430794.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430880",
+      "name": "LV430880 — circuit breaker Compact NSX160F, 36 kA at 415 VAC, Micrologic 5.2 A trip unit 160 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430880",
+      "recordPath": "equipment/schneider-electric-article-lv430880.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430880.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848394",
+      "name": "LV848394 — Chassis for Masterpact MTZ2 25 H1/H2/H3/HA/HF - 2500 A - 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848394",
+      "recordPath": "equipment/schneider-electric-article-lv848394.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848394.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848404",
+      "name": "LV848404 — Chassis for Masterpact MTZ2 08-16 N1/NA/H1/HA - 1600 A - 4P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848404",
+      "recordPath": "equipment/schneider-electric-article-lv848404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848404.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848406",
+      "name": "LV848406 — Chassis for Masterpact MTZ2 25 H1/H2/H3/HA/HF - 2500 A - 4P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848406",
+      "recordPath": "equipment/schneider-electric-article-lv848406.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848406.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848408",
+      "name": "LV848408 — Chassis for Masterpact MTZ2 40 H1/H2/H3/HA/HF - 4000 A - 4P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848408",
+      "recordPath": "equipment/schneider-electric-article-lv848408.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848408.json"
+    },
+    {
+      "id": "schneider-electric-article-s33682",
+      "name": "S33682 — Circuit breaker accessory, PowerPacT B/H/J/L/M/P/R, time delay module, 200V to 240V AC/DC, adjustable",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-s33682",
+      "recordPath": "equipment/schneider-electric-article-s33682.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-s33682.json"
+    },
+    {
+      "id": "schneider-electric-article-lv833768sp",
+      "name": "LV833768SP — 3 interphase barriers - for rear connection chassis - MTZ1 - 3P/4P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv833768sp",
+      "recordPath": "equipment/schneider-electric-article-lv833768sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv833768sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv833170sp",
+      "name": "LV833170SP — Chassis position contact, MasterPact MTZ1/MTZ2/MTZ3 drawout, CE/CD/CT position, standard, 6A/240VAC, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv833170sp",
+      "recordPath": "equipment/schneider-electric-article-lv833170sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv833170sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848478sp",
+      "name": "LV848478SP — Chassis position contact, MasterPact MTZ2/MTZ3 drawout, CE/CD/CT position, low level, 3A/240VAC, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848478sp",
+      "recordPath": "equipment/schneider-electric-article-lv848478sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848478sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848560sp",
+      "name": "LV848560SP — Actuator for carriage switches, MasterPact MTZ2/MTZ3 drawout, CE/CD/CT position contacts, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848560sp",
+      "recordPath": "equipment/schneider-electric-article-lv848560sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848560sp.json"
+    },
+    {
+      "id": "schneider-electric-article-47081",
+      "name": "47081 — Ready to close contact (PF), MasterPact NT/NW, 1 changeover contact, low level, 3A/240VAC, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-47081",
+      "recordPath": "equipment/schneider-electric-article-47081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-47081.json"
+    },
+    {
+      "id": "schneider-electric-article-47342",
+      "name": "47342 — Ready to close contact (PF), MasterPact NT/NW fixed, 1 changeover contact, standard, 5A/240VAC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-47342",
+      "recordPath": "equipment/schneider-electric-article-47342.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-47342.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847092sp",
+      "name": "LV847092SP — Spring charging handle, MasterPact MTZ1, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847092sp",
+      "recordPath": "equipment/schneider-electric-article-lv847092sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847092sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847390",
+      "name": "LV847390 — Electric motor MCH, MasterPact MTZ1 fixed, remote operation, 24/30VDC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847390",
+      "recordPath": "equipment/schneider-electric-article-lv847390.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847390.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847391",
+      "name": "LV847391 — Electric motor MCH, MasterPact MTZ1 fixed, remote operation, 48/60VDC, 48VAC 50/60Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847391",
+      "recordPath": "equipment/schneider-electric-article-lv847391.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847391.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847392",
+      "name": "LV847392 — Masterpact MTZ1 - motoréducteur MCH - 100/130Vcc - fixe",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847392",
+      "recordPath": "equipment/schneider-electric-article-lv847392.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847392.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847398",
+      "name": "LV847398 — Electric motor MCH, MasterPact MTZ1 fixed, remote operation, 277/415VAC 50/60Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847398",
+      "recordPath": "equipment/schneider-electric-article-lv847398.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847398.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847400",
+      "name": "LV847400 — Electric motor MCH, MasterPact MTZ1 fixed, remote operation, 440/480VAC 50/60Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847400",
+      "recordPath": "equipment/schneider-electric-article-lv847400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847400.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847470",
+      "name": "LV847470 — Electric motor MCH, MasterPact MTZ1 drawout, remote operation, 440/480VAC 50/60Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847470",
+      "recordPath": "equipment/schneider-electric-article-lv847470.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847470.json"
+    },
+    {
+      "id": "schneider-electric-article-lv839201",
+      "name": "LV839201 — Circuit breaker, MasterPacT MTZ2, ANSI, max 1600A rated, 3 pole, drawout mount, L1F breaking cap, 635VAC, w/ ArcBlok",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv839201",
+      "recordPath": "equipment/schneider-electric-article-lv839201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv839201.json"
+    },
+    {
+      "id": "schneider-electric-article-lv833171sp",
+      "name": "LV833171SP — Chassis position contact, MasterPact MTZ1/MTZ2/MTZ3 drawout, CE/CD/CT position, low level, 3A/240VAC, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv833171sp",
+      "recordPath": "equipment/schneider-electric-article-lv833171sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv833171sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv833172sp",
+      "name": "LV833172SP — Door interlock, MasterPact MTZ1 drawout, right or left hand side of chassis (VPECD/VEPCG)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv833172sp",
+      "recordPath": "equipment/schneider-electric-article-lv833172sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv833172sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv833897",
+      "name": "LV833897 — Pushbutton locking device, MasterPact MTZ1 fixed/drawout, by padlocks",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv833897",
+      "recordPath": "equipment/schneider-electric-article-lv833897.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv833897.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847517sp",
+      "name": "LV847517SP — Locking device, MasterPact MTZ1 fixed/drawout, OFF position locking, kirk adaptation kit without keylock, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847517sp",
+      "recordPath": "equipment/schneider-electric-article-lv847517sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847517sp.json"
+    },
+    {
+      "id": "schneider-electric-article-c63n34v570",
+      "name": "C63N34V570 — ComPacT NSX630N, MicroLogic 4.3 Vigi, 570 A, 3 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c63n34v570",
+      "recordPath": "equipment/schneider-electric-article-c63n34v570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c63n34v570.json"
+    },
+    {
+      "id": "schneider-electric-article-c63n37e570",
+      "name": "C63N37E570 — ComPacT NSX630N, MicroLogic 7.3 E Vigi, 570 A, 3 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c63n37e570",
+      "recordPath": "equipment/schneider-electric-article-c63n37e570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c63n37e570.json"
+    },
+    {
+      "id": "schneider-electric-article-c63f3tm500d",
+      "name": "C63F3TM500D — Circuit breaker, ComPacT NSX630F DC, 36kA/750VDC, 3 poles, TM-DC trip unit 500A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c63f3tm500d",
+      "recordPath": "equipment/schneider-electric-article-c63f3tm500d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c63f3tm500d.json"
+    },
+    {
+      "id": "schneider-electric-article-c63f3tm600d",
+      "name": "C63F3TM600D — Circuit breaker, ComPacT NSX630F DC, 36kA/750VDC, 3 poles, TM-DC trip unit 600A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c63f3tm600d",
+      "recordPath": "equipment/schneider-electric-article-c63f3tm600d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c63f3tm600d.json"
+    },
+    {
+      "id": "schneider-electric-article-c63f4tm500d",
+      "name": "C63F4TM500D — circuit breaker ComPacT NSX500F DC, 36 kA at 750 VDC, TM-DC trip unit, 500 A rating, 4 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c63f4tm500d",
+      "recordPath": "equipment/schneider-electric-article-c63f4tm500d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c63f4tm500d.json"
+    },
+    {
+      "id": "schneider-electric-article-c63f4tm600d",
+      "name": "C63F4TM600D — Kompaktleistungsschalter ComPacT NSX630F mit TM-DC 600A 4P 36kA/750 VDC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c63f4tm600d",
+      "recordPath": "equipment/schneider-electric-article-c63f4tm600d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c63f4tm600d.json"
+    },
+    {
+      "id": "schneider-electric-article-c40f47e400",
+      "name": "C40F47E400 — Circuit breaker, ComPacT NSX400F, 36kA/415VAC, 4 poles, MicroLogic Vigi 7.3E trip unit 400A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40f47e400",
+      "recordPath": "equipment/schneider-electric-article-c40f47e400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40f47e400.json"
+    },
+    {
+      "id": "schneider-electric-article-c40h42d250",
+      "name": "C40H42D250 — ComPacT NSX400H, 70kA/415VAC, 4P, MicroLogic 2.3, 250A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40h42d250",
+      "recordPath": "equipment/schneider-electric-article-c40h42d250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40h42d250.json"
+    },
+    {
+      "id": "schneider-electric-article-c40h44v400",
+      "name": "C40H44V400 — Circuit breaker, ComPacT NSX400H, 70kA/415VAC, 4 poles, MicroLogic Vigi 4.3 trip unit 400A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40h44v400",
+      "recordPath": "equipment/schneider-electric-article-c40h44v400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40h44v400.json"
+    },
+    {
+      "id": "schneider-electric-article-c40h47e400",
+      "name": "C40H47E400 — Circuit breaker ComPacT NSX400H, 70kA at 415VAC, MicroLogic 7.3 E Vigi trip unit 400A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40h47e400",
+      "recordPath": "equipment/schneider-electric-article-c40h47e400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40h47e400.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432810",
+      "name": "LV432810 — circuit breaker basic frame, ComPact NSX630L, 150 kA at 415 VAC 50/60 Hz, 630 A, without trip unit, 4 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432810",
+      "recordPath": "equipment/schneider-electric-article-lv432810.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432810.json"
+    },
+    {
+      "id": "schneider-electric-article-c63n44v570",
+      "name": "C63N44V570 — Circuit breaker, ComPacT NSX630N, 50kA/415VAC, 4 poles, MicroLogic Vigi 4.3 trip unit 570A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c63n44v570",
+      "recordPath": "equipment/schneider-electric-article-c63n44v570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c63n44v570.json"
+    },
+    {
+      "id": "schneider-electric-article-c63n47e570",
+      "name": "C63N47E570 — Circuit breaker, ComPacT NSX630N, 50kA/415VAC, 4 poles, MicroLogic Vigi 7.3E trip unit 570A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c63n47e570",
+      "recordPath": "equipment/schneider-electric-article-c63n47e570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c63n47e570.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432413",
+      "name": "LV432413 — Circuit breaker basic frame, ComPact NSX400F, 36kA at 415VAC 50/60 Hz, 400A, without trip unit, 3 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432413",
+      "recordPath": "equipment/schneider-electric-article-lv432413.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432413.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432676",
+      "name": "LV432676 — Circuit breaker, ComPact NSX400F, 36kA/415VAC, MicroLogic 2.3 trip unit 400A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432676",
+      "recordPath": "equipment/schneider-electric-article-lv432676.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432676.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432678",
+      "name": "LV432678 — Circuit breaker, ComPact NSX400F, 36kA/415VAC, MicroLogic 5.3A trip unit 400A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432678",
+      "recordPath": "equipment/schneider-electric-article-lv432678.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432678.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432677",
+      "name": "LV432677 — Circuit breaker, ComPact NSX400F, 36kA/415VAC, MicroLogic 2.3 trip unit 400A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432677",
+      "recordPath": "equipment/schneider-electric-article-lv432677.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432677.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432414",
+      "name": "LV432414 — Circuit breaker basic frame, ComPact NSX400S, 100kA at 415VAC 50/60 Hz, 400A, without trip unit, 3 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432414",
+      "recordPath": "equipment/schneider-electric-article-lv432414.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432414.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432403",
+      "name": "LV432403 — ComPact NSX400N circuit breaker basic frame",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432403",
+      "recordPath": "equipment/schneider-electric-article-lv432403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432403.json"
+    },
+    {
+      "id": "schneider-electric-article-c40s3tm400d",
+      "name": "C40S3TM400D — ComPacT NSX400S DC circuit breaker",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40s3tm400d",
+      "recordPath": "equipment/schneider-electric-article-c40s3tm400d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40s3tm400d.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432405",
+      "name": "LV432405 — ComPact NSX400L circuit breaker basic frame",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432405",
+      "recordPath": "equipment/schneider-electric-article-lv432405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432405.json"
+    },
+    {
+      "id": "schneider-electric-article-c40r35e400",
+      "name": "C40R35E400 — ComPacT NSX400R circuit breaker",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40r35e400",
+      "recordPath": "equipment/schneider-electric-article-c40r35e400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40r35e400.json"
+    },
+    {
+      "id": "schneider-electric-article-c40r36e400",
+      "name": "C40R36E400 — Circuit breaker ComPacT NSX400R, 200kA at 415VAC, MicroLogic 6.3 E trip unit 400A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40r36e400",
+      "recordPath": "equipment/schneider-electric-article-c40r36e400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40r36e400.json"
+    },
+    {
+      "id": "schneider-electric-article-c40v35e400",
+      "name": "C40V35E400 — Circuit breaker, ComPacT NSX400HB1, 75kA/690VAC, 3 poles, MicroLogic 5.3E trip unit 400A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40v35e400",
+      "recordPath": "equipment/schneider-electric-article-c40v35e400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40v35e400.json"
+    },
+    {
+      "id": "schneider-electric-article-c40v36e400",
+      "name": "C40V36E400 — Circuit breaker, ComPacT NSX400HB1, 75kA/690VAC, 3 poles, MicroLogic 6.3E trip unit 400A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40v36e400",
+      "recordPath": "equipment/schneider-electric-article-c40v36e400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40v36e400.json"
+    },
+    {
+      "id": "schneider-electric-article-c63f47e570",
+      "name": "C63F47E570 — Interruptor Automático ComPacT NSX630F 4P4D 570A 7.3E",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c63f47e570",
+      "recordPath": "equipment/schneider-electric-article-c63f47e570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c63f47e570.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432895",
+      "name": "LV432895 — Circuit breaker, ComPact NSX630H, 70kA/415VAC, MicroLogic 2.3 trip unit 630A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432895",
+      "recordPath": "equipment/schneider-electric-article-lv432895.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432895.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433703",
+      "name": "LV433703 — Circuit breaker, ComPact NSX630R, 200kA/415VAC, MicroLogic 2.3M trip unit 500A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433703",
+      "recordPath": "equipment/schneider-electric-article-lv433703.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433703.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433706",
+      "name": "LV433706 — Circuit breaker, ComPact NSX630R, 200kA/415VAC, MicroLogic 6.3E trip unit 630A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433706",
+      "recordPath": "equipment/schneider-electric-article-lv433706.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433706.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433707",
+      "name": "LV433707 — circuit breaker ComPact NSX630R, 200 kA at 415 VAC, MicroLogic 6.3 E trip unit 630 A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433707",
+      "recordPath": "equipment/schneider-electric-article-lv433707.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433707.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433708",
+      "name": "LV433708 — Circuit breaker, ComPact NSX630R, 200kA/415VAC, MicroLogic 6.3E-M trip unit 500A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433708",
+      "recordPath": "equipment/schneider-electric-article-lv433708.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433708.json"
+    },
+    {
+      "id": "schneider-electric-article-c40f31m320",
+      "name": "C40F31M320 — Circuit breaker ComPacT NSX400F, 36kA at 415VAC, MicroLogic 1.3 M trip unit 320A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40f31m320",
+      "recordPath": "equipment/schneider-electric-article-c40f31m320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40f31m320.json"
+    },
+    {
+      "id": "schneider-electric-article-c40f32m320",
+      "name": "C40F32M320 — Circuit breaker, ComPacT NSX400F, 36kA/415VAC, 3 poles, MicroLogic 2.3M trip unit 320A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40f32m320",
+      "recordPath": "equipment/schneider-electric-article-c40f32m320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40f32m320.json"
+    },
+    {
+      "id": "schneider-electric-article-c40r36m320",
+      "name": "C40R36M320 — circuit breaker ComPacT NSX400R, 200 kA at 415 VAC, MicroLogic 6.3 E-M trip unit 320 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40r36m320",
+      "recordPath": "equipment/schneider-electric-article-c40r36m320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40r36m320.json"
+    },
+    {
+      "id": "schneider-electric-article-c63w36m500",
+      "name": "C63W36M500 — ComPacT NSX630HB2 circuit breaker with MicroLogic 6.3 E-M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c63w36m500",
+      "recordPath": "equipment/schneider-electric-article-c63w36m500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c63w36m500.json"
+    },
+    {
+      "id": "schneider-electric-article-a9a26898",
+      "name": "A9A26898 — Auxiliary contact, Acti9 A9A, iOF+SD, 1 NO + 1 NC, 2mA to 100mA, 24VDC, Ti24 connector on bottom",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-a9a26898",
+      "recordPath": "equipment/schneider-electric-article-a9a26898.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-a9a26898.json"
+    },
+    {
+      "id": "schneider-electric-article-33659",
+      "name": "33659 — MX or XF voltage release, 24–30 V DC, 24 V AC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-33659",
+      "recordPath": "equipment/schneider-electric-article-33659.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-33659.json"
+    },
+    {
+      "id": "schneider-electric-article-33660",
+      "name": "33660 — MX shunt release or closing coil, 48–60 V DC/AC, 50/60 Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-33660",
+      "recordPath": "equipment/schneider-electric-article-33660.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-33660.json"
+    },
+    {
+      "id": "schneider-electric-article-33661",
+      "name": "33661 — MX shunt release, ComPact NS630b to NS3200 fixed, MasterPact NT/NW, rated voltage 100/130 VDC, 100/130 VAC 50/60 Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-33661",
+      "recordPath": "equipment/schneider-electric-article-33661.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-33661.json"
+    },
+    {
+      "id": "schneider-electric-article-33662",
+      "name": "33662 — MX shunt release, ComPact NS630b to NS3200 fixed, MasterPact NT/NW, rated voltage 200/250 VDC, 200/250 VAC 50/60 Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-33662",
+      "recordPath": "equipment/schneider-electric-article-33662.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-33662.json"
+    },
+    {
+      "id": "schneider-electric-article-33663",
+      "name": "33663 — voltage release MX or XF - 277 V AC 50/60Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-33663",
+      "recordPath": "equipment/schneider-electric-article-33663.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-33663.json"
+    },
+    {
+      "id": "schneider-electric-article-33664",
+      "name": "33664 — MX shunt release, ComPact NS630b to NS3200 fixed, MasterPact NT/NW, rated voltage 380/480 VAC 50/60 Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-33664",
+      "recordPath": "equipment/schneider-electric-article-33664.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-33664.json"
+    },
+    {
+      "id": "schneider-electric-article-33822",
+      "name": "33822 — MN undervoltage release, ComPact NS630b to NS1600 drawout, MasterPact NT drawout, rated voltage 200/250 VDC, 200/250 VAC 50/60 Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-33822",
+      "recordPath": "equipment/schneider-electric-article-33822.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-33822.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429221",
+      "name": "LV429221 — double L terminal extensions, ComPact NSX 100/160/250, set of 3 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429221",
+      "recordPath": "equipment/schneider-electric-article-lv429221.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429221.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429223",
+      "name": "LV429223 — 45° terminal extensions, ComPact NSX 100/160/250, set of 3 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429223",
+      "recordPath": "equipment/schneider-electric-article-lv429223.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429223.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429266",
+      "name": "LV429266 — plug in base, ComPact NSX100/160/250, front/rear connected, 3 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429266",
+      "recordPath": "equipment/schneider-electric-article-lv429266.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429266.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429267",
+      "name": "LV429267 — Compact NSX , podstawa wtykowa - NSX250 4P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429267",
+      "recordPath": "equipment/schneider-electric-article-lv429267.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429267.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432597",
+      "name": "LV432597 — direct rotary handle, ComPact NSX 400/630, black handle, IP40",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432597",
+      "recordPath": "equipment/schneider-electric-article-lv432597.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432597.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432516",
+      "name": "LV432516 — plug in base, ComPact NSX 400/630, front/rear connected, 3 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432516",
+      "recordPath": "equipment/schneider-electric-article-lv432516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432516.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432606t",
+      "name": "LV432606T — Conversion accessory for direct rotary handle, ComPacT NSX400/630, MCC switchboard control, IP43",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432606t",
+      "recordPath": "equipment/schneider-electric-article-lv432606t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432606t.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432518",
+      "name": "LV432518 — Power connections, ComPacT NSX400/630 plug in kit, set of 2 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432518",
+      "recordPath": "equipment/schneider-electric-article-lv432518.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432518.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432521",
+      "name": "LV432521 — shutters, ComPact NSX400/630, for plug-in base, IP40",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432521",
+      "recordPath": "equipment/schneider-electric-article-lv432521.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432521.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432538",
+      "name": "LV432538 — plug-in kit, Compact NSX 400/630, 3 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432538",
+      "recordPath": "equipment/schneider-electric-article-lv432538.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432538.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432539",
+      "name": "LV432539 — plug-in kit, Compact NSX 400/630, 4 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432539",
+      "recordPath": "equipment/schneider-electric-article-lv432539.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432539.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429338",
+      "name": "LV429338 — Extended rotary handle, EasyPact CVS100/160/250, black handle, shaft length 185mm to 600mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429338",
+      "recordPath": "equipment/schneider-electric-article-lv429338.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429338.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848028",
+      "name": "LV848028 — Circuit breaker Masterpact MTZ2 12N1, 1250 A, 3P fixed, without Micrologic",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848028",
+      "recordPath": "equipment/schneider-electric-article-lv848028.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848028.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848056",
+      "name": "LV848056 — Circuit breaker Masterpact MTZ2 20N1, 2000 A, 3P fixed, without Micrologic",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848056",
+      "recordPath": "equipment/schneider-electric-article-lv848056.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848056.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429286",
+      "name": "LV429286 — Chassis locking kit, ComPacT NSX, keylock not included",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429286",
+      "recordPath": "equipment/schneider-electric-article-lv429286.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429286.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429344",
+      "name": "LV429344 — Schlüsselverriegelungsadapter (ohne Schlüssel) f. Drehantrieb ComPact NSX100-250",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429344",
+      "recordPath": "equipment/schneider-electric-article-lv429344.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429344.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432614t",
+      "name": "LV432614T — mechanical interlocking for toggle, ComPacT NSX 400/630",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432614t",
+      "recordPath": "equipment/schneider-electric-article-lv432614t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432614t.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432621et",
+      "name": "LV432621ET — mechanical interlocking for extended rotary handle, ComPacT NSX 400/630",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432621et",
+      "recordPath": "equipment/schneider-electric-article-lv432621et.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432621et.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432621t",
+      "name": "LV432621T — mechanical interlocking for rotary handle, ComPacT NSX 400/630",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432621t",
+      "recordPath": "equipment/schneider-electric-article-lv432621t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432621t.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434614",
+      "name": "LV434614 — Circuit breaker, ComPact NSX250N, 50kA/415VAC, MicroLogic 7.2E Vigi trip unit 250A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434614",
+      "recordPath": "equipment/schneider-electric-article-lv434614.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434614.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434616",
+      "name": "LV434616 — Circuit breaker, ComPact NSX250N, 50kA/415VAC, MicroLogic 7.2E Vigi trip unit 100A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434616",
+      "recordPath": "equipment/schneider-electric-article-lv434616.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434616.json"
+    },
+    {
+      "id": "schneider-electric-article-c16f2tm160",
+      "name": "C16F2TM160 — Circuit breaker ComPacT NSX160F AC/DC, 18kA at 415VAC, TMD trip unit 160A, 2 poles 2d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16f2tm160",
+      "recordPath": "equipment/schneider-electric-article-c16f2tm160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16f2tm160.json"
+    },
+    {
+      "id": "schneider-electric-article-c16m1tm160",
+      "name": "C16M1TM160 — Circuit breaker ComPacT NSX160M AC/DC, 40kA at 240VAC, TMD trip unit 160A, 1 pole 1d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16m1tm160",
+      "recordPath": "equipment/schneider-electric-article-c16m1tm160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16m1tm160.json"
+    },
+    {
+      "id": "schneider-electric-article-c16m2tm125",
+      "name": "C16M2TM125 — circuit breaker ComPacT NSX160M AC/DC, 25 kA at 415 VAC, TMD trip unit 125 A, 2 poles 2d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16m2tm125",
+      "recordPath": "equipment/schneider-electric-article-c16m2tm125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16m2tm125.json"
+    },
+    {
+      "id": "schneider-electric-article-c16m2tm160",
+      "name": "C16M2TM160 — Circuit breaker, ComPacT NSX160M AC/DC, 25kA/415VAC, 2 poles, TMD trip unit 160A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16m2tm160",
+      "recordPath": "equipment/schneider-electric-article-c16m2tm160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16m2tm160.json"
+    },
+    {
+      "id": "schneider-electric-article-c16n1tm160",
+      "name": "C16N1TM160 — Circuit breaker ComPacT NSX160N AC/DC, 25kA at 240VAC, TMD trip unit 160A, 1 pole 1d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16n1tm160",
+      "recordPath": "equipment/schneider-electric-article-c16n1tm160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16n1tm160.json"
+    },
+    {
+      "id": "schneider-electric-article-c16s2tm160",
+      "name": "C16S2TM160 — NSX160S 70kA AC-DC 2P 160A TMD",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c16s2tm160",
+      "recordPath": "equipment/schneider-electric-article-c16s2tm160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c16s2tm160.json"
+    },
+    {
+      "id": "schneider-electric-article-c25v3tm125",
+      "name": "C25V3TM125 — Circuit breaker, ComPacT NSX250HB1, 75kA/690VAC, 3 poles, TMD trip unit 125A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c25v3tm125",
+      "recordPath": "equipment/schneider-electric-article-c25v3tm125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c25v3tm125.json"
+    },
+    {
+      "id": "schneider-electric-article-c40f42d250",
+      "name": "C40F42D250 — Circuit breaker, ComPacT NSX400F, 36kA/415VAC, 4 poles, MicroLogic 2.3 trip unit 250A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c40f42d250",
+      "recordPath": "equipment/schneider-electric-article-c40f42d250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c40f42d250.json"
+    },
+    {
+      "id": "schneider-electric-article-c63h44v570",
+      "name": "C63H44V570 — Circuit breaker ComPacT NSX630H, 70kA at 415VAC, MicroLogic 4.3 Vigi trip unit 570A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c63h44v570",
+      "recordPath": "equipment/schneider-electric-article-c63h44v570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c63h44v570.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432606",
+      "name": "LV432606 — Conversion accessory for direct rotary handle, ComPact NSX 400/630, MCC switchboard control, IP43",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432606",
+      "recordPath": "equipment/schneider-electric-article-lv432606.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432606.json"
+    },
+    {
+      "id": "siemens-article-3va1340-4ef42-0aa0",
+      "name": "3VA1340-4EF42-0AA0 — SENTRON 3VA1 molded case circuit breaker",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1340-4ef42-0aa0",
+      "recordPath": "equipment/siemens-article-3va1340-4ef42-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1340-4ef42-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1340-4gf42-0aa0",
+      "name": "3VA1340-4GF42-0AA0 — SENTRON 3VA1 molded case circuit breaker",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1340-4gf42-0aa0",
+      "recordPath": "equipment/siemens-article-3va1340-4gf42-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1340-4gf42-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1340-5ef32-0aa0",
+      "name": "3VA1340-5EF32-0AA0 — SENTRON 3VA1 molded case circuit breaker",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1340-5ef32-0aa0",
+      "recordPath": "equipment/siemens-article-3va1340-5ef32-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1340-5ef32-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1340-6ef32-0aa0",
+      "name": "3VA1340-6EF32-0AA0 — SENTRON 3VA1 molded case circuit breaker",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1340-6ef32-0aa0",
+      "recordPath": "equipment/siemens-article-3va1340-6ef32-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1340-6ef32-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1340-6ef42-0aa0",
+      "name": "3VA1340-6EF42-0AA0 — SENTRON 3VA1 molded case circuit breaker",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1340-6ef42-0aa0",
+      "recordPath": "equipment/siemens-article-3va1340-6ef42-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1340-6ef42-0aa0.json"
+    },
+    {
+      "id": "hager-article-hmc190",
+      "name": "MCB 1P 15kA C-100A 1.5M HMC190",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmc190",
+      "recordPath": "equipment/hager-article-hmc190.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmc190.json"
+    },
+    {
+      "id": "hager-article-mcn106",
+      "name": "MCB 1P 6kA C-6A 1M MCN106",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn106",
+      "recordPath": "equipment/hager-article-mcn106.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn106.json"
+    },
+    {
+      "id": "hager-article-adc906r",
+      "name": "ADC906R — Bidirectional RCBO 1P+N 6A C 6kA 30mA Type A 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc906r",
+      "recordPath": "equipment/hager-article-adc906r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc906r.json"
+    },
+    {
+      "id": "hager-article-add406u",
+      "name": "ADD406U — RCBO 1M 1P 10kA D-6A 30mA A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-add406u",
+      "recordPath": "equipment/hager-article-add406u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-add406u.json"
+    },
+    {
+      "id": "siemens-article-3va1340-4ef32-0aa0",
+      "name": "3VA1340-4EF32-0AA0 — Siemens moulded case circuit breaker",
+      "manufacturer": "Siemens",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1340-4ef32-0aa0",
+      "recordPath": "equipment/siemens-article-3va1340-4ef32-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1340-4ef32-0aa0.json"
+    },
+    {
+      "id": "hager-article-hmw251nr",
+      "name": "Moulded Case Circuit Breaker h3+ P630 Energy 4P4D N0-50-100% 250A 50kA FTC HMW251NR",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmw251nr",
+      "recordPath": "equipment/hager-article-hmw251nr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmw251nr.json"
+    },
+    {
+      "id": "hager-article-hmw401nr",
+      "name": "Moulded Case Circuit Breaker h3+ P630 Energy 4P4D N0-50-100% 400A 50kA FTC HMW401NR",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmw401nr",
+      "recordPath": "equipment/hager-article-hmw401nr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmw401nr.json"
+    },
+    {
+      "id": "hager-article-hmw631nr",
+      "name": "Moulded Case Circuit Breaker h3+ P630 Energy 4P4D N0-50-100% 630A 50kA FTC HMW631NR",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmw631nr",
+      "recordPath": "equipment/hager-article-hmw631nr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmw631nr.json"
+    },
+    {
+      "id": "hager-article-hxa039h",
+      "name": "Padlock (x160-P160-x250-P250-x630) HXA039H",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa039h",
+      "recordPath": "equipment/hager-article-hxa039h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa039h.json"
+    },
+    {
+      "id": "hager-article-hxb070h",
+      "name": "Interlock mechanical cable 1.0m (P160-x250-h250-h400-h630-h800-h1000) HXB070H",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxb070h",
+      "recordPath": "equipment/hager-article-hxb070h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxb070h.json"
+    },
+    {
+      "id": "hager-article-hxb071h",
+      "name": "Interlock mechanical cable 1.5m (P160-x250-h250-h400-h630-h800-h1000) HXB071H",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxb071h",
+      "recordPath": "equipment/hager-article-hxb071h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxb071h.json"
+    },
+    {
+      "id": "hager-article-mcn102",
+      "name": "MCB 1P 6kA C-2A 1M MCN102",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn102",
+      "recordPath": "equipment/hager-article-mcn102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn102.json"
+    },
+    {
+      "id": "hager-article-mcn104",
+      "name": "MCB 1P 6kA C-4A 1M MCN104",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn104",
+      "recordPath": "equipment/hager-article-mcn104.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn104.json"
+    },
+    {
+      "id": "hager-article-mcn110",
+      "name": "MCB 1P 6kA C-10A 1M MCN110",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn110",
+      "recordPath": "equipment/hager-article-mcn110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn110.json"
+    },
+    {
+      "id": "hager-article-mcn116",
+      "name": "MCB 1P 6kA C-16A 1M MCN116",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn116",
+      "recordPath": "equipment/hager-article-mcn116.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn116.json"
+    },
+    {
+      "id": "hager-article-mcn120",
+      "name": "MCB 1P 6kA C-20A 1M MCN120",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn120",
+      "recordPath": "equipment/hager-article-mcn120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn120.json"
+    },
+    {
+      "id": "hager-article-mcn125",
+      "name": "MCB 1P 6kA C-25A 1M MCN125",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn125",
+      "recordPath": "equipment/hager-article-mcn125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn125.json"
+    },
+    {
+      "id": "hager-article-mcn132",
+      "name": "MCN132 — MCB 1P 6kA C-32A 1M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn132",
+      "recordPath": "equipment/hager-article-mcn132.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn132.json"
+    },
+    {
+      "id": "hager-article-mcn140",
+      "name": "MCB 1P 6kA C-40A 1M MCN140",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn140",
+      "recordPath": "equipment/hager-article-mcn140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn140.json"
+    },
+    {
+      "id": "hager-article-mcn150",
+      "name": "MCN150 — MCB 1P 6kA C-50A 1M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn150",
+      "recordPath": "equipment/hager-article-mcn150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn150.json"
+    },
+    {
+      "id": "hager-article-mcn163",
+      "name": "MCB 1P 6kA C-63A 1M MCN163",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn163",
+      "recordPath": "equipment/hager-article-mcn163.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn163.json"
+    },
+    {
+      "id": "hager-article-mcn202",
+      "name": "MCN202 — MCB 2P 6kA C-2A 2M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn202",
+      "recordPath": "equipment/hager-article-mcn202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn202.json"
+    },
+    {
+      "id": "hager-article-mcn206",
+      "name": "MCB 2P 6kA C-6A 2M MCN206",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn206",
+      "recordPath": "equipment/hager-article-mcn206.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn206.json"
+    },
+    {
+      "id": "hager-article-mcn216",
+      "name": "MCB 2P 6kA C-16A 2M MCN216",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn216",
+      "recordPath": "equipment/hager-article-mcn216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn216.json"
+    },
+    {
+      "id": "hager-article-mcn225",
+      "name": "MCB 2P 6kA C-25A 2M MCN225",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn225",
+      "recordPath": "equipment/hager-article-mcn225.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn225.json"
+    },
+    {
+      "id": "hager-article-mcn263",
+      "name": "MCB 2P 6kA C-63A 2M MCN263",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn263",
+      "recordPath": "equipment/hager-article-mcn263.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn263.json"
+    },
+    {
+      "id": "hager-article-mdn206p",
+      "name": "MDN206P — MCB 2P 6kA D-6A 2M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mdn206p",
+      "recordPath": "equipment/hager-article-mdn206p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mdn206p.json"
+    },
+    {
+      "id": "hager-article-mdn232p",
+      "name": "Miniature Circuit Breaker 2P 32A 6kA Curve D 2 Modules 415V AC MDN232P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mdn232p",
+      "recordPath": "equipment/hager-article-mdn232p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mdn232p.json"
+    },
+    {
+      "id": "hager-article-mdn263p",
+      "name": "Miniature circuit breaker 2P 63A 6kA Curve D AC 415V 2 Modules MDN263P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mdn263p",
+      "recordPath": "equipment/hager-article-mdn263p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mdn263p.json"
+    },
+    {
+      "id": "hager-article-mt306a",
+      "name": "MCB 3P 6kA B-6A 3M MT306A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mt306a",
+      "recordPath": "equipment/hager-article-mt306a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mt306a.json"
+    },
+    {
+      "id": "hager-article-mt363a",
+      "name": "MCB 3P 6kA B-63A 3M MT363A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mt363a",
+      "recordPath": "equipment/hager-article-mt363a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mt363a.json"
+    },
+    {
+      "id": "hager-article-mu306a",
+      "name": "MCB 3P 6kA C-6A 3M MU306A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mu306a",
+      "recordPath": "equipment/hager-article-mu306a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mu306a.json"
+    },
+    {
+      "id": "hager-article-mu363a",
+      "name": "MCB 3P 6kA C-63A 3M MU363A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mu363a",
+      "recordPath": "equipment/hager-article-mu363a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mu363a.json"
+    },
+    {
+      "id": "hager-article-nbn110a",
+      "name": "Miniature circuit breaker 1P 10A Curve B 10kA Icn 15kA Icu 1 Module NBN110A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-nbn110a",
+      "recordPath": "equipment/hager-article-nbn110a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-nbn110a.json"
+    },
+    {
+      "id": "hager-article-nbn263a",
+      "name": "MCB 2P 10kA/15kA B-63A 2M NBN263A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-nbn263a",
+      "recordPath": "equipment/hager-article-nbn263a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-nbn263a.json"
+    },
+    {
+      "id": "hager-article-ncn110a",
+      "name": "Miniature Circuit Breaker 1P 10A Curve C 10kA Icn / 15kA Icu 1 Module NCN110A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ncn110a",
+      "recordPath": "equipment/hager-article-ncn110a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ncn110a.json"
+    },
+    {
+      "id": "hager-article-ncn206a",
+      "name": "MCB 2P 10kA/15kA C-6A 2M NCN206A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ncn206a",
+      "recordPath": "equipment/hager-article-ncn206a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ncn206a.json"
+    },
+    {
+      "id": "hager-article-ncn263a",
+      "name": "MCB 2P 10kA/15kA C-63A 2M NCN263A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ncn263a",
+      "recordPath": "equipment/hager-article-ncn263a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ncn263a.json"
+    },
+    {
+      "id": "hager-article-ndn110a",
+      "name": "MCB 1P 10kA/15kA D-10A 1M NDN110A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ndn110a",
+      "recordPath": "equipment/hager-article-ndn110a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ndn110a.json"
+    },
+    {
+      "id": "hager-article-ndn263a",
+      "name": "MCB 2P 10kA/15kA D-63A 2M NDN263A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ndn263a",
+      "recordPath": "equipment/hager-article-ndn263a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ndn263a.json"
+    },
+    {
+      "id": "hager-article-nbn306a",
+      "name": "MCB 3P 10kA/15kA B-6A 3M NBN306A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-nbn306a",
+      "recordPath": "equipment/hager-article-nbn306a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-nbn306a.json"
+    },
+    {
+      "id": "hager-article-nbn310a",
+      "name": "MCB 3P 10kA/15kA B-10A 3M NBN310A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-nbn310a",
+      "recordPath": "equipment/hager-article-nbn310a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-nbn310a.json"
+    },
+    {
+      "id": "hager-article-nbn325a",
+      "name": "MCB 1P 63A Curve B 10kA Icn / 15kA Icu, 230-400V, 1 Module NBN325A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-nbn325a",
+      "recordPath": "equipment/hager-article-nbn325a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-nbn325a.json"
+    },
+    {
+      "id": "hager-article-nbn340a",
+      "name": "MCB 3P 10kA/15kA B-40A 3M NBN340A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-nbn340a",
+      "recordPath": "equipment/hager-article-nbn340a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-nbn340a.json"
+    },
+    {
+      "id": "hager-article-nbn363a",
+      "name": "MCB 3P 10kA/15kA B-63A 3M NBN363A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-nbn363a",
+      "recordPath": "equipment/hager-article-nbn363a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-nbn363a.json"
+    },
+    {
+      "id": "hager-article-nbn463a",
+      "name": "MCB 4P 10kA/15kA B-63A 4M NBN463A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-nbn463a",
+      "recordPath": "equipment/hager-article-nbn463a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-nbn463a.json"
+    },
+    {
+      "id": "hager-article-ncn310a",
+      "name": "MCB 3P 10kA/15kA C-10A 3M NCN310A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ncn310a",
+      "recordPath": "equipment/hager-article-ncn310a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ncn310a.json"
+    },
+    {
+      "id": "hager-article-ncn340a",
+      "name": "MCB 3P 10kA/15kA C-40A 3M NCN340A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ncn340a",
+      "recordPath": "equipment/hager-article-ncn340a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ncn340a.json"
+    },
+    {
+      "id": "hager-article-ncn463a",
+      "name": "Miniature Circuit Breaker 4P 50A Curve C 10kA Icn 15kA Icu 4M NCN463A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ncn463a",
+      "recordPath": "equipment/hager-article-ncn463a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ncn463a.json"
+    },
+    {
+      "id": "hager-article-ndn306a",
+      "name": "MCB 3P 10kA/15kA D-6A 3M NDN306A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ndn306a",
+      "recordPath": "equipment/hager-article-ndn306a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ndn306a.json"
+    },
+    {
+      "id": "hager-article-ndn310a",
+      "name": "MCB 3P 10kA/15kA D-10A 3M NDN310A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ndn310a",
+      "recordPath": "equipment/hager-article-ndn310a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ndn310a.json"
+    },
+    {
+      "id": "hager-article-ndn325a",
+      "name": "MCB 3P 10kA/15kA D-25A 3M NDN325A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ndn325a",
+      "recordPath": "equipment/hager-article-ndn325a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ndn325a.json"
+    },
+    {
+      "id": "hager-article-ndn363a",
+      "name": "MCB 3P 10kA/15kA D-63A 3M NDN363A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ndn363a",
+      "recordPath": "equipment/hager-article-ndn363a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ndn363a.json"
+    },
+    {
+      "id": "hager-article-ada306g",
+      "name": "ADA306G — RCBO Electronic 1P 6kA B Curve - 6A, 30mA Type A(AC & Pulsating DC Sensitive)1M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ada306g",
+      "recordPath": "equipment/hager-article-ada306g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ada306g.json"
+    },
+    {
+      "id": "hager-article-ada321g",
+      "name": "ADA321G — RCBO Electronic 1P 6kA B Curve - 20A, 30mA Type A 1M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ada321g",
+      "recordPath": "equipment/hager-article-ada321g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ada321g.json"
+    },
+    {
+      "id": "hager-article-hmb190",
+      "name": "MCB 1P 80A 15kA Curve B 240-415V AC 1.5M HMB190",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmb190",
+      "recordPath": "equipment/hager-article-hmb190.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmb190.json"
+    },
+    {
+      "id": "hager-article-hmc490t",
+      "name": "MCB 4P 15kA C-100A 6M HMC490T",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmc490t",
+      "recordPath": "equipment/hager-article-hmc490t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmc490t.json"
+    },
+    {
+      "id": "hager-article-hmd299t",
+      "name": "MCB 2P 15kA D-125A 3M HMD299T",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmd299t",
+      "recordPath": "equipment/hager-article-hmd299t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmd299t.json"
+    },
+    {
+      "id": "hager-article-adb410u",
+      "name": "ADB410U — RCBO 1P 10A 10kA Curve B 30mA Type A 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adb410u",
+      "recordPath": "equipment/hager-article-adb410u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adb410u.json"
+    },
+    {
+      "id": "hager-article-adb416u",
+      "name": "ADB416U — RCBO 1P 16A 10kA Curve B 30mA Type A 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adb416u",
+      "recordPath": "equipment/hager-article-adb416u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adb416u.json"
+    },
+    {
+      "id": "hager-article-adb420u",
+      "name": "ADB420U — RCBO 1P 20A B 30mA Type A 10kA 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adb420u",
+      "recordPath": "equipment/hager-article-adb420u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adb420u.json"
+    },
+    {
+      "id": "hager-article-adb425u",
+      "name": "ADB425U — RCBO 1P 25A 10kA Curve B 30mA Type A 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adb425u",
+      "recordPath": "equipment/hager-article-adb425u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adb425u.json"
+    },
+    {
+      "id": "hager-article-adb445u",
+      "name": "ADB445U — RCBO 1M 1P 10kA B-45A 30mA Type A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adb445u",
+      "recordPath": "equipment/hager-article-adb445u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adb445u.json"
+    },
+    {
+      "id": "hager-article-hmx110",
+      "name": "Flat angle halogen-free for trunking LF 60x57mm 90° ABS IK07 RAL9016 HMX110",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmx110",
+      "recordPath": "equipment/hager-article-hmx110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmx110.json"
+    },
+    {
+      "id": "hager-article-hmx116",
+      "name": "Miniature Circuit Breaker 1P 10A Curve C 50kA 1.5M HMX116",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmx116",
+      "recordPath": "equipment/hager-article-hmx116.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmx116.json"
+    },
+    {
+      "id": "hager-article-hmx120",
+      "name": "Miniature Circuit Breaker 1P 16A Curve C 50kA AC 240-415V 1.5M HMX120",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmx120",
+      "recordPath": "equipment/hager-article-hmx120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmx120.json"
+    },
+    {
+      "id": "hager-article-hmx125",
+      "name": "HMX125 — MCB 1P 50kA C-25A 1.5M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmx125",
+      "recordPath": "equipment/hager-article-hmx125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmx125.json"
+    },
+    {
+      "id": "hager-article-hmx140",
+      "name": "Circuit breaker 1P 32A 50kA Curve C 1.5 Module HMX140",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmx140",
+      "recordPath": "equipment/hager-article-hmx140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmx140.json"
+    },
+    {
+      "id": "hager-article-hmx150",
+      "name": "HMX150 — MCB 1P 50kA C-50A 1.5M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmx150",
+      "recordPath": "equipment/hager-article-hmx150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmx150.json"
+    },
+    {
+      "id": "hager-article-hmx163",
+      "name": "MCB 1P 40A Curve C 50kA 1.5 Module AC 240-415V HMX163",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmx163",
+      "recordPath": "equipment/hager-article-hmx163.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmx163.json"
+    },
+    {
+      "id": "hager-article-nrn150",
+      "name": "MCB 1P 63A 15kA Curve C 1 Module AC 240-415V NRN150",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-nrn150",
+      "recordPath": "equipment/hager-article-nrn150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-nrn150.json"
+    },
+    {
+      "id": "hager-article-nrn163",
+      "name": "MCB 1P 20A B-Curve 25kA Icu 1M NRN163",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-nrn163",
+      "recordPath": "equipment/hager-article-nrn163.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-nrn163.json"
+    },
+    {
+      "id": "hager-article-adc906t",
+      "name": "ADC906T — Hager RCBO 1P+N 6A Curve C 6kA 30mA Type A 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc906t",
+      "recordPath": "equipment/hager-article-adc906t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc906t.json"
+    },
+    {
+      "id": "hager-article-adc910t",
+      "name": "ADC910T — Hager RCBO 1P+N 10A C Curve 6kA 30mA Type A 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc910t",
+      "recordPath": "equipment/hager-article-adc910t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc910t.json"
+    },
+    {
+      "id": "hager-article-adc913t",
+      "name": "ADC913T — RCBO 1M 1P+N 6kA C-13A 30mA A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc913t",
+      "recordPath": "equipment/hager-article-adc913t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc913t.json"
+    },
+    {
+      "id": "hager-article-adc916t",
+      "name": "ADC916T — Hager RCBO 1P+N 16A 6kA Curve C 30mA Type A, 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc916t",
+      "recordPath": "equipment/hager-article-adc916t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc916t.json"
+    },
+    {
+      "id": "hager-article-adc920t",
+      "name": "ADC920T — Hager RCBO 1P+N 20A C Curve 30mA Type A 6kA 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc920t",
+      "recordPath": "equipment/hager-article-adc920t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc920t.json"
+    },
+    {
+      "id": "hager-article-adc925t",
+      "name": "ADC925T — Hager RCBO 1P+N 25A C Curve 6kA 30mA Type A bi-connect 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc925t",
+      "recordPath": "equipment/hager-article-adc925t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc925t.json"
+    },
+    {
+      "id": "hager-article-adc932t",
+      "name": "ADC932T — Hager RCBO 1P+N 32A C-Curve 6kA 30mA Type A 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc932t",
+      "recordPath": "equipment/hager-article-adc932t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc932t.json"
+    },
+    {
+      "id": "hager-article-add420u",
+      "name": "ADD420U — RCBO 1M 1P 10kA D-20A 30mA A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-add420u",
+      "recordPath": "equipment/hager-article-add420u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-add420u.json"
+    },
+    {
+      "id": "hager-article-adc410u",
+      "name": "ADC410U — RCBO 1P 10A Curve C 10kA 30mA Type A 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc410u",
+      "recordPath": "equipment/hager-article-adc410u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc410u.json"
+    },
+    {
+      "id": "hager-article-adc416u",
+      "name": "ADC416U — RCBO 1P 16A 10kA Curve C 30mA Type A 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc416u",
+      "recordPath": "equipment/hager-article-adc416u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc416u.json"
+    },
+    {
+      "id": "hager-article-adc420u",
+      "name": "ADC420U — RCBO 1P 20A C Curve 10kA 30mA Type A 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc420u",
+      "recordPath": "equipment/hager-article-adc420u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc420u.json"
+    },
+    {
+      "id": "hager-article-adc425u",
+      "name": "ADC425U — RCBO 1P 25A 10kA Curve C Type A 30mA 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc425u",
+      "recordPath": "equipment/hager-article-adc425u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc425u.json"
+    },
+    {
+      "id": "hager-article-adc432u",
+      "name": "ADC432U — RCBO 1P 32A Curve C 10kA 30mA Type A 1 Module",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc432u",
+      "recordPath": "equipment/hager-article-adc432u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc432u.json"
+    },
+    {
+      "id": "hager-article-ad956y",
+      "name": "AD956Y — RCBO 1P+N 6kA C-6A 30mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ad956y",
+      "recordPath": "equipment/hager-article-ad956y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ad956y.json"
+    },
+    {
+      "id": "hager-article-ad960y",
+      "name": "AD960Y — RCBO 1P+N 6kA C-10A 30mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ad960y",
+      "recordPath": "equipment/hager-article-ad960y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ad960y.json"
+    },
+    {
+      "id": "hager-article-ad966y",
+      "name": "AD966Y — RCBO 1P+N 6kA C-16A 30mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ad966y",
+      "recordPath": "equipment/hager-article-ad966y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ad966y.json"
+    },
+    {
+      "id": "hager-article-ad970y",
+      "name": "AD970Y — RCBO 1P+N 6kA C-20A 30mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ad970y",
+      "recordPath": "equipment/hager-article-ad970y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ad970y.json"
+    },
+    {
+      "id": "hager-article-ad975y",
+      "name": "AD975Y — RCBO 1P+N 6kA C-25A 30mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ad975y",
+      "recordPath": "equipment/hager-article-ad975y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ad975y.json"
+    },
+    {
+      "id": "hager-article-adh956",
+      "name": "ADH956 — RCBO 1P+N 6kA C-6A 30mA A HI Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adh956",
+      "recordPath": "equipment/hager-article-adh956.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adh956.json"
+    },
+    {
+      "id": "hager-article-adh960",
+      "name": "ADH960 — RCBO 1P+N 6kA C-10A 30mA A HI Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adh960",
+      "recordPath": "equipment/hager-article-adh960.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adh960.json"
+    },
+    {
+      "id": "hager-article-adh966",
+      "name": "ADH966 — RCBO 1P+N 6kA C-16A 30mA A HI Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adh966",
+      "recordPath": "equipment/hager-article-adh966.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adh966.json"
+    },
+    {
+      "id": "hager-article-adh975",
+      "name": "ADH975 — RCBO 1P+N 6kA C-25A 30mA A HI Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adh975",
+      "recordPath": "equipment/hager-article-adh975.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adh975.json"
+    },
+    {
+      "id": "hager-article-adh990",
+      "name": "ADH990 — RCBO 1P+N 6kA C-40A 30mA A HI Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adh990",
+      "recordPath": "equipment/hager-article-adh990.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adh990.json"
+    },
+    {
+      "id": "hager-article-ada506d",
+      "name": "ADA506D — RCBO 1P+N 10kA B-6A 30mA A Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ada506d",
+      "recordPath": "equipment/hager-article-ada506d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ada506d.json"
+    },
+    {
+      "id": "hager-article-ada510d",
+      "name": "ADA510D — RCBO 1P+N 10kA B-10A 30mA A Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ada510d",
+      "recordPath": "equipment/hager-article-ada510d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ada510d.json"
+    },
+    {
+      "id": "hager-article-ada525d",
+      "name": "ADA525D — RCBO 1P+N 10kA B-25A 30mA A Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ada525d",
+      "recordPath": "equipment/hager-article-ada525d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ada525d.json"
+    },
+    {
+      "id": "hager-article-ada560t",
+      "name": "ADA560T — RCBO 1P+N 10A 10kA Curve C 30mA Type A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ada560t",
+      "recordPath": "equipment/hager-article-ada560t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ada560t.json"
+    },
+    {
+      "id": "hager-article-cdh440j",
+      "name": "CDH440J — RCCB 4P 40A 30mA A High immunity",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cdh440j",
+      "recordPath": "equipment/hager-article-cdh440j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cdh440j.json"
+    },
+    {
+      "id": "hager-article-ceh463d",
+      "name": "CEH463D — RCCB 4P 63A 100mA A HI Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ceh463d",
+      "recordPath": "equipment/hager-article-ceh463d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ceh463d.json"
+    },
+    {
+      "id": "hager-article-cf440b",
+      "name": "CF440B — RCCB 4P 40A 300mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cf440b",
+      "recordPath": "equipment/hager-article-cf440b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cf440b.json"
+    },
+    {
+      "id": "hager-article-cf440j",
+      "name": "CF440J — RCCB 4P 40A 300mA A Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cf440j",
+      "recordPath": "equipment/hager-article-cf440j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cf440j.json"
+    },
+    {
+      "id": "hager-article-cf484g",
+      "name": "CF484G — RCCB 4P 100A 300mA A Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cf484g",
+      "recordPath": "equipment/hager-article-cf484g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cf484g.json"
+    },
+    {
+      "id": "hager-article-ch440j",
+      "name": "CH440J — RCCB 4P 40A 30mA A high immunity class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ch440j",
+      "recordPath": "equipment/hager-article-ch440j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ch440j.json"
+    },
+    {
+      "id": "hager-article-cd240b",
+      "name": "CD240B — RCCB 2P 40A 30mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cd240b",
+      "recordPath": "equipment/hager-article-cd240b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cd240b.json"
+    },
+    {
+      "id": "hager-article-cd240j",
+      "name": "CD240J — RCCB 2P 40A 30mA A Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cd240j",
+      "recordPath": "equipment/hager-article-cd240j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cd240j.json"
+    },
+    {
+      "id": "hager-article-cd263j",
+      "name": "CD263J — RCCB 2P 63A 30mA A Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cd263j",
+      "recordPath": "equipment/hager-article-cd263j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cd263j.json"
+    },
+    {
+      "id": "hager-article-ce240b",
+      "name": "CE240B — RCCB 2P 40A 100mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ce240b",
+      "recordPath": "equipment/hager-article-ce240b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ce240b.json"
+    },
+    {
+      "id": "hager-article-ce241j",
+      "name": "CE241J — RCCB 2P 40A 100mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ce241j",
+      "recordPath": "equipment/hager-article-ce241j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ce241j.json"
+    },
+    {
+      "id": "hager-article-ce264j",
+      "name": "CE264J — RCCB 2P 63A 100mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ce264j",
+      "recordPath": "equipment/hager-article-ce264j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ce264j.json"
+    },
+    {
+      "id": "hager-article-cf240b",
+      "name": "CF240B — RCCB 2P 40A 300mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cf240b",
+      "recordPath": "equipment/hager-article-cf240b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cf240b.json"
+    },
+    {
+      "id": "hager-article-cf263b",
+      "name": "CF263B — RCCB 2P 63A 300mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cf263b",
+      "recordPath": "equipment/hager-article-cf263b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cf263b.json"
+    }
+  ]
+}

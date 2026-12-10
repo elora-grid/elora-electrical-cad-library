@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "motors",
+  "page": 10,
+  "entries": [
+    {
+      "id": "schneider-electric-article-vw3a7735",
+      "name": "VW3A7735 — braking resistor, Altivar, 8Ohms, 1.1kW, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7735",
+      "recordPath": "equipment/schneider-electric-article-vw3a7735.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7735.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7736",
+      "name": "VW3A7736 — braking resistor, Altivar, 5Ohms, 1.9kW, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7736",
+      "recordPath": "equipment/schneider-electric-article-vw3a7736.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7736.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7737",
+      "name": "VW3A7737 — braking resistor, Altivar, 2.5Ohms, 3.2kW, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7737",
+      "recordPath": "equipment/schneider-electric-article-vw3a7737.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7737.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7738",
+      "name": "VW3A7738 — braking resistor - 1.4 ohms - 1.5 kW - IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7738",
+      "recordPath": "equipment/schneider-electric-article-vw3a7738.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7738.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7740",
+      "name": "VW3A7740 — braking resistor, Altivar, 100Ohms, 0.26kW, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7740",
+      "recordPath": "equipment/schneider-electric-article-vw3a7740.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7740.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7741",
+      "name": "VW3A7741 — braking resistor, Altivar, 60Ohms, 0.5kW, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7741",
+      "recordPath": "equipment/schneider-electric-article-vw3a7741.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7741.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7742",
+      "name": "VW3A7742 — braking resistor - 28 ohms - 1.1 kW - IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7742",
+      "recordPath": "equipment/schneider-electric-article-vw3a7742.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7742.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7743",
+      "name": "VW3A7743 — braking resistor, Altivar, 16Ohms, 1.9kW, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7743",
+      "recordPath": "equipment/schneider-electric-article-vw3a7743.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7743.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7744",
+      "name": "VW3A7744 — braking resistor - 10 ohms - 3.4 kW - IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7744",
+      "recordPath": "equipment/schneider-electric-article-vw3a7744.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7744.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7745",
+      "name": "VW3A7745 — braking resistor, Altivar, 8Ohms, 3.8kW, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7745",
+      "recordPath": "equipment/schneider-electric-article-vw3a7745.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7745.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7746",
+      "name": "VW3A7746 — braking resistor, Altivar, 5Ohms, 6.9kW, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7746",
+      "recordPath": "equipment/schneider-electric-article-vw3a7746.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7746.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7747",
+      "name": "VW3A7747 — braking resistor, Altivar, 2.5Ohms, 11kW, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7747",
+      "recordPath": "equipment/schneider-electric-article-vw3a7747.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7747.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7748",
+      "name": "VW3A7748 — braking resistor, Altivar, 1.4Ohms, 5.1kW, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7748",
+      "recordPath": "equipment/schneider-electric-article-vw3a7748.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7748.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7750",
+      "name": "VW3A7750 — braking resistor, Altivar, 100Ohms, 1.7kW, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7750",
+      "recordPath": "equipment/schneider-electric-article-vw3a7750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7750.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7751",
+      "name": "VW3A7751 — braking resistor, Altivar, 60Ohms, 2.9kW, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7751",
+      "recordPath": "equipment/schneider-electric-article-vw3a7751.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7751.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7752",
+      "name": "VW3A7752 — braking resistor, Altivar, 28Ohms, 5.1kW, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7752",
+      "recordPath": "equipment/schneider-electric-article-vw3a7752.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7752.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7753",
+      "name": "VW3A7753 — braking resistor - 16 ohms - 14 kW - IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7753",
+      "recordPath": "equipment/schneider-electric-article-vw3a7753.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7753.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7754",
+      "name": "VW3A7754 — braking resistor, Altivar, 10Ohms, 19kW, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7754",
+      "recordPath": "equipment/schneider-electric-article-vw3a7754.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7754.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7755",
+      "name": "VW3A7755 — braking resistor - 8 ohms - 25 kW - IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7755",
+      "recordPath": "equipment/schneider-electric-article-vw3a7755.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7755.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7756",
+      "name": "VW3A7756 — Akcesoria VW3A Rezystor hamowania, IP23, 5 Ohm, 32kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7756",
+      "recordPath": "equipment/schneider-electric-article-vw3a7756.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7756.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7757",
+      "name": "VW3A7757 — braking resistor, Altivar, 1.4Ohms, 29kW, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7757",
+      "recordPath": "equipment/schneider-electric-article-vw3a7757.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7757.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u07m2b",
+      "name": "ATV320U07M2B — variable speed drive, Altivar Machine ATV320, 0.75kW, 200 to 240V, 1 phase, book",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u07m2b",
+      "recordPath": "equipment/schneider-electric-article-atv320u07m2b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u07m2b.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u11m2b",
+      "name": "ATV320U11M2B — variable speed drive, Altivar Machine ATV320, 1.1kW, 200 to 240V, 1 phase, book",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u11m2b",
+      "recordPath": "equipment/schneider-electric-article-atv320u11m2b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u11m2b.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u15m2b",
+      "name": "ATV320U15M2B — Frequenzumrichter ATV320, 1,5kW, 200-240V, 1 phasig, Buch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u15m2b",
+      "recordPath": "equipment/schneider-electric-article-atv320u15m2b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u15m2b.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u22m2b",
+      "name": "ATV320U22M2B — variable speed drive, Altivar Machine ATV320, 2.2kW, 200 to 240V, 1 phase, book",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u22m2b",
+      "recordPath": "equipment/schneider-electric-article-atv320u22m2b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u22m2b.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a9108",
+      "name": "VW3A9108 — kit for IP21 conformity - for variable speed drive - ATV61/ATV71",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a9108",
+      "recordPath": "equipment/schneider-electric-article-vw3a9108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a9108.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u02m2c",
+      "name": "ATV320U02M2C — variable speed drive, Altivar Machine ATV320, 0.18kW, 200 to 240V, 1 phase, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u02m2c",
+      "recordPath": "equipment/schneider-electric-article-atv320u02m2c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u02m2c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u04m2c",
+      "name": "ATV320U04M2C — variable speed drive, Altivar Machine ATV320, 0.37kW, 200 to 240V, 1 phase, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u04m2c",
+      "recordPath": "equipment/schneider-electric-article-atv320u04m2c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u04m2c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u11n4c",
+      "name": "ATV320U11N4C — variable speed drive, Altivar Machine ATV320, 1.1kW, 380 to 500V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u11n4c",
+      "recordPath": "equipment/schneider-electric-article-atv320u11n4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u11n4c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u15n4c",
+      "name": "ATV320U15N4C — variable speed drive, Altivar Machine ATV320, 1.5kW, 380 to 500V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u15n4c",
+      "recordPath": "equipment/schneider-electric-article-atv320u15n4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u15n4c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u22n4c",
+      "name": "ATV320U22N4C — variable speed drive ATV320 - 2.2kW - 380...500V - 3 phase - compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u22n4c",
+      "recordPath": "equipment/schneider-electric-article-atv320u22n4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u22n4c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u30n4c",
+      "name": "ATV320U30N4C — variable speed drive, Altivar Machine ATV320, 3kW, 380 to 500V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u30n4c",
+      "recordPath": "equipment/schneider-electric-article-atv320u30n4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u30n4c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u40n4c",
+      "name": "ATV320U40N4C — variable speed drive, Altivar Machine ATV320, 4kW, 380 to 500V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u40n4c",
+      "recordPath": "equipment/schneider-electric-article-atv320u40n4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u40n4c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320d11m3c",
+      "name": "ATV320D11M3C — variable speed drive, Altivar Machine ATV320, 11kW, 200 to 240V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320d11m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320d11m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320d11m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320d15m3c",
+      "name": "ATV320D15M3C — variable speed drive, Altivar Machine ATV320, 15kW, 200 to 240V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320d15m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320d15m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320d15m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u02m3c",
+      "name": "ATV320U02M3C — variable speed drive, ATV320, 0.18 kW, 200…240 V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u02m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320u02m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u02m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u07m3c",
+      "name": "ATV320U07M3C — variable speed drive, Altivar Machine ATV320, 0.75kW, 200 to 240V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u07m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320u07m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u07m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u30m3c",
+      "name": "ATV320U30M3C — variable speed drive, Altivar Machine ATV320, 3kW, 200 to 240V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u30m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320u30m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u30m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u40m3c",
+      "name": "ATV320U40M3C — Frekvensomriktare, Altivar 320, 4 kW, 9.5 Amp, 200 - 240 V, 3 fas, Kompakt, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u40m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320u40m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u40m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv310hd11n4a",
+      "name": "ATV310HD11N4A — variable speed drive ATV310, 15kW/20hp normal duty, 11 kW/15 hp heavy duty, 380...460 V, 3 phases, without EMC filter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv310hd11n4a",
+      "recordPath": "equipment/schneider-electric-article-atv310hd11n4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv310hd11n4a.json"
+    },
+    {
+      "id": "schneider-electric-article-atv310hu15n4a",
+      "name": "ATV310HU15N4A — variable speed drive, Altivar ATV310, 1.5 kW/2 hp heavy duty, 380 to 460 V, 3 phases, without EMC filter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv310hu15n4a",
+      "recordPath": "equipment/schneider-electric-article-atv310hu15n4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv310hu15n4a.json"
+    },
+    {
+      "id": "schneider-electric-article-atv310hu22n4",
+      "name": "ATV310HU22N4 — variable speed drive ATV310, 2.2 kW/3 hp heavy duty, 380...460 V, 3 phases, without EMC filter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv310hu22n4",
+      "recordPath": "equipment/schneider-electric-article-atv310hu22n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv310hu22n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv310hu55n4",
+      "name": "ATV310HU55N4 — variable speed drive ATV310, 7.5 kW/10hp normal duty, 5.5 kW/7.5hp heavy duty, 380...460 V, 3 phases, without EMC filter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv310hu55n4",
+      "recordPath": "equipment/schneider-electric-article-atv310hu55n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv310hu55n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv310hu55n4a",
+      "name": "ATV310HU55N4A — variable speed drive ATV310, 7.5 kW/10hp normal duty, 5.5 kW/7.5hp heavy duty, 380...460 V, 3 phases, without EMC filter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv310hu55n4a",
+      "recordPath": "equipment/schneider-electric-article-atv310hu55n4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv310hu55n4a.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u07m2ws",
+      "name": "ATV320U07M2WS — Variable speed drive, Altivar Machine ATV320, 0.75 kW, 200...240 V, 1 phase, enclosed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u07m2ws",
+      "recordPath": "equipment/schneider-electric-article-atv320u07m2ws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u07m2ws.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u07n4w",
+      "name": "ATV320U07N4W — Frequenzumrichter ATV320, 0,75kW, 400V, 3 phasig, IP66",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u07n4w",
+      "recordPath": "equipment/schneider-electric-article-atv320u07n4w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u07n4w.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u11n4ws",
+      "name": "ATV320U11N4WS — variable speed drive, Altivar Machine ATV320, 1.1kW, 380 to 500V, 3 phases, enclosed, IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u11n4ws",
+      "recordPath": "equipment/schneider-electric-article-atv320u11n4ws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u11n4ws.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u15m2w",
+      "name": "ATV320U15M2W — Frekvensomriktare, Altivar 320, 1.5 kW, 8 Amp, 200 - 240 V, 3 fas, utan Vario, IP66",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u15m2w",
+      "recordPath": "equipment/schneider-electric-article-atv320u15m2w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u15m2w.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u15m2ws",
+      "name": "ATV320U15M2WS — Frequenzumrichter ATV320, 1,5kW, 200V, 1 phasig",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u15m2ws",
+      "recordPath": "equipment/schneider-electric-article-atv320u15m2ws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u15m2ws.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u15n4w",
+      "name": "ATV320U15N4W — variable speed drive, Altivar Machine ATV320, 1.5kW, 380 to 500V, 3 phases, enclosed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u15n4w",
+      "recordPath": "equipment/schneider-electric-article-atv320u15n4w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u15n4w.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u15n4ws",
+      "name": "ATV320U15N4WS — variable speed drive, Altivar Machine ATV320, 1.5kW, 380 to 500V, 3 phases, enclosed, IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u15n4ws",
+      "recordPath": "equipment/schneider-electric-article-atv320u15n4ws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u15n4ws.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u22m2ws",
+      "name": "ATV320U22M2WS — variable speed drive, Altivar Machine ATV320, 2.2kW, 200 to 240V, 1 phase, enclosed, IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u22m2ws",
+      "recordPath": "equipment/schneider-electric-article-atv320u22m2ws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u22m2ws.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u22n4w",
+      "name": "ATV320U22N4W — Frekvenčni pretvornik, ATV320, 2.2 kW, 380…500 V, 3-fazni,",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u22n4w",
+      "recordPath": "equipment/schneider-electric-article-atv320u22n4w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u22n4w.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u22n4ws",
+      "name": "ATV320U22N4WS — variable speed drive, Altivar Machine ATV320, 2.2kW, 380 to 500V, 3 phases, enclosed, IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u22n4ws",
+      "recordPath": "equipment/schneider-electric-article-atv320u22n4ws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u22n4ws.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u30n4w",
+      "name": "ATV320U30N4W — Altivar 320 - Frequentieregelaar - 3kW - 400V - 3-fasen - geen Vario - IP66",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u30n4w",
+      "recordPath": "equipment/schneider-electric-article-atv320u30n4w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u30n4w.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u30n4ws",
+      "name": "ATV320U30N4WS — variable speed drive, Altivar Machine ATV320, 3kW, 380 to 500V, 3 phases, enclosed, IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u30n4ws",
+      "recordPath": "equipment/schneider-electric-article-atv320u30n4ws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u30n4ws.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u40n4w",
+      "name": "ATV320U40N4W — variable speed drive, Altivar Machine ATV320, 4kW, 380 to 500V, 3 phases, enclosed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u40n4w",
+      "recordPath": "equipment/schneider-electric-article-atv320u40n4w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u40n4w.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u40n4ws",
+      "name": "ATV320U40N4WS — variable speed drive, Altivar Machine ATV320, 4kW, 380 to 500V, 3 phases, enclosed, IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u40n4ws",
+      "recordPath": "equipment/schneider-electric-article-atv320u40n4ws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u40n4ws.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u55n4w",
+      "name": "ATV320U55N4W — variable speed drive, Altivar Machine ATV320, 5.5kW, 380 to 500V, 3 phases, enclosed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u55n4w",
+      "recordPath": "equipment/schneider-electric-article-atv320u55n4w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u55n4w.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u55n4ws",
+      "name": "ATV320U55N4WS — Variable speed drive, Altivar Machine ATV320, 5.5 kW, 380...500 V, 3 phases, enclosed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u55n4ws",
+      "recordPath": "equipment/schneider-electric-article-atv320u55n4ws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u55n4ws.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u75n4w",
+      "name": "ATV320U75N4W — Variable speed drive, Altivar Machine ATV320, 7.5 kW, 380...500 V, 3 phases, enclosed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u75n4w",
+      "recordPath": "equipment/schneider-electric-article-atv320u75n4w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u75n4w.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u75n4ws",
+      "name": "ATV320U75N4WS — Variable speed drive, Altivar Machine ATV320, 7.5 kW, 380...500 V, 3 phases, enclosed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u75n4ws",
+      "recordPath": "equipment/schneider-electric-article-atv320u75n4ws.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u75n4ws.json"
+    },
+    {
+      "id": "schneider-electric-article-atv660c71q4x1",
+      "name": "ATV660C71Q4X1 — Variador compacto en armario ATV660 - 710/560kW - 400 V - IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv660c71q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv660c71q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv660c71q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv650u30n4u",
+      "name": "ATV650U30N4U — variable speed drive, Altivar Process ATV600, ATV650, 3kW, 380...480V, IP55, UL type 12",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv650u30n4u",
+      "recordPath": "equipment/schneider-electric-article-atv650u30n4u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv650u30n4u.json"
+    },
+    {
+      "id": "schneider-electric-article-atv650u40n4u",
+      "name": "ATV650U40N4U — variable speed drive, Altivar Process ATV600, ATV650, 4kW, 5hp, 380...480V, IP55, UL type 12",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv650u40n4u",
+      "recordPath": "equipment/schneider-electric-article-atv650u40n4u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv650u40n4u.json"
+    },
+    {
+      "id": "schneider-electric-article-atv650d11n4e",
+      "name": "ATV650D11N4E — variable speed drive ATV650 - 11kW/15HP - 380...480V - IP55 - disconnect switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv650d11n4e",
+      "recordPath": "equipment/schneider-electric-article-atv650d11n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv650d11n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv610c11n4",
+      "name": "ATV610C11N4 — Variable speed drive ATV610 - 110 kW / 150HP - 380...415 V - IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv610c11n4",
+      "recordPath": "equipment/schneider-electric-article-atv610c11n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv610c11n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv610c13n4",
+      "name": "ATV610C13N4 — variable speed drive, Easy Altivar 610, 132kW, 200hp, 380 to 460V, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv610c13n4",
+      "recordPath": "equipment/schneider-electric-article-atv610c13n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv610c13n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv610c16n4",
+      "name": "ATV610C16N4 — Variable speed drive, Altivar 610, 160kW, 250hp, 380 to 460V, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv610c16n4",
+      "recordPath": "equipment/schneider-electric-article-atv610c16n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv610c16n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv610d75n4",
+      "name": "ATV610D75N4 — variable speed drive, Easy Altivar 610, 75kW, 100hp, 380 to 460V, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv610d75n4",
+      "recordPath": "equipment/schneider-electric-article-atv610d75n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv610d75n4.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0008h100-2conn-plus",
+      "name": "1HP 230V LS Electric H100 VFD, Inverter, AC Drive (LSLV0008H100-2CONN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0008h100-2conn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0008h100-2conn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0008h100-2conn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0037h100-4cofn-plus",
+      "name": "5HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV0037H100-4COFN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0037h100-4cofn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0037h100-4cofn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0037h100-4cofn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0055h100-2conn-plus",
+      "name": "7.5HP 230V LS Electric H100 VFD, Inverter, AC Drive (LSLV0055H100-2CONN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0055h100-2conn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0055h100-2conn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0055h100-2conn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0055h100-4cofn-plus",
+      "name": "7.5HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV0055H100-4COFN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0055h100-4cofn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0055h100-4cofn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0055h100-4cofn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0110h100-4cofn-plus",
+      "name": "15HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV0110H100-4COFN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0110h100-4cofn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0110h100-4cofn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0110h100-4cofn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0150h100-4cofn-plus",
+      "name": "20HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV0150H100-4COFN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0150h100-4cofn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0150h100-4cofn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0150h100-4cofn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0185h100-4cofn-plus",
+      "name": "25HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV0185H100-4COFN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0185h100-4cofn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0185h100-4cofn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0185h100-4cofn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0220h100-4cofn-plus",
+      "name": "30HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV0220H100-4COFN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0220h100-4cofn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0220h100-4cofn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0220h100-4cofn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0450h100-4cofd-plus",
+      "name": "60HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV0450H100-4COFD(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0450h100-4cofd-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0450h100-4cofd-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0450h100-4cofd-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0550h100-4cofd-plus",
+      "name": "75HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV0550H100-4COFD(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0550h100-4cofd-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0550h100-4cofd-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0550h100-4cofd-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv1100h100-4cofd-plus",
+      "name": "150HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV1100H100-4COFD(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv1100h100-4cofd-plus",
+      "recordPath": "equipment/ls-electric-article-lslv1100h100-4cofd-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv1100h100-4cofd-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv1600h100-4cofd-plus",
+      "name": "250HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV1600H100-4COFD(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv1600h100-4cofd-plus",
+      "recordPath": "equipment/ls-electric-article-lslv1600h100-4cofd-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv1600h100-4cofd-plus.json"
+    },
+    {
+      "id": "ls-electric-article-sv0220is7-2no",
+      "name": "SV0220IS7-2NO — LS ELECTRIC variable frequency drive",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0220is7-2no",
+      "recordPath": "equipment/ls-electric-article-sv0220is7-2no.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0220is7-2no.json"
+    },
+    {
+      "id": "ls-electric-article-sv0220is7-2nofd",
+      "name": "40HP & 30HP 230V LS Electric iS7 VFD, Inverter, AC Drive SV0220IS7-2NOFD (SV0220IS7-2NOFD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0220is7-2nofd",
+      "recordPath": "equipment/ls-electric-article-sv0220is7-2nofd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0220is7-2nofd.json"
+    },
+    {
+      "id": "ls-electric-article-sv0220is7-4no",
+      "name": "SV0220IS7-4NO — LS ELECTRIC variable frequency drive",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0220is7-4no",
+      "recordPath": "equipment/ls-electric-article-sv0220is7-4no.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0220is7-4no.json"
+    },
+    {
+      "id": "ls-electric-article-sv0220is7-4nofd",
+      "name": "40HP & 30HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV0220IS7-4NOFD (SV0220IS7-4NOFD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0220is7-4nofd",
+      "recordPath": "equipment/ls-electric-article-sv0220is7-4nofd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0220is7-4nofd.json"
+    },
+    {
+      "id": "ls-electric-article-sv0300is7-2so",
+      "name": "50HP & 40HP 230V LS Electric iS7 VFD, Inverter, AC Drive SV0300IS7-2SO (SV0300IS7-2SO)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0300is7-2so",
+      "recordPath": "equipment/ls-electric-article-sv0300is7-2so.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0300is7-2so.json"
+    },
+    {
+      "id": "ls-electric-article-sv0300is7-4nod",
+      "name": "50HP & 40HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV0300IS7-4NOD (SV0300IS7-4NOD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0300is7-4nod",
+      "recordPath": "equipment/ls-electric-article-sv0300is7-4nod.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0300is7-4nod.json"
+    },
+    {
+      "id": "ls-electric-article-sv0370is7-2so",
+      "name": "60HP & 50HP 230V LS Electric iS7 VFD, Inverter, AC Drive SV0370IS7-2SO (SV0370IS7-2SO)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0370is7-2so",
+      "recordPath": "equipment/ls-electric-article-sv0370is7-2so.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0370is7-2so.json"
+    },
+    {
+      "id": "ls-electric-article-sv0370is7-4nod",
+      "name": "60HP & 50HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV0370IS7-4NOD (SV0370IS7-4NOD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0370is7-4nod",
+      "recordPath": "equipment/ls-electric-article-sv0370is7-4nod.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0370is7-4nod.json"
+    },
+    {
+      "id": "ls-electric-article-sv0450is7-2so",
+      "name": "75HP & 60HP 230V LS Electric iS7 VFD, Inverter, AC Drive SV0450IS7-2SO (SV0450IS7-2SO)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0450is7-2so",
+      "recordPath": "equipment/ls-electric-article-sv0450is7-2so.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0450is7-2so.json"
+    },
+    {
+      "id": "ls-electric-article-sv0450is7-4nod",
+      "name": "75HP & 60HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV0450IS7-4NOD (SV0450IS7-4NOD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0450is7-4nod",
+      "recordPath": "equipment/ls-electric-article-sv0450is7-4nod.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0450is7-4nod.json"
+    },
+    {
+      "id": "ls-electric-article-sv0550is7-2so",
+      "name": "100HP & 75HP 230V LS Electric iS7 VFD, Inverter, AC Drive SV0550IS7-2SO (SV0550IS7-2SO)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0550is7-2so",
+      "recordPath": "equipment/ls-electric-article-sv0550is7-2so.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0550is7-2so.json"
+    },
+    {
+      "id": "ls-electric-article-sv0550is7-4nod",
+      "name": "100HP & 75HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV0550IS7-4NOD (SV0550IS7-4NOD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0550is7-4nod",
+      "recordPath": "equipment/ls-electric-article-sv0550is7-4nod.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0550is7-4nod.json"
+    },
+    {
+      "id": "ls-electric-article-sv0750is7-2so",
+      "name": "125HP & 100HP 230V LS Electric iS7 VFD, Inverter, AC Drive SV0750IS7-2SO (SV0750IS7-2SO)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0750is7-2so",
+      "recordPath": "equipment/ls-electric-article-sv0750is7-2so.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0750is7-2so.json"
+    },
+    {
+      "id": "ls-electric-article-sv0750is7-4nod",
+      "name": "125HP & 100HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV0750IS7-4NOD (SV0750IS7-4NOD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0750is7-4nod",
+      "recordPath": "equipment/ls-electric-article-sv0750is7-4nod.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0750is7-4nod.json"
+    },
+    {
+      "id": "ls-electric-article-sv0900is7-4sod",
+      "name": "150HP & 125HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV0900IS7-4SOD (SV0900IS7-4SOD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv0900is7-4sod",
+      "recordPath": "equipment/ls-electric-article-sv0900is7-4sod.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv0900is7-4sod.json"
+    },
+    {
+      "id": "ls-electric-article-sv1100is7-4sod",
+      "name": "200HP & 150HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV1100IS7-4SOD (SV1100IS7-4SOD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv1100is7-4sod",
+      "recordPath": "equipment/ls-electric-article-sv1100is7-4sod.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv1100is7-4sod.json"
+    },
+    {
+      "id": "ls-electric-article-sv1320is7-4sod",
+      "name": "250HP & 200HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV1320IS7-4SOD (SV1320IS7-4SOD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv1320is7-4sod",
+      "recordPath": "equipment/ls-electric-article-sv1320is7-4sod.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv1320is7-4sod.json"
+    },
+    {
+      "id": "ls-electric-article-sv1600is7-4sod",
+      "name": "300HP & 250HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV1600IS7-4SOD (SV1600IS7-4SOD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv1600is7-4sod",
+      "recordPath": "equipment/ls-electric-article-sv1600is7-4sod.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv1600is7-4sod.json"
+    },
+    {
+      "id": "ls-electric-article-sv1850is7-4sod",
+      "name": "350HP & 300HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV1850IS7-4SOD (SV1850IS7-4SOD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv1850is7-4sod",
+      "recordPath": "equipment/ls-electric-article-sv1850is7-4sod.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv1850is7-4sod.json"
+    },
+    {
+      "id": "ls-electric-article-sv2200is7-4sod",
+      "name": "400HP & 350HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV2200IS7-4SOD (SV2200IS7-4SOD)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv2200is7-4sod",
+      "recordPath": "equipment/ls-electric-article-sv2200is7-4sod.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv2200is7-4sod.json"
+    },
+    {
+      "id": "ls-electric-article-sv2800is7-4so",
+      "name": "500HP & 400HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV2800IS7-4SO (SV2800IS7-4SO)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv2800is7-4so",
+      "recordPath": "equipment/ls-electric-article-sv2800is7-4so.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv2800is7-4so.json"
+    },
+    {
+      "id": "ls-electric-article-sv3150is7-4so",
+      "name": "600HP & 500HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV3150IS7-4SO (SV3150IS7-4SO)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv3150is7-4so",
+      "recordPath": "equipment/ls-electric-article-sv3150is7-4so.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv3150is7-4so.json"
+    },
+    {
+      "id": "ls-electric-article-sv3750is7-4so",
+      "name": "700HP & 600HP 460V LS Electric iS7 VFD, Inverter, AC Drive SV3750IS7-4SO (SV3750IS7-4SO)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-sv3750is7-4so",
+      "recordPath": "equipment/ls-electric-article-sv3750is7-4so.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-sv3750is7-4so.json"
+    },
+    {
+      "id": "ls-electric-article-lslv1850h100-4cofd-plus",
+      "name": "300HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV1850H100-4COFD(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv1850h100-4cofd-plus",
+      "recordPath": "equipment/ls-electric-article-lslv1850h100-4cofd-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv1850h100-4cofd-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv2500h100-4cofd-plus",
+      "name": "400HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV2500H100-4COFD(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv2500h100-4cofd-plus",
+      "recordPath": "equipment/ls-electric-article-lslv2500h100-4cofd-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv2500h100-4cofd-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv3150h100-4cofd-plus",
+      "name": "500HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV3150H100-4COFD(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv3150h100-4cofd-plus",
+      "recordPath": "equipment/ls-electric-article-lslv3150h100-4cofd-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv3150h100-4cofd-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv3550h100-4cofd-plus",
+      "name": "550HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV3550H100-4COFD(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv3550h100-4cofd-plus",
+      "recordPath": "equipment/ls-electric-article-lslv3550h100-4cofd-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv3550h100-4cofd-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv4000h100-4cofd-plus",
+      "name": "650HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV4000H100-4COFD(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv4000h100-4cofd-plus",
+      "recordPath": "equipment/ls-electric-article-lslv4000h100-4cofd-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv4000h100-4cofd-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv5000h100-4cofd-plus",
+      "name": "800HP 460V LS Electric H100 VFD, Inverter, AC Drive (LSLV5000H100-4COFD(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv5000h100-4cofd-plus",
+      "recordPath": "equipment/ls-electric-article-lslv5000h100-4cofd-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv5000h100-4cofd-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0022h100-2conn-plus",
+      "name": "3HP 230V LS Electric H100 VFD, Inverter, AC Drive (LSLV0022H100-2CONN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0022h100-2conn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0022h100-2conn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0022h100-2conn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0037h100-2conn-plus",
+      "name": "5HP 230V LS Electric H100 VFD, Inverter, AC Drive (LSLV0037H100-2CONN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0037h100-2conn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0037h100-2conn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0037h100-2conn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0075h100-2conn-plus",
+      "name": "10HP 230V LS Electric H100 VFD, Inverter, AC Drive (LSLV0075H100-2CONN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0075h100-2conn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0075h100-2conn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0075h100-2conn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0110h100-2conn-plus",
+      "name": "15HP 230V LS Electric H100 VFD, Inverter, AC Drive (LSLV0110H100-2CONN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0110h100-2conn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0110h100-2conn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0110h100-2conn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0150h100-2conn-plus",
+      "name": "20HP 230V LS Electric H100 VFD, Inverter, AC Drive (LSLV0150H100-2CONN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0150h100-2conn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0150h100-2conn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0150h100-2conn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0185h100-2conn-plus",
+      "name": "25HP 230V LS Electric H100 VFD, Inverter, AC Drive (LSLV0185H100-2CONN(PLUS))",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0185h100-2conn-plus",
+      "recordPath": "equipment/ls-electric-article-lslv0185h100-2conn-plus.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0185h100-2conn-plus.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0001m100-1eofna",
+      "name": "1/8HP 230V LS Electric M100 VFD, Inverter, AC Drive LSLV0001M100-1EOFNA (LSLV0001M100-1EOFNA)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0001m100-1eofna",
+      "recordPath": "equipment/ls-electric-article-lslv0001m100-1eofna.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0001m100-1eofna.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0002m100-1eofna",
+      "name": "1/4HP 230V LS Electric M100 VFD, Inverter, AC Drive LSLV0002M100-1EOFNA (LSLV0002M100-1EOFNA)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0002m100-1eofna",
+      "recordPath": "equipment/ls-electric-article-lslv0002m100-1eofna.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0002m100-1eofna.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0004m100-1eofna",
+      "name": "1/2HP 230V LS Electric M100 VFD, Inverter, AC Drive LSLV0004M100-1EOFNA (LSLV0004M100-1EOFNA)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0004m100-1eofna",
+      "recordPath": "equipment/ls-electric-article-lslv0004m100-1eofna.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0004m100-1eofna.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0008m100-1eofna",
+      "name": "1HP 230V LS Electric M100 VFD, Inverter, AC Drive LSLV0008M100-1EOFNA (LSLV0008M100-1EOFNA)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0008m100-1eofna",
+      "recordPath": "equipment/ls-electric-article-lslv0008m100-1eofna.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0008m100-1eofna.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0015m100-1eofna",
+      "name": "2HP 230V LS Electric M100 VFD, Inverter, AC Drive LSLV0015M100-1EOFNA (LSLV0015M100-1EOFNA)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0015m100-1eofna",
+      "recordPath": "equipment/ls-electric-article-lslv0015m100-1eofna.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0015m100-1eofna.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0022m100-1eofna",
+      "name": "3HP 230V LS Electric M100 VFD, Inverter, AC Drive LSLV0022M100-1EOFNA (LSLV0022M100-1EOFNA)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0022m100-1eofna",
+      "recordPath": "equipment/ls-electric-article-lslv0022m100-1eofna.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0022m100-1eofna.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0004g100-2eonn",
+      "name": "LSLV0004G100-2EONN 1HP & 1/2HP 230V LS Electric G100 VFD, Inverter, AC Drive (LSLV0004G100-2EONN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0004g100-2eonn",
+      "recordPath": "equipment/ls-electric-article-lslv0004g100-2eonn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0004g100-2eonn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0004g100-4eofn",
+      "name": "1HP & 0.5HP 460V LS Electric G100 VFD, Inverter, AC Drive LSLV0004G100-4EOFN (LSLV0004G100-4EOFN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0004g100-4eofn",
+      "recordPath": "equipment/ls-electric-article-lslv0004g100-4eofn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0004g100-4eofn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0008g100-2eonn",
+      "name": "2HP & 1HP 230V LS Electric G100 VFD, Inverter, AC Drive LSLV0008G100-2EONN (LSLV0008G100-2EONN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0008g100-2eonn",
+      "recordPath": "equipment/ls-electric-article-lslv0008g100-2eonn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0008g100-2eonn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0008g100-4eofn",
+      "name": "2HP & 1HP 460V LS Electric G100 VFD, Inverter, AC Drive LSLV0008G100-4EOFN (LSLV0008G100-4EOFN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0008g100-4eofn",
+      "recordPath": "equipment/ls-electric-article-lslv0008g100-4eofn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0008g100-4eofn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0015g100-2eonn",
+      "name": "3HP & 2HP 230V LS Electric G100 VFD, Inverter, AC Drive LSLV0015G100-2EONN (LSLV0015G100-2EONN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0015g100-2eonn",
+      "recordPath": "equipment/ls-electric-article-lslv0015g100-2eonn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0015g100-2eonn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0015g100-4eofn",
+      "name": "3HP & 2HP 460V LS Electric G100 VFD, Inverter, AC Drive LSLV0015G100-4EOFN (LSLV0015G100-4EOFN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0015g100-4eofn",
+      "recordPath": "equipment/ls-electric-article-lslv0015g100-4eofn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0015g100-4eofn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0022g100-2eonn",
+      "name": "5HP & 3HP 230V LS Electric G100 VFD, Inverter, AC Drive LSLV0022G100-2EONN (LSLV0022G100-2EONN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0022g100-2eonn",
+      "recordPath": "equipment/ls-electric-article-lslv0022g100-2eonn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0022g100-2eonn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0022g100-4eofn",
+      "name": "5HP & 3HP 460V LS Electric G100 VFD, Inverter, AC Drive LSLV0022G100-4EOFN (LSLV0022G100-4EOFN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0022g100-4eofn",
+      "recordPath": "equipment/ls-electric-article-lslv0022g100-4eofn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0022g100-4eofn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0040g100-2eonn",
+      "name": "7.5HP & 5HP 230V LS Electric G100 VFD, Inverter, AC Drive LSLV0040G100-2EONN (LSLV0040G100-2EONN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0040g100-2eonn",
+      "recordPath": "equipment/ls-electric-article-lslv0040g100-2eonn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0040g100-2eonn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0040g100-4eofn",
+      "name": "7.5HP & 5HP 460V LS Electric G100 VFD, Inverter, AC Drive LSLV0040G100-4EOFN (LSLV0040G100-4EOFN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0040g100-4eofn",
+      "recordPath": "equipment/ls-electric-article-lslv0040g100-4eofn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0040g100-4eofn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0055g100-2eonn",
+      "name": "10HP & 7.5HP 230V LS Electric G100 VFD, Inverter, AC Drive LSLV0055G100-2EONN (LSLV0055G100-2EONN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0055g100-2eonn",
+      "recordPath": "equipment/ls-electric-article-lslv0055g100-2eonn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0055g100-2eonn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0055g100-4eofn",
+      "name": "10HP & 7.5HP 460V LS Electric G100 VFD, Inverter, AC Drive LSLV0055G100-4EOFN (LSLV0055G100-4EOFN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0055g100-4eofn",
+      "recordPath": "equipment/ls-electric-article-lslv0055g100-4eofn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0055g100-4eofn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0075g100-2eonn",
+      "name": "15HP & 10HP 230V LS Electric G100 VFD, Inverter, AC Drive LSLV0075G100-2EONN (LSLV0075G100-2EONN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0075g100-2eonn",
+      "recordPath": "equipment/ls-electric-article-lslv0075g100-2eonn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0075g100-2eonn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0075g100-4eofn",
+      "name": "15HP & 10HP 460V LS Electric G100 VFD, Inverter, AC Drive LSLV0075G100-4EOFN (LSLV0075G100-4EOFN)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0075g100-4eofn",
+      "recordPath": "equipment/ls-electric-article-lslv0075g100-4eofn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0075g100-4eofn.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0004s100-1eofns",
+      "name": "1HP & 1/2HP 230V LS Electric S100 VFD, Inverter, AC Drive LSLV0004S100-1EOFNS (LSLV0004S100-1EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0004s100-1eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0004s100-1eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0004s100-1eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0004s100-1eonns",
+      "name": "1HP & 1/2HP 230V LS Electric S100 VFD, Inverter, AC Drive LSLV0004S100-1EONNS (LSLV0004S100-1EONNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0004s100-1eonns",
+      "recordPath": "equipment/ls-electric-article-lslv0004s100-1eonns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0004s100-1eonns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0004s100-4eofns",
+      "name": "1HP & 1/2HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0004S100-4EOFNS (LSLV0004S100-4EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0004s100-4eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0004s100-4eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0004s100-4eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0004s100-4eonns",
+      "name": "1HP & 1/2HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0004S100-4EONNS (LSLV0004S100-4EONNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0004s100-4eonns",
+      "recordPath": "equipment/ls-electric-article-lslv0004s100-4eonns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0004s100-4eonns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0004s100-4exfns",
+      "name": "1/2HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0004S100-4EXFNS (LSLV0004S100-4EXFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0004s100-4exfns",
+      "recordPath": "equipment/ls-electric-article-lslv0004s100-4exfns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0004s100-4exfns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0008s100-1eofns",
+      "name": "2HP & 1HP 230V LS Electric S100 VFD, Inverter, AC Drive LSLV0008S100-1EOFNS (LSLV0008S100-1EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0008s100-1eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0008s100-1eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0008s100-1eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0008s100-1eonns",
+      "name": "2HP & 1HP 230V LS Electric S100 VFD, Inverter, AC Drive LSLV0008S100-1EONNS (LSLV0008S100-1EONNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0008s100-1eonns",
+      "recordPath": "equipment/ls-electric-article-lslv0008s100-1eonns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0008s100-1eonns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0008s100-4eofns",
+      "name": "2HP & 1HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0008S100-4EOFNS (LSLV0008S100-4EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0008s100-4eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0008s100-4eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0008s100-4eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0008s100-4eonns",
+      "name": "2HP & 1HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0008S100-4EONNS (LSLV0008S100-4EONNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0008s100-4eonns",
+      "recordPath": "equipment/ls-electric-article-lslv0008s100-4eonns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0008s100-4eonns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0008s100-4exfns",
+      "name": "1HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0008S100-4EXFNS (LSLV0008S100-4EXFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0008s100-4exfns",
+      "recordPath": "equipment/ls-electric-article-lslv0008s100-4exfns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0008s100-4exfns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0015s100-1eofns",
+      "name": "3HP & 2HP 230V LS Electric S100 VFD, Inverter, AC Drive LSLV0015S100-1EOFNS (LSLV0015S100-1EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0015s100-1eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0015s100-1eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0015s100-1eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0015s100-1eonns",
+      "name": "3HP & 2HP 230V LS Electric S100 VFD, Inverter, AC Drive LSLV0015S100-1EONNS (LSLV0015S100-1EONNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0015s100-1eonns",
+      "recordPath": "equipment/ls-electric-article-lslv0015s100-1eonns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0015s100-1eonns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0015s100-4eofns",
+      "name": "3HP & 2HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0015S100-4EOFNS (LSLV0015S100-4EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0015s100-4eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0015s100-4eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0015s100-4eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0015s100-4eonns",
+      "name": "3HP & 2HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0015S100-4EONNS (LSLV0015S100-4EONNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0015s100-4eonns",
+      "recordPath": "equipment/ls-electric-article-lslv0015s100-4eonns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0015s100-4eonns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0015s100-4exfns",
+      "name": "2HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0015S100-4EXFNS (LSLV0015S100-4EXFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0015s100-4exfns",
+      "recordPath": "equipment/ls-electric-article-lslv0015s100-4exfns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0015s100-4exfns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0022s100-1eofns",
+      "name": "5HP & 3HP 230V LS Electric S100 VFD, Inverter, AC Drive LSLV0022S100-1EOFNS (LSLV0022S100-1EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0022s100-1eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0022s100-1eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0022s100-1eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0022s100-1eonns",
+      "name": "5HP & 3HP 230V LS Electric S100 VFD, Inverter, AC Drive LSLV0022S100-1EONNS (LSLV0022S100-1EONNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0022s100-1eonns",
+      "recordPath": "equipment/ls-electric-article-lslv0022s100-1eonns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0022s100-1eonns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0022s100-4eofns",
+      "name": "5HP & 3HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0022S100-4EOFNS (LSLV0022S100-4EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0022s100-4eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0022s100-4eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0022s100-4eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0022s100-4eonns",
+      "name": "5HP & 3HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0022S100-4EONNS (LSLV0022S100-4EONNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0022s100-4eonns",
+      "recordPath": "equipment/ls-electric-article-lslv0022s100-4eonns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0022s100-4eonns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0022s100-4exfns",
+      "name": "3HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0022S100-4EXFNS (LSLV0022S100-4EXFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0022s100-4exfns",
+      "recordPath": "equipment/ls-electric-article-lslv0022s100-4exfns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0022s100-4exfns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0037s100-4eofns",
+      "name": "5HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0037S100-4EOFNS (LSLV0037S100-4EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0037s100-4eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0037s100-4eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0037s100-4eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0037s100-4eonns",
+      "name": "5HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0037S100-4EONNS (LSLV0037S100-4EONNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0037s100-4eonns",
+      "recordPath": "equipment/ls-electric-article-lslv0037s100-4eonns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0037s100-4eonns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0037s100-4exfns",
+      "name": "5HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0037S100-4EXFNS (LSLV0037S100-4EXFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0037s100-4exfns",
+      "recordPath": "equipment/ls-electric-article-lslv0037s100-4exfns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0037s100-4exfns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0040s100-4eofns",
+      "name": "7.5HP & 5HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0040S100-4EOFNS (LSLV0040S100-4EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0040s100-4eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0040s100-4eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0040s100-4eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0040s100-4eonns",
+      "name": "7.5HP & 5HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0040S100-4EONNS (LSLV0040S100-4EONNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0040s100-4eonns",
+      "recordPath": "equipment/ls-electric-article-lslv0040s100-4eonns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0040s100-4eonns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0055s100-4eofns",
+      "name": "10HP & 7.5HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0055S100-4EOFNS (LSLV0055S100-4EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0055s100-4eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0055s100-4eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0055s100-4eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0055s100-4exfns",
+      "name": "7.5HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0055S100-4EXFNS (LSLV0055S100-4EXFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0055s100-4exfns",
+      "recordPath": "equipment/ls-electric-article-lslv0055s100-4exfns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0055s100-4exfns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0075s100-4eofns",
+      "name": "15HP & 10HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0075S100-4EOFNS (LSLV0075S100-4EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0075s100-4eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0075s100-4eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0075s100-4eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0075s100-4exfns",
+      "name": "10HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0075S100-4EXFNS (LSLV0075S100-4EXFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0075s100-4exfns",
+      "recordPath": "equipment/ls-electric-article-lslv0075s100-4exfns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0075s100-4exfns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0110s100-4eofns",
+      "name": "20HP & 15HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0110S100-4EOFNS (LSLV0110S100-4EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0110s100-4eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0110s100-4eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0110s100-4eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0110s100-4exfns",
+      "name": "15HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0110S100-4EXFNS (LSLV0110S100-4EXFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0110s100-4exfns",
+      "recordPath": "equipment/ls-electric-article-lslv0110s100-4exfns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0110s100-4exfns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0150s100-4eofns",
+      "name": "25HP & 20HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0150S100-4EOFNS (LSLV0150S100-4EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0150s100-4eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0150s100-4eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0150s100-4eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0150s100-4exfns",
+      "name": "20HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0150S100-4EXFNS (LSLV0150S100-4EXFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0150s100-4exfns",
+      "recordPath": "equipment/ls-electric-article-lslv0150s100-4exfns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0150s100-4exfns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0185s100-4eofns",
+      "name": "30HP & 25HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0185S100-4EOFNS (LSLV0185S100-4EOFNS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0185s100-4eofns",
+      "recordPath": "equipment/ls-electric-article-lslv0185s100-4eofns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0185s100-4eofns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0220s100-4exnns",
+      "name": "LSLV0220S100-4EXNNS — S100",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0220s100-4exnns",
+      "recordPath": "equipment/ls-electric-article-lslv0220s100-4exnns.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0220s100-4exnns.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0300s100-4cofds",
+      "name": "50HP & 40HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0300S100-4COFDS (LSLV0300S100-4COFDS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0300s100-4cofds",
+      "recordPath": "equipment/ls-electric-article-lslv0300s100-4cofds.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0300s100-4cofds.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0300s100-4conds",
+      "name": "50HP & 40HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0300S100-4CONDS (LSLV0300S100-4CONDS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0300s100-4conds",
+      "recordPath": "equipment/ls-electric-article-lslv0300s100-4conds.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0300s100-4conds.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0370s100-4cofds",
+      "name": "60HP & 50HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0370S100-4COFDS (LSLV0370S100-4COFDS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0370s100-4cofds",
+      "recordPath": "equipment/ls-electric-article-lslv0370s100-4cofds.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0370s100-4cofds.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0370s100-4conds",
+      "name": "60HP & 50HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0370S100-4CONDS (LSLV0370S100-4CONDS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0370s100-4conds",
+      "recordPath": "equipment/ls-electric-article-lslv0370s100-4conds.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0370s100-4conds.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0450s100-4cofds",
+      "name": "75HP & 60HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0450S100-4COFDS (LSLV0450S100-4COFDS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0450s100-4cofds",
+      "recordPath": "equipment/ls-electric-article-lslv0450s100-4cofds.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0450s100-4cofds.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0450s100-4conds",
+      "name": "75HP & 60HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0450S100-4CONDS (LSLV0450S100-4CONDS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0450s100-4conds",
+      "recordPath": "equipment/ls-electric-article-lslv0450s100-4conds.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0450s100-4conds.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0550s100-4conds",
+      "name": "100HP & 75HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0550S100-4CONDS (LSLV0550S100-4CONDS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0550s100-4conds",
+      "recordPath": "equipment/ls-electric-article-lslv0550s100-4conds.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0550s100-4conds.json"
+    },
+    {
+      "id": "ls-electric-article-lslv0750s100-4conds",
+      "name": "120HP & 100HP 460V LS Electric S100 VFD, Inverter, AC Drive LSLV0750S100-4CONDS (LSLV0750S100-4CONDS)",
+      "manufacturer": "LS ELECTRIC",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0750s100-4conds",
+      "recordPath": "equipment/ls-electric-article-lslv0750s100-4conds.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0750s100-4conds.json"
+    },
+    {
+      "id": "schneider-electric-article-atv310hd11n4e",
+      "name": "ATV310HD11N4E — Variable speed drive, Altivar 310, heavy duty, 11kW, 15hp, normal duty, 15kW, 20hp, 380 to 460V, without EMC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv310hd11n4e",
+      "recordPath": "equipment/schneider-electric-article-atv310hd11n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv310hd11n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950d18n4",
+      "name": "ATV950D18N4 — variable speed drive, Altivar Process ATV900, ATV950, 18.5kW, 400 to 480V, with braking unit, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950d18n4",
+      "recordPath": "equipment/schneider-electric-article-atv950d18n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950d18n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv9a0c63q6",
+      "name": "ATV9A0C63Q6 — Variable speed drive, Altivar Process ATV900, APM, single 690 V, 630 kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv9a0c63q6",
+      "recordPath": "equipment/schneider-electric-article-atv9a0c63q6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv9a0c63q6.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c11q4x1",
+      "name": "ATV980C11Q4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System, 110/90kW, 400V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c11q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c11q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c11q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c13q4x1",
+      "name": "ATV980C13Q4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System, 132/110kW, 400V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c13q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c13q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c13q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c31q4x1",
+      "name": "ATV980C31Q4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System, 315/250kW, 400V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c31q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c31q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c31q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c35q4x1",
+      "name": "ATV980C35Q4X1 — Variable speed drive, Altivar Process ATV900, Regenerative System ATV980, 355 to 280kW, 400V, with CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c35q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c35q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c35q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c56q4x1",
+      "name": "ATV980C56Q4X1 — Variable speed drive, Altivar Process ATV900, Regenerative System ATV980, 560/450 kW, 400 V with CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c56q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c56q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c56q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c71q4x1",
+      "name": "ATV980C71Q4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System, 710/560kW, 400V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c71q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c71q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c71q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c80q4x1",
+      "name": "ATV980C80Q4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System, 800/630kW, 400V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c80q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c80q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c80q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c11t4x1",
+      "name": "ATV980C11T4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System, 132/110 kW, 480 V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c11t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c11t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c11t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c20t4x1",
+      "name": "ATV980C20T4X1 — Variable speed drive, Altivar Process ATV900, Regenerative System ATV980 -220/180 kW, 480 V with CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c20t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c20t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c20t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c31t4x1",
+      "name": "ATV980C31T4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System, 355/280 kW, 480 V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c31t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c31t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c31t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c35t4x1",
+      "name": "ATV980C35T4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System, 400/315 kW, 480 V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c35t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c35t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c35t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c45t4x1",
+      "name": "ATV980C45T4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System, 500/400 kW, 480 V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c45t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c45t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c45t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c56t4x1",
+      "name": "ATV980C56T4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System, 630/500 kW, 480 V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c56t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c56t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c56t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950c16n4f",
+      "name": "ATV950C16N4F — variable speed drive, Altivar Process ATV900, floor standing ATV950, 160kW, 400 to 440V, without braking unit, IP54",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950c16n4f",
+      "recordPath": "equipment/schneider-electric-article-atv950c16n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950c16n4f.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950c20n4f",
+      "name": "ATV950C20N4F — variable speed drive, Altivar Process ATV900, floor standing ATV950, 200kW, 400 to 440V, without braking unit, IP54",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950c20n4f",
+      "recordPath": "equipment/schneider-electric-article-atv950c20n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950c20n4f.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950c25n4f",
+      "name": "ATV950C25N4F — variable speed drive, Altivar Process ATV900, floor standing ATV950, 250kW, 400 to 440V, without braking unit, IP54",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950c25n4f",
+      "recordPath": "equipment/schneider-electric-article-atv950c25n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950c25n4f.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950c31n4f",
+      "name": "ATV950C31N4F — floor standing drive, ATV950, 315kW, 400/440V, w/o braking unit, IP54",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950c31n4f",
+      "recordPath": "equipment/schneider-electric-article-atv950c31n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950c31n4f.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930d11y6",
+      "name": "ATV930D11Y6 — variable speed drive, Altivar Process ATV900, ATV930, 11kW, 15hp, 500 to 690V, IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930d11y6",
+      "recordPath": "equipment/schneider-electric-article-atv930d11y6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930d11y6.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930d22n4",
+      "name": "ATV930D22N4 — Variable Speed Drive, Altivar Process ATV900, ATV930, 22kW, 400 to 480V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930d22n4",
+      "recordPath": "equipment/schneider-electric-article-atv930d22n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930d22n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930u07n4",
+      "name": "ATV930U07N4 — variable speed drive, ATV930, 0,75kW, 400/480V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930u07n4",
+      "recordPath": "equipment/schneider-electric-article-atv930u07n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930u07n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930u22n4",
+      "name": "ATV930U22N4 — Variable Speed Drive, Altivar Process ATV900, ATV930, 2.2kW, 400 to 480V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930u22n4",
+      "recordPath": "equipment/schneider-electric-article-atv930u22n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930u22n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930u30n4",
+      "name": "ATV930U30N4 — Variable Speed Drive, Altivar Process ATV900, ATV930, 3kW, 400 to 480V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930u30n4",
+      "recordPath": "equipment/schneider-electric-article-atv930u30n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930u30n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930u40n4",
+      "name": "ATV930U40N4 — Variable Speed Drive, Altivar Process ATV900, ATV930, 4kW, 400 to 480V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930u40n4",
+      "recordPath": "equipment/schneider-electric-article-atv930u40n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930u40n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930u55n4",
+      "name": "ATV930U55N4 — Variable Speed Drive, Altivar Process ATV900, ATV930, 5.5kW, 400 to 480V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930u55n4",
+      "recordPath": "equipment/schneider-electric-article-atv930u55n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930u55n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930u75n4",
+      "name": "ATV930U75N4 — variable speed drive, Altivar Process ATV900, ATV930, 7.5kW, 400 to 480V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930u75n4",
+      "recordPath": "equipment/schneider-electric-article-atv930u75n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930u75n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950d15n4u",
+      "name": "ATV950D15N4U — variable speed drive, Altivar Process ATV900, ATV950, 15kW, 20hp, 380 to 480V, IP55, UL type 12",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950d15n4u",
+      "recordPath": "equipment/schneider-electric-article-atv950d15n4u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950d15n4u.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a9203",
+      "name": "VW3A9203 — kit for UL type 1 conformity, Altivar, for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a9203",
+      "recordPath": "equipment/schneider-electric-article-vw3a9203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a9203.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a9206",
+      "name": "VW3A9206 — Kit for UL type 1 conformity - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a9206",
+      "recordPath": "equipment/schneider-electric-article-vw3a9206.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a9206.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u75m3c",
+      "name": "ATV320U75M3C — variable speed drive, Altivar Machine ATV320, 7.5kW, 200 to 240V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u75m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320u75m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u75m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4430",
+      "name": "VW3A4430 — Altivar Machine ATV340, plate for EMC mounting, for variable speed drive, Size 1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4430",
+      "recordPath": "equipment/schneider-electric-article-vw3a4430.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4430.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a47804",
+      "name": "VW3A47804 — Altivar Easy 610, Altivar Process ATV600, Altivar Process ATV900, Altivar Machine ATV340, EMC plate, 30 kW...45 kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a47804",
+      "recordPath": "equipment/schneider-electric-article-vw3a47804.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a47804.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7703",
+      "name": "VW3A7703 — braking resistor - IP 20 - 28 Ohm - 200 W",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7703",
+      "recordPath": "equipment/schneider-electric-article-vw3a7703.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7703.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7603r30",
+      "name": "VW3A7603R30 — braking resistor - 27 ohm - 200 W - cable 3 m - IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7603r30",
+      "recordPath": "equipment/schneider-electric-article-vw3a7603r30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7603r30.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7604r30",
+      "name": "VW3A7604R30 — braking resistor - 27 ohm - 400 W - cable 3 m - IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7604r30",
+      "recordPath": "equipment/schneider-electric-article-vw3a7604r30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7604r30.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7605r30",
+      "name": "VW3A7605R30 — braking resistor - 72 ohm - 100 W - cable 3 m - IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7605r30",
+      "recordPath": "equipment/schneider-electric-article-vw3a7605r30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7605r30.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7607r30",
+      "name": "VW3A7607R30 — braking resistor - 72 ohm - 400 W - cable 3 m - IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7607r30",
+      "recordPath": "equipment/schneider-electric-article-vw3a7607r30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7607r30.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7608r30",
+      "name": "VW3A7608R30 — Jarruvastus 100 Ohm 100 W Kaapeli 3m IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7608r30",
+      "recordPath": "equipment/schneider-electric-article-vw3a7608r30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7608r30.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-cs84-012-60",
+      "name": "FR-CS84-012-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-cs84-012-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-cs84-012-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-cs84-012-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e860-0040",
+      "name": "FR-E860-0040 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e860-0040",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e860-0040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e860-0040.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-cs82s-025-60",
+      "name": "FR-CS82S-025-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-cs82s-025-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-cs82s-025-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-cs82s-025-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-cs84-022-60",
+      "name": "FR-CS84-022-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-cs84-022-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-cs84-022-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-cs84-022-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-bu2-15k",
+      "name": "FR-BU2-15K — Mitsubishi Electric inverter brake unit",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-bu2-15k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-bu2-15k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-bu2-15k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-bu2-h280k",
+      "name": "FR-BU2-H280K — Mitsubishi Electric inverter brake unit",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-bu2-h280k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-bu2-h280k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-bu2-h280k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0175",
+      "name": "FR-E820-0175 — Mitsubishi Electric frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0175",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0175.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0175.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0240",
+      "name": "FR-E820-0240 — Mitsubishi Electric frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0240",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0240.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0330",
+      "name": "FR-E820-0330 — Mitsubishi Electric frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0330",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0330.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0600",
+      "name": "FR-E820-0600 — Mitsubishi Electric frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0600",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0600.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0760",
+      "name": "FR-E820-0760 — Mitsubishi Electric frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0760",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0760.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0760.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0900",
+      "name": "FR-E820-0900 — Mitsubishi Electric frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0900",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0900.json"
+    },
+    {
+      "id": "danfoss-article-131b5481",
+      "name": "131B5481 — FC-102P18KT4E55H3XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b5481",
+      "recordPath": "equipment/danfoss-article-131b5481.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b5481.json"
+    },
+    {
+      "id": "danfoss-article-134g0153",
+      "name": "134G0153 — VLT® HVAC Drive FC- 102, (N110) 110 KW / 150 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, D3H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134g0153",
+      "recordPath": "equipment/danfoss-article-134g0153.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134g0153.json"
+    },
+    {
+      "id": "danfoss-article-134u7944",
+      "name": "134U7944 — VLT® Midi Drive FC- 280, 0.75 kW / 1.0 HP, Three phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7944",
+      "recordPath": "equipment/danfoss-article-134u7944.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7944.json"
+    },
+    {
+      "id": "danfoss-article-134u7947",
+      "name": "134U7947 — VLT® Midi Drive FC- 280, 2.2 kW / 3.0 HP, Three phase 200-240 VAC, IP20 / Chassis, K2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7947",
+      "recordPath": "equipment/danfoss-article-134u7947.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7947.json"
+    },
+    {
+      "id": "danfoss-article-134x3042",
+      "name": "134X3042 — VLT® Midi Drive FC- 280, 0.37 kW / 0.50 HP, Single phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x3042",
+      "recordPath": "equipment/danfoss-article-134x3042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x3042.json"
+    },
+    {
+      "id": "danfoss-article-134x3055",
+      "name": "134X3055 — VLT® Midi Drive FC- 280, 1.1 kW / 1.5 HP, Single phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x3055",
+      "recordPath": "equipment/danfoss-article-134x3055.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x3055.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00770-e2-60",
+      "name": "FR-F840-00770-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00770-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00770-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00770-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00930-e2-60",
+      "name": "FR-F840-00930-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00930-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00930-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00930-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-01160-e2-60",
+      "name": "FR-F840-01160-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-01160-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-01160-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-01160-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-04810-e2-60",
+      "name": "FR-F840-04810-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-04810-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-04810-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-04810-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-05470-e2-60",
+      "name": "FR-F840-05470-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-05470-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-05470-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-05470-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-06100-e2-60",
+      "name": "FR-F840-06100-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-06100-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-06100-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-06100-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-06830-e2-60",
+      "name": "FR-F840-06830-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-06830-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-06830-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-06830-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f846-00083-e2-60l2-s6",
+      "name": "FR-F846-00083-E2-60L2-S6 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f846-00083-e2-60l2-s6",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f846-00083-e2-60l2-s6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f846-00083-e2-60l2-s6.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f846-00126-e2-60l2",
+      "name": "FR-F846-00126-E2-60L2 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f846-00126-e2-60l2",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f846-00126-e2-60l2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f846-00126-e2-60l2.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f846-01800-e2-60l2",
+      "name": "FR-F846-01800-E2-60L2 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f846-01800-e2-60l2",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f846-01800-e2-60l2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f846-01800-e2-60l2.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a846-00170-5-5k",
+      "name": "FR-A846-00170(5.5K) — FR-A846-5.5K (00170)",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a846-00170-5-5k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a846-00170-5-5k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a846-00170-5-5k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a846-00250-7-5k",
+      "name": "FR-A846-00250(7.5K) — FR-A846-7.5K (00250)",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a846-00250-7-5k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a846-00250-7-5k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a846-00250-7-5k.json"
+    }
+  ]
+}

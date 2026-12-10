@@ -2351,6 +2351,28 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4",
       "recordPath": "equipment/mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4.json"
+    },
+    {
+      "id": "schneider-electric-article-wpcavups-ug-01",
+      "name": "WPCAVUPS-UG-01 — 1 - Pre-Contract Audit for 1 - UPS up to 40 kVA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-wpcavups-ug-01",
+      "recordPath": "equipment/schneider-electric-article-wpcavups-ug-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-wpcavups-ug-01.json"
+    },
+    {
+      "id": "schneider-electric-article-wassemups-3r-sb-00",
+      "name": "WASSEMUPS-3R-SB-00 — Scheduled 5X8 assembly service and Power-Up service",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-wassemups-3r-sb-00",
+      "recordPath": "equipment/schneider-electric-article-wassemups-3r-sb-00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-wassemups-3r-sb-00.json"
     }
   ]
 }

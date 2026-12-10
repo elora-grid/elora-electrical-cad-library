@@ -189,6 +189,645 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/prysmian-article-17497-547000",
       "recordPath": "equipment/prysmian-article-17497-547000.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/prysmian-article-17497-547000.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434201",
+      "name": "LV434201 — ULP wiring accessory, ComPacT NSX, NSX cord, 1.3m length, voltage below 480VAC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434201",
+      "recordPath": "equipment/schneider-electric-article-lv434201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434201.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434200",
+      "name": "LV434200 — ULP wiring accessory, ComPacT NSX, NSX cord, 0.35m length, voltage below 480VAC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434200",
+      "recordPath": "equipment/schneider-electric-article-lv434200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434200.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434204",
+      "name": "LV434204 — communication terminal block, insulated NSX cord, ComPact NSX, system voltage above 480 V AC, 1.3 m length",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434204",
+      "recordPath": "equipment/schneider-electric-article-lv434204.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434204.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434210",
+      "name": "LV434210 — power supply connector, ComPact NSX, 24VDC, for MicroLogic 5/6",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434210",
+      "recordPath": "equipment/schneider-electric-article-lv434210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434210.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429247",
+      "name": "LV429247 — aluminium bare cable connectors, ComPact NSX, for 1 cable 120 mm² to 185 mm², 250 A, set of 2 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429247",
+      "recordPath": "equipment/schneider-electric-article-lv429247.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429247.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432481",
+      "name": "LV432481 — bare cable connectors, Compact NSX 400/630, aluminium, 2 cables 35 mm² to 300 mm², set of 3 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432481",
+      "recordPath": "equipment/schneider-electric-article-lv432481.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432481.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432502",
+      "name": "LV432502 — Crimp lugs for copper cable, ComPacT NSX400/630, 300mm², set of 3 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432502",
+      "recordPath": "equipment/schneider-electric-article-lv432502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432502.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432503",
+      "name": "LV432503 — Crimp lugs for copper cable, ComPacT NSX400/630, 300mm², set of 4 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432503",
+      "recordPath": "equipment/schneider-electric-article-lv432503.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432503.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432506",
+      "name": "LV432506 — Crimp lugs for aluminium cable, ComPacT NSX400/630, 300mm², set of 3 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432506",
+      "recordPath": "equipment/schneider-electric-article-lv432506.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432506.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp43bl",
+      "name": "NSYTRP43BL — Terminal block, Linergy TR, push-in type, feed through, 3 points, 4mm², blue, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp43bl",
+      "recordPath": "equipment/schneider-electric-article-nsytrp43bl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp43bl.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrr23",
+      "name": "NSYTRR23 — Terminal block, Linergy TR, spring type, feed through, 3 points, 2.5mm², grey, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrr23",
+      "recordPath": "equipment/schneider-electric-article-nsytrr23.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrr23.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrr44d",
+      "name": "NSYTRR44D — SPRING TERMINAL, DOUBLE LEVEL, 4 POINTS, 4MM², GREY",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrr44d",
+      "recordPath": "equipment/schneider-electric-article-nsytrr44d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrr44d.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv24d",
+      "name": "NSYTRV24D — Terminal block, Linergy TR, grey, 2.5mm², 2 levels connected, 4 points, set of 10",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv24d",
+      "recordPath": "equipment/schneider-electric-article-nsytrv24d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv24d.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv102",
+      "name": "NSYTRV102 — Terminal block, Linergy TR, grey, 10mm², passthrough, 2 points, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv102",
+      "recordPath": "equipment/schneider-electric-article-nsytrv102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv102.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv102pe",
+      "name": "NSYTRV102PE — Terminal block, Linergy TR, green-yellow, 10mm², protective earth, 2 points, Set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv102pe",
+      "recordPath": "equipment/schneider-electric-article-nsytrv102pe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv102pe.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv162",
+      "name": "NSYTRV162 — Terminal block, Linergy TR, grey, 16mm², passthrough, 2 points, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv162",
+      "recordPath": "equipment/schneider-electric-article-nsytrv162.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv162.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv162bl",
+      "name": "NSYTRV162BL — Terminal block, Linergy TR, blue, 16mm2, passthrough, 2 points, set of 10",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv162bl",
+      "recordPath": "equipment/schneider-electric-article-nsytrv162bl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv162bl.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv162pe",
+      "name": "NSYTRV162PE — Terminal block, Linergy TR, green-yellow, 16mm², protective earth, 2 points, Set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv162pe",
+      "recordPath": "equipment/schneider-electric-article-nsytrv162pe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv162pe.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv352pe",
+      "name": "NSYTRV352PE — Terminal block, Linergy TR, green-yellow, 35mm², protective earth, 2 points, Set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv352pe",
+      "recordPath": "equipment/schneider-electric-article-nsytrv352pe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv352pe.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv502",
+      "name": "NSYTRV502 — Terminal block, Linergy TR, grey, 50mm², passthrough, 2 points, set of 10",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv502",
+      "recordPath": "equipment/schneider-electric-article-nsytrv502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv502.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv502pe",
+      "name": "NSYTRV502PE — Terminal block, Linergy TR, green-yellow, 50mm², protective earth, 2 points, Set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv502pe",
+      "recordPath": "equipment/schneider-electric-article-nsytrv502pe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv502pe.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv702",
+      "name": "NSYTRV702 — Terminal block, Linergy TR, grey, 70mm², passthrough, 2 points, set of 10",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv702",
+      "recordPath": "equipment/schneider-electric-article-nsytrv702.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv702.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv22",
+      "name": "NSYTRV22 — SCREW TERMINAL, FEED THROUGH, 2 POINTS, 2,5MM² , GREY",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv22",
+      "recordPath": "equipment/schneider-electric-article-nsytrv22.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv22.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv22m",
+      "name": "NSYTRV22M — Mini terminal block, Linergy TR, gray, 2.5 mm2, Passthrough, 2 points, for 15mm din rail",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv22m",
+      "recordPath": "equipment/schneider-electric-article-nsytrv22m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv22m.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv44",
+      "name": "NSYTRV44 — Terminal block, Linergy TR, grey, 4mm², passthrough, 4 points, set of 10",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv44",
+      "recordPath": "equipment/schneider-electric-article-nsytrv44.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv44.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrr162bl",
+      "name": "NSYTRR162BL — Terminal block, Linergy TR, spring type, feed through, 2 points, 16mm², blue",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrr162bl",
+      "recordPath": "equipment/schneider-electric-article-nsytrr162bl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrr162bl.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrr22",
+      "name": "NSYTRR22 — Terminal block, Linergy TR, spring type, feed through, 2 points, 2.5mm², grey",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrr22",
+      "recordPath": "equipment/schneider-electric-article-nsytrr22.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrr22.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrr24",
+      "name": "NSYTRR24 — Terminal block, Linergy TR, spring type, feed through, 4 points, 2.5mm², grey, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrr24",
+      "recordPath": "equipment/schneider-electric-article-nsytrr24.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrr24.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrr24mbl",
+      "name": "NSYTRR24MBL — Mini Terminal block, Linergy TR, spring type, feed through, 4 points, 2.5mm², blue, for 15mm rail, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrr24mbl",
+      "recordPath": "equipment/schneider-electric-article-nsytrr24mbl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrr24mbl.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp22",
+      "name": "NSYTRP22 — Terminal block, Linergy TR, push-in type, feed through, 2 points, 2.5mm², grey, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp22",
+      "recordPath": "equipment/schneider-electric-article-nsytrp22.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp22.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp24d",
+      "name": "NSYTRP24D — Terminal block, Linergy TR, push-in type, feed through, 2 level, 4 points, 2.5mm², grey, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp24d",
+      "recordPath": "equipment/schneider-electric-article-nsytrp24d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp24d.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp24dbl",
+      "name": "NSYTRP24DBL — Terminal block, Linergy TR, push-in type, feed through, 2 level, 4 points, 2.5mm², blue, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp24dbl",
+      "recordPath": "equipment/schneider-electric-article-nsytrp24dbl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp24dbl.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp24dpe",
+      "name": "NSYTRP24DPE — Terminal block, Linergy TR, push-in type, protective earth, 4 points, 2.5mm², double level, green-yellow, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp24dpe",
+      "recordPath": "equipment/schneider-electric-article-nsytrp24dpe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp24dpe.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp24pe",
+      "name": "NSYTRP24PE — Terminal block, Linergy TR, push-in type, 4 points, 2.5mm², protective earth, green-yellow, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp24pe",
+      "recordPath": "equipment/schneider-electric-article-nsytrp24pe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp24pe.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp26t",
+      "name": "NSYTRP26T — Terminal block, Linergy TR, push-in type, feed through, 3 levels Connections, 6 points, 2.5mm², grey, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp26t",
+      "recordPath": "equipment/schneider-electric-article-nsytrp26t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp26t.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp42",
+      "name": "NSYTRP42 — Terminal block, Linergy TR, push-in type, feed through, 2 points, 4mm², grey, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp42",
+      "recordPath": "equipment/schneider-electric-article-nsytrp42.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp42.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp42bl",
+      "name": "NSYTRP42BL — Terminal block, Linergy TR, push-in type, feed through, 2 points, 4mm², blue, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp42bl",
+      "recordPath": "equipment/schneider-electric-article-nsytrp42bl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp42bl.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp42tb",
+      "name": "NSYTRP42TB — Terminal block, Linergy TR, push-in type, basic disconnect terminal, 2 points, 4mm², grey, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp42tb",
+      "recordPath": "equipment/schneider-electric-article-nsytrp42tb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp42tb.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp44",
+      "name": "NSYTRP44 — Terminal block, Linergy TR, push-in type, feed through, 4 points, 4mm², grey, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp44",
+      "recordPath": "equipment/schneider-electric-article-nsytrp44.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp44.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrp44pe",
+      "name": "NSYTRP44PE — Terminal block, Linergy TR, push-in type, 4 points, 4mm², protective earth, green-yellow, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrp44pe",
+      "recordPath": "equipment/schneider-electric-article-nsytrp44pe.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrp44pe.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv26t",
+      "name": "NSYTRV26T — TERMINAL DE TORNILLO, 3 NIVELES, 6 PUNTOS, 2,5 MM², GRIS",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv26t",
+      "recordPath": "equipment/schneider-electric-article-nsytrv26t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv26t.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv42mbl",
+      "name": "NSYTRV42MBL — Mini terminal block, Linergy TR, screw type, feed through, 2 points, 4mm², for 15mm din rail, blue, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv42mbl",
+      "recordPath": "equipment/schneider-electric-article-nsytrv42mbl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv42mbl.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrr43",
+      "name": "NSYTRR43 — Terminal block, Linergy TR, spring type, feed through, 3 points, 4mm², grey, set of 50",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrr43",
+      "recordPath": "equipment/schneider-electric-article-nsytrr43.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrr43.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsopt012",
+      "name": "GVSOPT012 — Galaxy VS Cable Kit for 1.5m tall maintenance bypass cabinet with transformer, 25kVA in/50kVA out",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsopt012",
+      "recordPath": "equipment/schneider-electric-article-gvsopt012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsopt012.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsopt013",
+      "name": "GVSOPT013 — Galaxy VS cable kit and conduit box for 1.5m tall maintenance bypass cabinet with transformer",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsopt013",
+      "recordPath": "equipment/schneider-electric-article-gvsopt013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsopt013.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a1104r10",
+      "name": "VW3A1104R10 — remote cable, Altivar, for graphic display terminal, 1 meter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a1104r10",
+      "recordPath": "equipment/schneider-electric-article-vw3a1104r10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a1104r10.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a1104r100",
+      "name": "VW3A1104R100 — remote cable, Altivar, Lexium, 10m, for graphic display terminal",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a1104r100",
+      "recordPath": "equipment/schneider-electric-article-vw3a1104r100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a1104r100.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a1104r30",
+      "name": "VW3A1104R30 — remote cable, Altivar, for graphic display terminal, 3 meters",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a1104r30",
+      "recordPath": "equipment/schneider-electric-article-vw3a1104r30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a1104r30.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a1104r50",
+      "name": "VW3A1104R50 — remote cable, Altivar, Lexium, 5m, for graphic display terminal",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a1104r50",
+      "recordPath": "equipment/schneider-electric-article-vw3a1104r50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a1104r50.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv44d",
+      "name": "NSYTRV44D — Screw terminal, double level, 4 points, 4mm², grey",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv44d",
+      "recordPath": "equipment/schneider-electric-article-nsytrv44d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv44d.json"
+    },
+    {
+      "id": "hager-article-uc875",
+      "name": "UC875 — Cableset connecting kit, quadro.system, HA250 A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc875",
+      "recordPath": "equipment/hager-article-uc875.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc875.json"
+    },
+    {
+      "id": "hager-article-uc876",
+      "name": "UC876 — Cableset connecting kit, quadro.system, HA250 A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc876",
+      "recordPath": "equipment/hager-article-uc876.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc876.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434202",
+      "name": "LV434202 — ULP wiring accessory, ComPacT NSX, NSX cord, 3m length, voltage below 480VAC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434202",
+      "recordPath": "equipment/schneider-electric-article-lv434202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434202.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432500",
+      "name": "LV432500 — Crimp lugs for copper cable, ComPacT NSX400/630, 240mm², set of 3 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432500",
+      "recordPath": "equipment/schneider-electric-article-lv432500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432500.json"
+    },
+    {
+      "id": "schneider-electric-article-nsytrv352",
+      "name": "NSYTRV352 — Screw Terminal, Linergy, Feed Through, 2 Points, 35mm², Grey",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-nsytrv352",
+      "recordPath": "equipment/schneider-electric-article-nsytrv352.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-nsytrv352.json"
+    },
+    {
+      "id": "hager-article-hyw002h",
+      "name": "HYW002H — Cage terminal x630/P630 Cu/Al 4P 1x 35-300mm²",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw002h",
+      "recordPath": "equipment/hager-article-hyw002h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw002h.json"
+    },
+    {
+      "id": "hager-article-hyw008h",
+      "name": "HYW008H — Cage terminal x630/P630 Cu/Al 4P 2x 35-300mm²",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw008h",
+      "recordPath": "equipment/hager-article-hyw008h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw008h.json"
+    },
+    {
+      "id": "hager-article-hyw010h",
+      "name": "HYW010H — Straight terminal extension x630/P630 4P (up to 400A)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw010h",
+      "recordPath": "equipment/hager-article-hyw010h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw010h.json"
     }
   ]
 }

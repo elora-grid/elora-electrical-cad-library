@@ -2168,6 +2168,512 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/dehn-article-563201",
       "recordPath": "equipment/dehn-article-563201.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/dehn-article-563201.json"
+    },
+    {
+      "id": "schneider-electric-article-04516",
+      "name": "04516 — DRILLED VERTICAL FLAT BAR LINERGY BS 60X5 L1675",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-04516",
+      "recordPath": "equipment/schneider-electric-article-04516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-04516.json"
+    },
+    {
+      "id": "schneider-electric-article-04525",
+      "name": "04525 — DRILLED VERTICAL FLAT BAR LINERGY BS 50X10 L1675",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-04525",
+      "recordPath": "equipment/schneider-electric-article-04525.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-04525.json"
+    },
+    {
+      "id": "schneider-electric-article-04526",
+      "name": "04526 — DRILLED VERTICAL FLAT BAR LINERGY BS 60X10 L1675",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-04526",
+      "recordPath": "equipment/schneider-electric-article-04526.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-04526.json"
+    },
+    {
+      "id": "schneider-electric-article-04528",
+      "name": "04528 — DRILLED VERTICAL FLAT BAR LINERGY BS 80X10 L1675",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-04528",
+      "recordPath": "equipment/schneider-electric-article-04528.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-04528.json"
+    },
+    {
+      "id": "schneider-electric-article-04538",
+      "name": "04538 — PLAIN HORIZONTAL FLAT BAR LINERGY BS 80X5 L2000",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-04538",
+      "recordPath": "equipment/schneider-electric-article-04538.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-04538.json"
+    },
+    {
+      "id": "schneider-electric-article-04546",
+      "name": "04546 — PLAIN HORIZONTAL FLAT BAR LINERGY BS 60X10 L2000",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-04546",
+      "recordPath": "equipment/schneider-electric-article-04546.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-04546.json"
+    },
+    {
+      "id": "schneider-electric-article-04550",
+      "name": "04550 — Linergy BS - jeu de barres - horizontal plate - L= 2000mm - 100x10",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-04550",
+      "recordPath": "equipment/schneider-electric-article-04550.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-04550.json"
+    },
+    {
+      "id": "schneider-electric-article-04665",
+      "name": "04665 — HORIZ.10MM BB SUPPORT D600 LINERGY BS",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-04665",
+      "recordPath": "equipment/schneider-electric-article-04665.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-04665.json"
+    },
+    {
+      "id": "schneider-electric-article-04668",
+      "name": "04668 — VERTICAL 10MM BB SUPPORT D600 LINERGY BS",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-04668",
+      "recordPath": "equipment/schneider-electric-article-04668.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-04668.json"
+    },
+    {
+      "id": "schneider-electric-article-04671",
+      "name": "04671 — ADDITIONNAL MOUNTING HARDWARE FOR SUPPORTS LINERGY LGYE 2000 & 2500A /BS >80MM",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-04671",
+      "recordPath": "equipment/schneider-electric-article-04671.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-04671.json"
+    },
+    {
+      "id": "schneider-electric-article-04678",
+      "name": "04678 — FREE 5/10 BUSBAR SUPPORT D600 LINERGY BS",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-04678",
+      "recordPath": "equipment/schneider-electric-article-04678.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-04678.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04915",
+      "name": "LVS04915 — Plain barrier for bottom horizontal busbars, W = 400 mm, D = 400 mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04915",
+      "recordPath": "equipment/schneider-electric-article-lvs04915.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04915.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04974",
+      "name": "LVS04974 — Cover, PrismaSeT P, Form 2 cover for horizontal busbars LGYE 2500A or BS 3200A, W400mm, D400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04974",
+      "recordPath": "equipment/schneider-electric-article-lvs04974.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04974.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04984",
+      "name": "LVS04984 — Form 2 cover for horizontal busbars LGYE 2500A or BS 3200A, W400 mm, D600 mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04984",
+      "recordPath": "equipment/schneider-electric-article-lvs04984.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04984.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04004",
+      "name": "LVS04004 — Distribution block, Linergy FM, 4P, 80A, 440VAC, 24M, for Enclosed terminals for cables up to 25mm2",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04004",
+      "recordPath": "equipment/schneider-electric-article-lvs04004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04004.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04052",
+      "name": "LVS04052 — Multi-stage distribution block, LINERGY BS, 4P Multistage Busbar 160A 52holes",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04052",
+      "recordPath": "equipment/schneider-electric-article-lvs04052.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04052.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04476",
+      "name": "LVS04476 — Connection Fixed MTZ1/NT 4P 1250A Prisma P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04476",
+      "recordPath": "equipment/schneider-electric-article-lvs04476.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04476.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04492",
+      "name": "LVS04492 — Connection, PrismaSeT P, for NS-MTZ1/NT 4P, 1600A, withdrawable, Linergy LGYE busbar",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04492",
+      "recordPath": "equipment/schneider-electric-article-lvs04492.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04492.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04852",
+      "name": "LVS04852 — Front connection cover, PrismaSeT P, for NS-MTZ1/NT vertical fixed",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04852",
+      "recordPath": "equipment/schneider-electric-article-lvs04852.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04852.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04497",
+      "name": "LVS04497 — Conector orizontal LGYE MTZ2/NW 3200A 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04497",
+      "recordPath": "equipment/schneider-electric-article-lvs04497.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04497.json"
+    },
+    {
+      "id": "schneider-electric-article-la9zx01495",
+      "name": "LA9ZX01495 — Busbar support, Linergy BZ, Support 3P for 60 Interaxis Busbar IEC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-la9zx01495",
+      "recordPath": "equipment/schneider-electric-article-la9zx01495.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-la9zx01495.json"
+    },
+    {
+      "id": "schneider-electric-article-la9zx01508",
+      "name": "LA9ZX01508 — Busbar support, Linergy BZ, Support 3P for 60 Interaxis Busbar UL",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-la9zx01508",
+      "recordPath": "equipment/schneider-electric-article-la9zx01508.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-la9zx01508.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs01210",
+      "name": "LVS01210 — LINERGY BW ACCESSORIES 160 TO 400A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs01210",
+      "recordPath": "equipment/schneider-electric-article-lvs01210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs01210.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs01211",
+      "name": "LVS01211 — LINERGY BW ACCESSORIES 630A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs01211",
+      "recordPath": "equipment/schneider-electric-article-lvs01211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs01211.json"
+    },
+    {
+      "id": "hager-article-ks72c",
+      "name": "KS72C — Copper rail,univers, 12x5x1000mm, with 56 connection screws 5x8mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ks72c",
+      "recordPath": "equipment/hager-article-ks72c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ks72c.json"
+    },
+    {
+      "id": "hager-article-uc8110bb",
+      "name": "UC8110BB — Drilled steel front plate Quadro Evo W800 D400 H200 varnished",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc8110bb",
+      "recordPath": "equipment/hager-article-uc8110bb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc8110bb.json"
+    },
+    {
+      "id": "hager-article-uc820n",
+      "name": "UC820N — Busbar flat support, quadro.system, 250-630 A 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc820n",
+      "recordPath": "equipment/hager-article-uc820n.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc820n.json"
+    },
+    {
+      "id": "hager-article-uc821",
+      "name": "UC821 — Angle Busbar Support Pair 4P 400/630A for 20-32 mm Busbars",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc821",
+      "recordPath": "equipment/hager-article-uc821.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc821.json"
+    },
+    {
+      "id": "hager-article-uc824",
+      "name": "UC824 — Busbars support 4P 630-1600A 1 or 2 bars",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc824",
+      "recordPath": "equipment/hager-article-uc824.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc824.json"
+    },
+    {
+      "id": "hager-article-uc825",
+      "name": "UC825 — Busbars bearing 4P 630-1600A 1 or 2 bars",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc825",
+      "recordPath": "equipment/hager-article-uc825.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc825.json"
+    },
+    {
+      "id": "hager-article-uc826",
+      "name": "UC826 — Couple angle busbar supports 400/630A 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc826",
+      "recordPath": "equipment/hager-article-uc826.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc826.json"
+    },
+    {
+      "id": "hager-article-uc827",
+      "name": "UC827 — Busbar protection shield, quadro.system, 160/630 A 1000x294 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc827",
+      "recordPath": "equipment/hager-article-uc827.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc827.json"
+    },
+    {
+      "id": "hager-article-uc828",
+      "name": "UC828 — Busbar protection shield, quadro.system, 160/630 A 1000x212 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc828",
+      "recordPath": "equipment/hager-article-uc828.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc828.json"
+    },
+    {
+      "id": "hager-article-uc830",
+      "name": "UC830 — Lateral busbar support, quadro.system, 250 A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc830",
+      "recordPath": "equipment/hager-article-uc830.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc830.json"
+    },
+    {
+      "id": "hager-article-uc832",
+      "name": "UC832 — Perforated copper rail, quadro.system, M6 20x5 L1000 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc832",
+      "recordPath": "equipment/hager-article-uc832.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc832.json"
+    },
+    {
+      "id": "hager-article-uc834",
+      "name": "UC834 — Protection shield busbar system, quadro.system, W1000 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc834",
+      "recordPath": "equipment/hager-article-uc834.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc834.json"
+    },
+    {
+      "id": "hager-article-ucbs80bb",
+      "name": "UCBS80BB — Supporto per barre in alluminio 800A per quadro 4 / quadro 5",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ucbs80bb",
+      "recordPath": "equipment/hager-article-ucbs80bb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ucbs80bb.json"
+    },
+    {
+      "id": "hager-article-ue21d1",
+      "name": "UE21D1 — Kit, universN, 300x250mm, with busbar 50mm, 4x 25x4mm, vertical",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ue21d1",
+      "recordPath": "equipment/hager-article-ue21d1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ue21d1.json"
+    },
+    {
+      "id": "hager-article-ue21d2",
+      "name": "UE21D2 — Kit, universN, 300x250mm, with busbar 50mm, 4x 25x4mm, vertical",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ue21d2",
+      "recordPath": "equipment/hager-article-ue21d2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ue21d2.json"
+    },
+    {
+      "id": "hager-article-ue31d1",
+      "name": "UE31D1 — Kit, universN, 450x250mm, for busbar 50mm, 4x 30x5/10mm, vertical",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ue31d1",
+      "recordPath": "equipment/hager-article-ue31d1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ue31d1.json"
+    },
+    {
+      "id": "hager-article-ut87a",
+      "name": "UT87A — Perforated copper rail, quadro.system, 25x5 L400 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ut87a",
+      "recordPath": "equipment/hager-article-ut87a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ut87a.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04475",
+      "name": "LVS04475 — Connection Fixed MTZ1/NT 3P 1250A Prisma P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04475",
+      "recordPath": "equipment/schneider-electric-article-lvs04475.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04475.json"
+    },
+    {
+      "id": "legrand-article-037324",
+      "name": "037324 — Support isolant 1 à 4 barres par pôle pour barres en position alignée jusqu'à 4000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037324",
+      "recordPath": "equipment/legrand-article-037324.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037324.json"
+    },
+    {
+      "id": "danfoss-article-176f6487",
+      "name": "176F6487 — Bus bar kit for 6-pulse, 2-drive system",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f6487",
+      "recordPath": "equipment/danfoss-article-176f6487.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f6487.json"
+    },
+    {
+      "id": "danfoss-article-176f6488",
+      "name": "176F6488 — Bus Bar Kit for 6-pulse, 4-drive System",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f6488",
+      "recordPath": "equipment/danfoss-article-176f6488.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f6488.json"
+    },
+    {
+      "id": "danfoss-article-176f6489",
+      "name": "176F6489 — Bus Bar Kit for 12-pulse, 2-drive System",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f6489",
+      "recordPath": "equipment/danfoss-article-176f6489.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f6489.json"
     }
   ]
 }

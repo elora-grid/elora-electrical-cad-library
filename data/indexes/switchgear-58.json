@@ -793,6 +793,889 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-msgfb005",
       "recordPath": "equipment/schneider-electric-article-msgfb005.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-msgfb005.json"
+    },
+    {
+      "id": "schneider-electric-article-41940",
+      "name": "41940 — Keylock Ronis 1351B.500, set of 1 part, keylock adapter not included",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-41940",
+      "recordPath": "equipment/schneider-electric-article-41940.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-41940.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429270",
+      "name": "LV429270 — safety trip interlock for ComPact NSX 100/160/250 plug-in kit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429270",
+      "recordPath": "equipment/schneider-electric-article-lv429270.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429270.json"
+    },
+    {
+      "id": "schneider-electric-article-41950",
+      "name": "41950 — keylock Ronis 1351B.500, set of 2 parts,keylock adapter not included, 1 key only",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-41950",
+      "recordPath": "equipment/schneider-electric-article-41950.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-41950.json"
+    },
+    {
+      "id": "siemens-article-3va1110-1aa32-0aa0",
+      "name": "3VA1110-1AA32-0AA0 — SENTRON 3VA1 switch disconnector",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1110-1aa32-0aa0",
+      "recordPath": "equipment/siemens-article-3va1110-1aa32-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1110-1aa32-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1110-1aa36-0aa0",
+      "name": "3VA1110-1AA36-0AA0 — SENTRON 3VA1 switch disconnector",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1110-1aa36-0aa0",
+      "recordPath": "equipment/siemens-article-3va1110-1aa36-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1110-1aa36-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1110-1aa46-0aa0",
+      "name": "3VA1110-1AA46-0AA0 — SENTRON 3VA1 switch disconnector",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1110-1aa46-0aa0",
+      "recordPath": "equipment/siemens-article-3va1110-1aa46-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1110-1aa46-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1112-1aa32-0aa0",
+      "name": "3VA1112-1AA32-0AA0 — SENTRON 3VA1 switch disconnector",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1112-1aa32-0aa0",
+      "recordPath": "equipment/siemens-article-3va1112-1aa32-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1112-1aa32-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1112-1aa42-0aa0",
+      "name": "3VA1112-1AA42-0AA0 — SENTRON 3VA1 switch disconnector",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1112-1aa42-0aa0",
+      "recordPath": "equipment/siemens-article-3va1112-1aa42-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1112-1aa42-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1112-1aa46-0aa0",
+      "name": "3VA1112-1AA46-0AA0 — SENTRON 3VA1 switch disconnector",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1112-1aa46-0aa0",
+      "recordPath": "equipment/siemens-article-3va1112-1aa46-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1112-1aa46-0aa0.json"
+    },
+    {
+      "id": "hager-article-jf80414bg",
+      "name": "Distribution board 800A 16-way 4x250A+14x125A glazed door IP30 JF80414BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf80414bg",
+      "recordPath": "equipment/hager-article-jf80414bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf80414bg.json"
+    },
+    {
+      "id": "hager-article-jhf812b",
+      "name": "800A 12 Way Panelboard 125A Plain Door JHF812B",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jhf812b",
+      "recordPath": "equipment/hager-article-jhf812b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jhf812b.json"
+    },
+    {
+      "id": "hager-article-jf844bsw",
+      "name": "Isolator Incomer Kit 630A 4 Pole JF844BSW",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf844bsw",
+      "recordPath": "equipment/hager-article-jf844bsw.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf844bsw.json"
+    },
+    {
+      "id": "hager-article-jf406b",
+      "name": "400A 6 Way 125A Outgoers Plain JF406B",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf406b",
+      "recordPath": "equipment/hager-article-jf406b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf406b.json"
+    },
+    {
+      "id": "hager-article-jf406bg",
+      "name": "Distribution board 400A 6-way 125A outgoers glazed door IP30 surface mount JF406BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf406bg",
+      "recordPath": "equipment/hager-article-jf406bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf406bg.json"
+    },
+    {
+      "id": "hager-article-jf60204b",
+      "name": "630A 6 Way 2*250A + 4*125A Plain JF60204B",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf60204b",
+      "recordPath": "equipment/hager-article-jf60204b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf60204b.json"
+    },
+    {
+      "id": "hager-article-jf60204bg",
+      "name": "Distribution board 630A 6-way 2x250A+4x125A glazed door IP30 N+E bars locking JF60204BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf60204bg",
+      "recordPath": "equipment/hager-article-jf60204bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf60204bg.json"
+    },
+    {
+      "id": "hager-article-jf80204b",
+      "name": "800A 6 Way 2*250A + 4*125A Plain JF80204B",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf80204b",
+      "recordPath": "equipment/hager-article-jf80204b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf80204b.json"
+    },
+    {
+      "id": "hager-article-jf80204bg",
+      "name": "800A 6 Way 2*250A + 4*125A Glazed JF80204BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf80204bg",
+      "recordPath": "equipment/hager-article-jf80204bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf80204bg.json"
+    },
+    {
+      "id": "hager-article-jf80210b",
+      "name": "800A 12 Way 2*250A + 10*125A Plain JF80210B",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf80210b",
+      "recordPath": "equipment/hager-article-jf80210b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf80210b.json"
+    },
+    {
+      "id": "hager-article-jf80210bg",
+      "name": "Distribution board 12-way 800A glazed door IP30 steel, 2x250A+10x125A JF80210BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf80210bg",
+      "recordPath": "equipment/hager-article-jf80210bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf80210bg.json"
+    },
+    {
+      "id": "hager-article-jf80404bg",
+      "name": "800A 8 Way 4*250A + 4*125A Glazed JF80404BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf80404bg",
+      "recordPath": "equipment/hager-article-jf80404bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf80404bg.json"
+    },
+    {
+      "id": "hager-article-jf80408b",
+      "name": "800A 12 Way 4*250A + 8*125A Plain JF80408B",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf80408b",
+      "recordPath": "equipment/hager-article-jf80408b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf80408b.json"
+    },
+    {
+      "id": "hager-article-jf80408bg",
+      "name": "Distribution board 800A 12-way glazed door 4x250A+8x125A steel IP30 IK05 JF80408BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf80408bg",
+      "recordPath": "equipment/hager-article-jf80408bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf80408bg.json"
+    },
+    {
+      "id": "hager-article-jf80612b",
+      "name": "800A 18 Way 6*250A + 12*125A Plain JF80612B",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf80612b",
+      "recordPath": "equipment/hager-article-jf80612b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf80612b.json"
+    },
+    {
+      "id": "hager-article-jf80612bg",
+      "name": "800A 18 Way 6*250A + 12*125A Glazed JF80612BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf80612bg",
+      "recordPath": "equipment/hager-article-jf80612bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf80612bg.json"
+    },
+    {
+      "id": "hager-article-jf812bg",
+      "name": "800A 12 Way 125A Outgoers Glazed JF812BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf812bg",
+      "recordPath": "equipment/hager-article-jf812bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf812bg.json"
+    },
+    {
+      "id": "hager-article-jf818b",
+      "name": "800A 18 Way 125A Outgoers Plain JF818B",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf818b",
+      "recordPath": "equipment/hager-article-jf818b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf818b.json"
+    },
+    {
+      "id": "hager-article-jhf80414bg",
+      "name": "800A 18 Way Panelboard 4*250A + 14*125A Glazed Door JHF80414BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jhf80414bg",
+      "recordPath": "equipment/hager-article-jhf80414bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jhf80414bg.json"
+    },
+    {
+      "id": "hager-article-jhf818b",
+      "name": "800A 18 Way Panelboard 125A Plain Door JHF818B",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jhf818b",
+      "recordPath": "equipment/hager-article-jhf818b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jhf818b.json"
+    },
+    {
+      "id": "hager-article-jhf818bg",
+      "name": "800A 18 Way Panelboard 125A Glazed Door JHF818BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jhf818bg",
+      "recordPath": "equipment/hager-article-jhf818bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jhf818bg.json"
+    },
+    {
+      "id": "hager-article-jk102spd",
+      "name": "125A Surge Protection Kit Type II JK102SPD",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk102spd",
+      "recordPath": "equipment/hager-article-jk102spd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk102spd.json"
+    },
+    {
+      "id": "hager-article-jk104bd",
+      "name": "125A 4 Way IP65 Metal TPN Board Plain Door JK104BD",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk104bd",
+      "recordPath": "equipment/hager-article-jk104bd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk104bd.json"
+    },
+    {
+      "id": "hager-article-jk104bdfg",
+      "name": "JK104 32 Module Side DIN box Glazed JK104BDFG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk104bdfg",
+      "recordPath": "equipment/hager-article-jk104bdfg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk104bdfg.json"
+    },
+    {
+      "id": "hager-article-jk104bf",
+      "name": "125A 4 Way IP65 GRP TPN Board Plain Door JK104BF",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk104bf",
+      "recordPath": "equipment/hager-article-jk104bf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk104bf.json"
+    },
+    {
+      "id": "hager-article-jk106ba3-dk",
+      "name": "125A 6 Way TPN Plain Spare Door Kit Amendment 3 JK106BA3-DK",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk106ba3-dk",
+      "recordPath": "equipment/hager-article-jk106ba3-dk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk106ba3-dk.json"
+    },
+    {
+      "id": "hager-article-jk106bg",
+      "name": "JK106BG — TPN Distribution Board 125A 6 Way, Surface, IP30, Glazed Door, Key Lock",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk106bg",
+      "recordPath": "equipment/hager-article-jk106bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk106bg.json"
+    },
+    {
+      "id": "hager-article-jk106bsh",
+      "name": "JK106 Half Width Side Extension Box JK106BSH",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk106bsh",
+      "recordPath": "equipment/hager-article-jk106bsh.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk106bsh.json"
+    },
+    {
+      "id": "hager-article-jk11253s",
+      "name": "Switch Incomer Kit 125A 3 Pole JK1 JK11253S",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk11253s",
+      "recordPath": "equipment/hager-article-jk11253s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk11253s.json"
+    },
+    {
+      "id": "hager-article-jk11254d",
+      "name": "125A Direct Connect Incomer Kit JK11254D",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk11254d",
+      "recordPath": "equipment/hager-article-jk11254d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk11254d.json"
+    },
+    {
+      "id": "hager-article-jk11254s",
+      "name": "Switch Incomer Kit 4P 125A JK1 JK11254S",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk11254s",
+      "recordPath": "equipment/hager-article-jk11254s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk11254s.json"
+    },
+    {
+      "id": "hager-article-jk112bd",
+      "name": "JK112BD — 125A 12 Way IP65 Metal TPN Board",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk112bd",
+      "recordPath": "equipment/hager-article-jk112bd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk112bd.json"
+    },
+    {
+      "id": "hager-article-jk112bf",
+      "name": "JK112BF — 125A 12 Way IP65 GRP TPN Board",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk112bf",
+      "recordPath": "equipment/hager-article-jk112bf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk112bf.json"
+    },
+    {
+      "id": "hager-article-jk112bg",
+      "name": "JK112BG — TPN Distribution Board 12 Way 125A Glazed Door Surface Mount IP3X IK05",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk112bg",
+      "recordPath": "equipment/hager-article-jk112bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk112bg.json"
+    },
+    {
+      "id": "hager-article-jk112bgspd",
+      "name": "125A 12 Way TPN Board with 4 pole SD & Type II SPD Glazed JK112BGSPD",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk112bgspd",
+      "recordPath": "equipment/hager-article-jk112bgspd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk112bgspd.json"
+    },
+    {
+      "id": "hager-article-jk112bsh",
+      "name": "JK112 Half Width Side Extension Box JK112BSH",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk112bsh",
+      "recordPath": "equipment/hager-article-jk112bsh.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk112bsh.json"
+    },
+    {
+      "id": "hager-article-jk116eg",
+      "name": "DIN rail enclosure 1-row 16M 125A steel IP30 glazed door lockable JK116EG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk116eg",
+      "recordPath": "equipment/hager-article-jk116eg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk116eg.json"
+    },
+    {
+      "id": "hager-article-jk124bg",
+      "name": "TPN Distribution Board 24 Way 125A Surface Mount IP30 Glazed Door JK124BG",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk124bg",
+      "recordPath": "equipment/hager-article-jk124bg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk124bg.json"
+    },
+    {
+      "id": "hager-article-jk106bgsd",
+      "name": "JK106BGSD — 125A 6 Way TPN Board with 3 pole Switch Disconector",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk106bgsd",
+      "recordPath": "equipment/hager-article-jk106bgsd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk106bgsd.json"
+    },
+    {
+      "id": "hager-article-jk201se",
+      "name": "JK2 Small Extension Box JK201SE",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk201se",
+      "recordPath": "equipment/hager-article-jk201se.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk201se.json"
+    },
+    {
+      "id": "hager-article-jab303s",
+      "name": "JAB303S — Enclosed Switch Disconnector TPN 32A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jab303s",
+      "recordPath": "equipment/hager-article-jab303s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jab303s.json"
+    },
+    {
+      "id": "hager-article-jab304s",
+      "name": "JAB304S — Enclosed 40A TPN Switch Disconnector Enclosure,LBS, AC23, IP41",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jab304s",
+      "recordPath": "equipment/hager-article-jab304s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jab304s.json"
+    },
+    {
+      "id": "hager-article-jab306",
+      "name": "JAB306 — Enclosed LBS,63A,TPN,IP41",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jab306",
+      "recordPath": "equipment/hager-article-jab306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jab306.json"
+    },
+    {
+      "id": "hager-article-jab306s",
+      "name": "JAB306S — Enclosed TPN Switch Disconnector 63A AC23 IP41 LBS",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jab306s",
+      "recordPath": "equipment/hager-article-jab306s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jab306s.json"
+    },
+    {
+      "id": "hager-article-jab310",
+      "name": "JAB310 — Enclosed Switch Disconnector TPN 100A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jab310",
+      "recordPath": "equipment/hager-article-jab310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jab310.json"
+    },
+    {
+      "id": "hager-article-jab310s-ip55",
+      "name": "JAB310S-IP55 — Enclosed 100A TPN Switch Disconnector Enclosure,LBS, AC23, IP55",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jab310s-ip55",
+      "recordPath": "equipment/hager-article-jab310s-ip55.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jab310s-ip55.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432598",
+      "name": "LV432598 — extended rotary handle, ComPact NSX 400/630, black handle, shaft length 209 to 600 mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432598",
+      "recordPath": "equipment/schneider-electric-article-lv432598.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432598.json"
+    },
+    {
+      "id": "siemens-article-3va1110-1aa42-0aa0",
+      "name": "3VA1110-1AA42-0AA0 — Switch disconnector 3VA1 IEC frame 160 4-pole SD100, In=100 A without overload protection",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1110-1aa42-0aa0",
+      "recordPath": "equipment/siemens-article-3va1110-1aa42-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1110-1aa42-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1112-1aa36-0aa0",
+      "name": "3VA1112-1AA36-0AA0 — Switch disconnector 3VA1 IEC frame 160 3-pole SD100, In=125 A without overload protection",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1112-1aa36-0aa0",
+      "recordPath": "equipment/siemens-article-3va1112-1aa36-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1112-1aa36-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1116-1aa32-0aa0",
+      "name": "3VA1116-1AA32-0AA0 — Switch disconnector 3VA1 IEC frame 160 3-pole SD100, In=160 A without overload protection",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1116-1aa32-0aa0",
+      "recordPath": "equipment/siemens-article-3va1116-1aa32-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1116-1aa32-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1225-1aa42-0aa0",
+      "name": "3VA1225-1AA42-0AA0 — SD_IEC_FS250_250A_4P",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1225-1aa42-0aa0",
+      "recordPath": "equipment/siemens-article-3va1225-1aa42-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1225-1aa42-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1450-1aa42-0aa0",
+      "name": "3VA1450-1AA42-0AA0 — SD_IEC_FS630_500A_4p",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1450-1aa42-0aa0",
+      "recordPath": "equipment/siemens-article-3va1450-1aa42-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1450-1aa42-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1463-1aa32-0aa0",
+      "name": "3VA1463-1AA32-0AA0 — 3VA1 switch disconnector 630 A 3-pole",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1463-1aa32-0aa0",
+      "recordPath": "equipment/siemens-article-3va1463-1aa32-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1463-1aa32-0aa0.json"
+    },
+    {
+      "id": "siemens-article-3va1225-1aa32-0aa0",
+      "name": "3VA1225-1AA32-0AA0 — Siemens switch disconnector",
+      "manufacturer": "Siemens",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3va1225-1aa32-0aa0",
+      "recordPath": "equipment/siemens-article-3va1225-1aa32-0aa0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3va1225-1aa32-0aa0.json"
+    },
+    {
+      "id": "legrand-article-028120",
+      "name": "028120 — Commande motorisée pour DMX³1600 - 24V~ ou 24V=",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028120",
+      "recordPath": "equipment/legrand-article-028120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028120.json"
+    },
+    {
+      "id": "legrand-article-420197",
+      "name": "420197 — Interrupteur à déclenchement libre DPX³-I160 - 4P avec différentiel - 160A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420197",
+      "recordPath": "equipment/legrand-article-420197.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420197.json"
+    },
+    {
+      "id": "legrand-article-028280",
+      "name": "028280 — Interrupteur ouvert version débrochable DMX³-I2500 3P 1250A - taille 1",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028280",
+      "recordPath": "equipment/legrand-article-028280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028280.json"
+    },
+    {
+      "id": "legrand-article-028281",
+      "name": "028281 — Interrupteur ouvert version débrochable DMX³-I2500 3P 1600A - taille 1",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028281",
+      "recordPath": "equipment/legrand-article-028281.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028281.json"
+    },
+    {
+      "id": "legrand-article-028283",
+      "name": "028283 — Interrupteur ouvert version débrochable DMX³-I2500 3P 2500A - taille 1",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028283",
+      "recordPath": "equipment/legrand-article-028283.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028283.json"
+    },
+    {
+      "id": "legrand-article-028496",
+      "name": "028496 — Interrupteur ouvert version débrochable DMX³-I1600 4P 800A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028496",
+      "recordPath": "equipment/legrand-article-028496.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028496.json"
+    },
+    {
+      "id": "hager-article-jab402b",
+      "name": "JAB402B — Enclosed Switch Disconnector TPSN 20A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jab402b",
+      "recordPath": "equipment/hager-article-jab402b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jab402b.json"
+    },
+    {
+      "id": "hager-article-jab403b",
+      "name": "JAB403B — Enclosed Switch Disconnector TPSN 32A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jab403b",
+      "recordPath": "equipment/hager-article-jab403b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jab403b.json"
+    },
+    {
+      "id": "hager-article-jab410b",
+      "name": "JAB410B — Enclosed Switch Disconnector TPSN 100A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jab410b",
+      "recordPath": "equipment/hager-article-jab410b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jab410b.json"
+    },
+    {
+      "id": "hager-article-jac412b",
+      "name": "JAC412B — Enclosed Switch Disconnector TPSN 125A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jac412b",
+      "recordPath": "equipment/hager-article-jac412b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jac412b.json"
+    },
+    {
+      "id": "hager-article-jf444bs",
+      "name": "JF444BS — 400A 4 Pole Isolator Incomer Kit",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf444bs",
+      "recordPath": "equipment/hager-article-jf444bs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf444bs.json"
+    },
+    {
+      "id": "hager-article-jf863bm",
+      "name": "JF863BM — 630A 3 Pole MCCB Incomer Kit",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf863bm",
+      "recordPath": "equipment/hager-article-jf863bm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf863bm.json"
+    },
+    {
+      "id": "hager-article-jf864bsw",
+      "name": "JF864BSW — 630A 4 Pole Isolator Incomer Kit",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf864bsw",
+      "recordPath": "equipment/hager-article-jf864bsw.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf864bsw.json"
+    },
+    {
+      "id": "hager-article-jf884bd",
+      "name": "JF884BD — 800A 4 Pole Dirct Connect Incomer Kit",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf884bd",
+      "recordPath": "equipment/hager-article-jf884bd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf884bd.json"
+    },
+    {
+      "id": "hager-article-jhf883bm",
+      "name": "JHF883BM — 800A 3 Pole MCCB Incomer Kit",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jhf883bm",
+      "recordPath": "equipment/hager-article-jhf883bm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jhf883bm.json"
+    },
+    {
+      "id": "hager-article-jhf884bm",
+      "name": "JHF884BM — 800A 4 Pole MCCB Incomer Kit",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jhf884bm",
+      "recordPath": "equipment/hager-article-jhf884bm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jhf884bm.json"
+    },
+    {
+      "id": "hager-article-jn001bp",
+      "name": "JN001BP — Single Pole Blank 125A Frame",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jn001bp",
+      "recordPath": "equipment/hager-article-jn001bp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jn001bp.json"
     }
   ]
 }

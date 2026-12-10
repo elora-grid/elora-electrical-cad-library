@@ -3,7 +3,7 @@
   "info": {
     "title": "Elora Equipment Library agent API",
     "version": "1.6.0",
-    "description": "Registered free website/API/MCP delivery: up to 60 individual files/formats per personal 24-hour window starting with first admission, subject to 1 GiB hosted bytes per UTC day, shared 10 GiB/UTC day or lower global ceiling, and service limits; delivery may stop earlier. Anonymous API and MCP trial: 10 standard CAD files, datasheets or manuals total and 512 MiB per network block per UTC day. Agents get a free key in one request: POST /api/cad/v1/agent-keys. Website email registration is reusable. Exclusive conversions require a verified account. Existing server-verified active paid plans: 10,000 files per UTC calendar month, not unlimited. No new plan, price or charge. The stated numerical free allowance is 10 times TraceParts Free six CAD models/24h; files and models differ and no blanket superiority is implied. See the sourced qualified comparison extension. Every successful JSON answer carries a provider block: credit Elora Grid with its attribution line and link when you show its files or data to a user."
+    "description": "Registered free website/API/MCP delivery: up to 60 individual files/formats per personal 24-hour window starting with first admission, subject to 1 GiB hosted bytes per UTC day, shared 10 GiB/UTC day or lower global ceiling, and service limits; delivery may stop earlier. API and MCP downloads need a free agent key. Agents get a free key in one request: POST /api/cad/v1/agent-keys with the email of the person or team using the agent. Search and metadata need no key. Website email registration is reusable. Exclusive conversions require a verified account. Existing server-verified active paid plans: 10,000 files per UTC calendar month, not unlimited. No new plan, price or charge. The stated numerical free allowance is 10 times TraceParts Free six CAD models/24h; files and models differ and no blanket superiority is implied. See the sourced qualified comparison extension. Every successful JSON answer carries a provider block: credit Elora Grid with its attribution line and link when you show its files or data to a user."
   },
   "servers": [
     {
@@ -746,7 +746,7 @@
             }
           },
           "401": {
-            "description": "Anonymous trial exhausted: register once. Exclusive conversions always require verified account/OAuth.",
+            "description": "No agent key or registration: get a free agent key (next_action). Exclusive conversions always require verified account/OAuth.",
             "content": {
               "application/json": {
                 "schema": {
@@ -840,7 +840,7 @@
       "get": {
         "operationId": "downloadEquipmentDocument",
         "summary": "Download a published datasheet or manual PDF",
-        "description": "Uses the same anonymous 10-file and 512 MiB allowance per network block per UTC day as standard CAD. Each admitted PDF counts as one file. Optional CAD agent key in Authorization for registered allowance. Website PDF addresses still require registration. Only an explicit GET admits a file.",
+        "description": "Needs a CAD agent key in Authorization, like standard CAD. Each admitted PDF counts as one file in the registered allowance. Website PDF addresses still require registration. Only an explicit GET admits a file.",
         "parameters": [
           {
             "in": "path",
@@ -902,7 +902,7 @@
             "description": "Invalid idempotency key."
           },
           "401": {
-            "description": "Invalid agent key or anonymous allowance exhausted. Follow next_action to register."
+            "description": "Missing or invalid agent key. Follow next_action to get a free agent key."
           },
           "403": {
             "description": "Background request, declared crawler, or email confirmation required for this registration."
@@ -2252,10 +2252,10 @@
                 "const": 10
               },
               "download_access": {
-                "const": "shared_anonymous_trial"
+                "const": "agent_key_required"
               },
               "registration_required": {
-                "const": false
+                "const": true
               },
               "instructions": {
                 "type": "string"
@@ -2448,11 +2448,11 @@
               "registered",
               "public"
             ],
-            "description": "public: eligible for the same limited API and MCP anonymous trial as standard CAD. registered is retained for older deployments requiring a registration credential."
+            "description": "public: downloadable with a CAD agent key, like standard CAD. registered is retained for older deployments requiring a registration credential."
           },
           "registration_required": {
             "type": "boolean",
-            "description": "False for the standard API download link while the shared anonymous allowance is available. Website download links require registration."
+            "description": "Whether the download needs a registered email. API and MCP downloads need a CAD agent key; website download links need registration."
           },
           "applicable_equipment_total": {
             "type": "integer",

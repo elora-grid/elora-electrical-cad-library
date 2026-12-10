@@ -10,7 +10,7 @@ Official UK product source for the LVS08309 enclosure; exact editable files have
 - Formats: Confirm with manufacturer
 - Discovery markets: UK, Europe, Global
 - Access: catalogue
-- Checked: 2026-10-14T01:21:41.548685+00:00
+- Checked: 2026-12-10
 
 Official UK product source for the LVS08309 enclosure; exact editable files have not been acquired. Request matching frame, partitions, busbars, plinth and accessories. Official page verified via public web retrieval; direct automated page retrieval returned HTTP 403.
 UK/European source discovery. Tags do not establish certification, country availability or suitability of every configuration.
@@ -26,7 +26,7 @@ Confirm exact catalogue number, dimensional units, accessories, clearances, volt
 - Listed files: 0
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
-- Source checked: 2026-10-14
+- Source checked: 2026-12-10
 - Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
@@ -39,7 +39,7 @@ Official UK product source for the LVS08309 enclosure; exact editable files have
 - **Revision**: The recorded version of a drawing or model.
 
 - Match Schneider Electric LVS08309 and the exact source filename shown above.
-- The source was checked on 2026-10-14. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-12-10. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for PrismaSeT G enclosure LVS08309?
 

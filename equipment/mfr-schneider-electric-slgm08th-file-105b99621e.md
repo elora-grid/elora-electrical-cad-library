@@ -11,7 +11,7 @@ Schneider Electric SLGM08TH file: original DWG for enclosure temperature-control
 - Formats: DWG, DXF
 - Discovery markets: Global
 - Access: direct
-- Checked: 2026-11-11
+- Checked: 2026-12-10
 
 Inspected originals are available from this website through the existing download email prompt.
 Manufacturer source discovery; confirm the exact regional equipment configuration and certification separately.
@@ -30,7 +30,7 @@ SpaceLogic Modbus Glass Touch Panel, Thermostat with 8 buttons
 - Listed files: 2
 - Available previews: 1 drawing previews
 - Recorded revisions: 1.0
-- Source checked: 2026-11-11
+- Source checked: 2026-12-10
 - Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
@@ -51,7 +51,7 @@ Use SLGM08TH.dwg (revision 1.0) to insert the supplied editable drawing into you
 - **Revision**: The recorded version of a drawing or model.
 
 - Match the recorded manufacturer configuration: SpaceLogic Modbus Glass Touch Panel, Thermostat with 8 buttons
-- The source was checked on 2026-11-11; recorded file revisions: SLGM08TH.dwg — 1.0; SLGM08TH.dxf — 1.0. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-12-10; recorded file revisions: SLGM08TH.dwg — 1.0; SLGM08TH.dxf — 1.0. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for SLGM08TH file?
 

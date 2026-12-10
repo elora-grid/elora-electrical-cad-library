@@ -2619,6 +2619,160 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/a-n-wallis-article-erh-21",
       "recordPath": "equipment/a-n-wallis-article-erh-21.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/a-n-wallis-article-erh-21.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08453",
+      "name": "LVS08453 — Roof plate, PrismaSeT P, for enclosure W 300mm D 400mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08453",
+      "recordPath": "equipment/schneider-electric-article-lvs08453.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08453.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08458",
+      "name": "LVS08458 — Roof plate, PrismaSeT P, for enclosure W 800mm D 400mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08458",
+      "recordPath": "equipment/schneider-electric-article-lvs08458.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08458.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03309",
+      "name": "LVS03309 — Front Plate, PrismaSeT P & G, for FuPact INF63-160A 3P/4P horizontal/vertical fixed, 5M, enclosure W600mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03309",
+      "recordPath": "equipment/schneider-electric-article-lvs03309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03309.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03904",
+      "name": "LVS03904 — Front plate, PrismaSeT P and G, for Power meter 96x96 4No's/vigirex 72x72 5No's with cut out, 3M, W600, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03904",
+      "recordPath": "equipment/schneider-electric-article-lvs03904.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03904.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08526",
+      "name": "LVS08526 — Rozdzielnice PrismaSet, drzwi pełne IP55 650mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08526",
+      "recordPath": "equipment/schneider-electric-article-lvs08526.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08526.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08536",
+      "name": "LVS08536 — Porta transp. PrismaSeT P IP30 L650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08536",
+      "recordPath": "equipment/schneider-electric-article-lvs08536.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08536.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08546",
+      "name": "LVS08546 — Puerta Transp. P IP55, ancho 650mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08546",
+      "recordPath": "equipment/schneider-electric-article-lvs08546.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08546.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08326",
+      "name": "LVS08326 — PLAIN DOOR+FRAME W600 23M PRISMA G IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08326",
+      "recordPath": "equipment/schneider-electric-article-lvs08326.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08326.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03412",
+      "name": "LVS03412 — MOUNTING PLATE VIGI NSX/CVS TOGGLE - 4P 250A HORIZONTAL WIDTH 650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03412",
+      "recordPath": "equipment/schneider-electric-article-lvs03412.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03412.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03451",
+      "name": "LVS03451 — Mounting plate, PrismaSeT P, for Vigi NSX/CVS 3P 630A, horizontal fixed, toggle, W650mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03451",
+      "recordPath": "equipment/schneider-electric-article-lvs03451.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03451.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03457",
+      "name": "LVS03457 — MOUNTING PLATE SOURCE CHANGEOVER NSXINS/INV 630 3P/4P MOTOR HORIZONTAL",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03457",
+      "recordPath": "equipment/schneider-electric-article-lvs03457.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03457.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03462",
+      "name": "LVS03462 — MOUNTING PLATE VIGI NSX WITHDRAWABLE ALL CONTROLS-3/4P 630A HORIZONTAL WIDTH650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03462",
+      "recordPath": "equipment/schneider-electric-article-lvs03462.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03462.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03557",
+      "name": "LVS03557 — Mounting plate, PrismaSeT P, for FuPacT ISFT630, mounting on base plate, 10M, W650mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03557",
+      "recordPath": "equipment/schneider-electric-article-lvs03557.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03557.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03643",
+      "name": "LVS03643 — Front plate, PrismaSeT P, for Vigi NSX toggle/CVS rotary, 3P, 630A, 3M, horizontal, fixed, W650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03643",
+      "recordPath": "equipment/schneider-electric-article-lvs03643.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03643.json"
     }
   ]
 }

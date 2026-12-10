@@ -1,0 +1,1616 @@
+{
+  "schemaVersion": 1,
+  "category": "enclosures",
+  "page": 35,
+  "entries": [
+    {
+      "id": "schneider-electric-article-lvs08806",
+      "name": "LVS08806 — PLINTH RAISER W850 H100MM PrismaSeT G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08806",
+      "recordPath": "equipment/schneider-electric-article-lvs08806.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08806.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03031",
+      "name": "LVS03031 — PRISMA NS250 HZ. VAST/DRA",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03031",
+      "recordPath": "equipment/schneider-electric-article-lvs03031.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03031.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03070",
+      "name": "LVS03070 — PrismaSeT G mounting plate for NSX/CVS/INS 630 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03070",
+      "recordPath": "equipment/schneider-electric-article-lvs03070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03070.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03421",
+      "name": "LVS03421 — M.PL.3-4V.CON.DISPOSITIVOS NS250",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03421",
+      "recordPath": "equipment/schneider-electric-article-lvs03421.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03421.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03423",
+      "name": "LVS03423 — Mounting plate, PrismaSeT P, for NSX/NSX Vigi250/NS250 3P/4P, vertical withdrawable, plug-in",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03423",
+      "recordPath": "equipment/schneider-electric-article-lvs03423.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03423.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03006",
+      "name": "LVS03006 — Rail, PrismaSeT G, for modular device, W850mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03006",
+      "recordPath": "equipment/schneider-electric-article-lvs03006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03006.json"
+    },
+    {
+      "id": "legrand-article-0-201-53",
+      "name": "0 201 53 — Coffret de distribution isolant à équiper XL³400 - 600x575x175mm - classe II",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-53",
+      "recordPath": "equipment/legrand-article-0-201-53.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-53.json"
+    },
+    {
+      "id": "legrand-article-0-201-55",
+      "name": "0 201 55 — Coffret de distribution isolant à équiper XL³400 - 900x575x175mm - classe II",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-55",
+      "recordPath": "equipment/legrand-article-0-201-55.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-55.json"
+    },
+    {
+      "id": "legrand-article-020588",
+      "name": "020588 — L-shaped reinforcement plates (2) XL³ 4000/6300 - for joining",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020588",
+      "recordPath": "equipment/legrand-article-020588.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020588.json"
+    },
+    {
+      "id": "legrand-article-020868",
+      "name": "020868 — Cloisonnement latéral face avant pour formes XL³",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020868",
+      "recordPath": "equipment/legrand-article-020868.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020868.json"
+    },
+    {
+      "id": "legrand-article-020869",
+      "name": "020869 — Cloisonnement vertical arrière pour formes XL³",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020869",
+      "recordPath": "equipment/legrand-article-020869.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020869.json"
+    },
+    {
+      "id": "legrand-article-020894",
+      "name": "020894 — Cloisonnement jeu de barres horizontal pour armoire profondeur 975mm pour formes XL³",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020894",
+      "recordPath": "equipment/legrand-article-020894.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020894.json"
+    },
+    {
+      "id": "legrand-article-0-200-02",
+      "name": "0 200 02 — Coffret distribution métal XL³160 tout modulaire 2 rangées 450x575x147mm - 48 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-02",
+      "recordPath": "equipment/legrand-article-0-200-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-02.json"
+    },
+    {
+      "id": "legrand-article-0-200-03",
+      "name": "0 200 03 — Coffret distribution métal XL³160 tout modulaire 3 rangées 600x575x147mm - 72 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-03",
+      "recordPath": "equipment/legrand-article-0-200-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-03.json"
+    },
+    {
+      "id": "legrand-article-0-200-04",
+      "name": "0 200 04 — Coffret distribution métal XL³160 tout modulaire 4 rangées 750x575x147mm - 96 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-04",
+      "recordPath": "equipment/legrand-article-0-200-04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-04.json"
+    },
+    {
+      "id": "legrand-article-0-200-05",
+      "name": "0 200 05 — Coffret distribution métal XL³160 tout modulaire 5 rangées 900x575x147mm - 120 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-05",
+      "recordPath": "equipment/legrand-article-0-200-05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-05.json"
+    },
+    {
+      "id": "legrand-article-0-200-06",
+      "name": "0 200 06 — Coffret distribution métal XL³160 tout modulaire 6 rangées 1050x575x147mm - 144 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-06",
+      "recordPath": "equipment/legrand-article-0-200-06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-06.json"
+    },
+    {
+      "id": "legrand-article-0-200-13",
+      "name": "0 200 13 — Coffret distribution encastré XL³160 tout modulaire 3 rangées - 72 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-13",
+      "recordPath": "equipment/legrand-article-0-200-13.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-13.json"
+    },
+    {
+      "id": "legrand-article-0-200-14",
+      "name": "0 200 14 — Coffret distribution encastré XL³160 tout modulaire 4 rangées - 96 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-14",
+      "recordPath": "equipment/legrand-article-0-200-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-14.json"
+    },
+    {
+      "id": "legrand-article-0-200-15",
+      "name": "0 200 15 — Coffret distribution encastré XL³160 tout modulaire 5 rangées - 120 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-15",
+      "recordPath": "equipment/legrand-article-0-200-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-15.json"
+    },
+    {
+      "id": "legrand-article-0-200-16",
+      "name": "0 200 16 — Coffret distribution encastré XL³160 tout modulaire 6 rangées - 144 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-16",
+      "recordPath": "equipment/legrand-article-0-200-16.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-16.json"
+    },
+    {
+      "id": "legrand-article-0-200-25",
+      "name": "0 200 25 — Coffret distribution encastré XL³160 tout modulaire avec espace dédié pour kit de branchement - 3 rangées",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-25",
+      "recordPath": "equipment/legrand-article-0-200-25.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-25.json"
+    },
+    {
+      "id": "legrand-article-0-200-26",
+      "name": "0 200 26 — Coffret distribution encastré XL³160 tout modulaire avec espace dédié pour kit de branchement - 4 rangées",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-26",
+      "recordPath": "equipment/legrand-article-0-200-26.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-26.json"
+    },
+    {
+      "id": "legrand-article-0-200-53",
+      "name": "0 200 53 — Xl3 160 complet isolant 3 rangees",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-53",
+      "recordPath": "equipment/legrand-article-0-200-53.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-53.json"
+    },
+    {
+      "id": "legrand-article-0-200-95",
+      "name": "0 200 95 — Coffret XL³160 tarif bleu 3 rangées",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-95",
+      "recordPath": "equipment/legrand-article-0-200-95.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-95.json"
+    },
+    {
+      "id": "legrand-article-0-202-52",
+      "name": "0 202 52 — Porte galbée métal pour coffret XL³160 hauteur 450mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-52",
+      "recordPath": "equipment/legrand-article-0-202-52.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-52.json"
+    },
+    {
+      "id": "legrand-article-0-202-72",
+      "name": "0 202 72 — Porte plate métal pour coffret XL³160 hauteur 450mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-72",
+      "recordPath": "equipment/legrand-article-0-202-72.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-72.json"
+    },
+    {
+      "id": "legrand-article-0-202-82",
+      "name": "0 202 82 — Porte plate vitrée pour coffret XL³160 hauteur 450mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-82",
+      "recordPath": "equipment/legrand-article-0-202-82.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-82.json"
+    },
+    {
+      "id": "legrand-article-4-018-04",
+      "name": "4 018 04 — Coffret distribution isolant XL³160 tout modulaire 4 rangées - 96 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-018-04",
+      "recordPath": "equipment/legrand-article-4-018-04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-018-04.json"
+    },
+    {
+      "id": "legrand-article-4-018-05",
+      "name": "4 018 05 — Coffret distribution isolant XL³160 tout modulaire 5 rangées - 120 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-018-05",
+      "recordPath": "equipment/legrand-article-4-018-05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-018-05.json"
+    },
+    {
+      "id": "legrand-article-4-018-06",
+      "name": "4 018 06 — Coffret distribution isolant XL³160 tout modulaire 6 rangées - 144 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-018-06",
+      "recordPath": "equipment/legrand-article-4-018-06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-018-06.json"
+    },
+    {
+      "id": "legrand-article-4-018-15",
+      "name": "4 018 15 — Coffret distribution isolant XL³160 tout modulaire avec espace dédié pour kit de branchement - 3 rangées",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-018-15",
+      "recordPath": "equipment/legrand-article-4-018-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-018-15.json"
+    },
+    {
+      "id": "legrand-article-0-201-54",
+      "name": "0 201 54 — Coffret de distribution isolant à équiper XL³400 - 750x575x175mm - classe II",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-54",
+      "recordPath": "equipment/legrand-article-0-201-54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-54.json"
+    },
+    {
+      "id": "legrand-article-0-201-56",
+      "name": "0 201 56 — Coffret de distribution isolant à équiper XL³400 - 1050x575x175mm - classe II",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-56",
+      "recordPath": "equipment/legrand-article-0-201-56.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-56.json"
+    },
+    {
+      "id": "legrand-article-0-201-57",
+      "name": "0 201 57 — Coffret de distribution isolant à équiper XL³400 - 1200x575x175mm - classe II",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-57",
+      "recordPath": "equipment/legrand-article-0-201-57.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-57.json"
+    },
+    {
+      "id": "legrand-article-0-201-74",
+      "name": "0 201 74 — Gaine à câbles externe pour coffret isolant XL³400 - 750x310x175mm - classe II",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-74",
+      "recordPath": "equipment/legrand-article-0-201-74.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-74.json"
+    },
+    {
+      "id": "legrand-article-0-204-11",
+      "name": "0 204 11 — Socle pour armoires XL³800 IP43 largeur 910mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-11",
+      "recordPath": "equipment/legrand-article-0-204-11.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-11.json"
+    },
+    {
+      "id": "legrand-article-0-204-48",
+      "name": "0 204 48 — Plastron pour DPX³630 pour gaine à câbles interne XL³800 hauteur 1550mm ou 1595mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-48",
+      "recordPath": "equipment/legrand-article-0-204-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-48.json"
+    },
+    {
+      "id": "legrand-article-0-212-69",
+      "name": "0 212 69 — Porte vitrée pour armoire XL³800 largeur 910mm et hauteur 1950mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-69",
+      "recordPath": "equipment/legrand-article-0-212-69.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-69.json"
+    },
+    {
+      "id": "legrand-article-2pf04024",
+      "name": "2PF04024 — Plastron plein métal hauteur 400mm 24 modules XL³HP 630",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-2pf04024",
+      "recordPath": "equipment/legrand-article-2pf04024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-2pf04024.json"
+    },
+    {
+      "id": "danfoss-article-176f3452",
+      "name": "176F3452 — Pedestal Kit, 200mm, D5h/D6h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3452",
+      "recordPath": "equipment/danfoss-article-176f3452.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3452.json"
+    },
+    {
+      "id": "danfoss-article-176f3632",
+      "name": "176F3632 — Pedestal Kit, 400mm, D2h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3632",
+      "recordPath": "equipment/danfoss-article-176f3632.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3632.json"
+    },
+    {
+      "id": "danfoss-article-130b1028",
+      "name": "130B1028 — Panel Through Mounting Kit, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1028",
+      "recordPath": "equipment/danfoss-article-130b1028.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1028.json"
+    },
+    {
+      "id": "danfoss-article-130b1046",
+      "name": "130B1046 — Panel Through Mounting Kit, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1046",
+      "recordPath": "equipment/danfoss-article-130b1046.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1046.json"
+    },
+    {
+      "id": "legrand-article-0-202-53",
+      "name": "0 202 53 — Porte galbée métal pour coffret et armoire XL³400 et XL³160 hauteur 600mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-53",
+      "recordPath": "equipment/legrand-article-0-202-53.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-53.json"
+    },
+    {
+      "id": "legrand-article-0-202-54",
+      "name": "0 202 54 — Porte galbée métal pour coffret et armoire XL³400 et XL³160 hauteur 750mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-54",
+      "recordPath": "equipment/legrand-article-0-202-54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-54.json"
+    },
+    {
+      "id": "legrand-article-0-200-54",
+      "name": "0 200 54 — XL³ 160 complet isolant 4 rangées",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-54",
+      "recordPath": "equipment/legrand-article-0-200-54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-54.json"
+    },
+    {
+      "id": "legrand-article-4-018-02",
+      "name": "4 018 02 — Coffret distribution isolant XL³160 tout modulaire 2 rangées - 48 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-018-02",
+      "recordPath": "equipment/legrand-article-4-018-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-018-02.json"
+    },
+    {
+      "id": "legrand-article-4-018-03",
+      "name": "4 018 03 — Coffret distribution isolant XL³160 tout modulaire 3 rangées - 72 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-018-03",
+      "recordPath": "equipment/legrand-article-4-018-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-018-03.json"
+    },
+    {
+      "id": "legrand-article-4-018-16",
+      "name": "4 018 16 — Coffret distribution isolant XL³160 tout modulaire avec espace dédié pour kit de branchement - 4 rangées",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-018-16",
+      "recordPath": "equipment/legrand-article-4-018-16.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-018-16.json"
+    },
+    {
+      "id": "legrand-article-0-200-55",
+      "name": "0 200 55 — XL³160 complet isolant 5 rangées",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-55",
+      "recordPath": "equipment/legrand-article-0-200-55.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-55.json"
+    },
+    {
+      "id": "legrand-article-1co5r24ipl",
+      "name": "1CO5R24IPL — Coffret de distribution encastré 5 rangées 24 modules hauteur 995mm - XL³ HP 160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-1co5r24ipl",
+      "recordPath": "equipment/legrand-article-1co5r24ipl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-1co5r24ipl.json"
+    },
+    {
+      "id": "legrand-article-1co6r24ipl",
+      "name": "1CO6R24IPL — Coffret de distribution encastré 6 rangées 24 modules hauteur 1145mm - XL³ HP 160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-1co6r24ipl",
+      "recordPath": "equipment/legrand-article-1co6r24ipl.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-1co6r24ipl.json"
+    },
+    {
+      "id": "legrand-article-4-016-11",
+      "name": "4 016 11 — Coffret de distribution XL³125 1 rangée de 18 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-016-11",
+      "recordPath": "equipment/legrand-article-4-016-11.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-016-11.json"
+    },
+    {
+      "id": "legrand-article-4-016-12",
+      "name": "4 016 12 — Coffret de distribution XL³125 2 rangées de 18 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-016-12",
+      "recordPath": "equipment/legrand-article-4-016-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-016-12.json"
+    },
+    {
+      "id": "legrand-article-4-016-13",
+      "name": "4 016 13 — Coffret de distribution XL³125 3 rangées de 18 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-016-13",
+      "recordPath": "equipment/legrand-article-4-016-13.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-016-13.json"
+    },
+    {
+      "id": "legrand-article-0-201-73",
+      "name": "0 201 73 — Gaine à câbles externe pour coffret isolant XL³400 - 600x310x175mm - classe II",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-73",
+      "recordPath": "equipment/legrand-article-0-201-73.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-73.json"
+    },
+    {
+      "id": "legrand-article-0-201-75",
+      "name": "0 201 75 — Gaine à câbles externe pour coffret isolant XL³400 - 900x310x175mm - classe II",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-75",
+      "recordPath": "equipment/legrand-article-0-201-75.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-75.json"
+    },
+    {
+      "id": "legrand-article-0-201-76",
+      "name": "0 201 76 — Gaine à câbles externe pour coffret isolant XL³400 - 1050x310x175mm - classe II",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-76",
+      "recordPath": "equipment/legrand-article-0-201-76.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-76.json"
+    },
+    {
+      "id": "legrand-article-0-201-77",
+      "name": "0 201 77 — Gaine à câbles externe pour coffret isolant XL³400 - 1200x310x175mm - classe II",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-77",
+      "recordPath": "equipment/legrand-article-0-201-77.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-77.json"
+    },
+    {
+      "id": "legrand-article-0-200-21",
+      "name": "0 200 21 — Plaque à embouts pour coffrets XL³160 métal - 2 embouts Ø4mm à Ø32mm et 22 embouts Ø4mm à Ø20mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-21",
+      "recordPath": "equipment/legrand-article-0-200-21.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-21.json"
+    },
+    {
+      "id": "legrand-article-0-200-22",
+      "name": "0 200 22 — Kit d'association verticale pour coffret XL³160 isolant - 2 flancs découpés et percés, 2 renforts et 8 vis",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-200-22",
+      "recordPath": "equipment/legrand-article-0-200-22.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-200-22.json"
+    },
+    {
+      "id": "legrand-article-0-202-30",
+      "name": "0 202 30 — Kit pour branchement tarif bleu pour disjoncteur d'abonné jusqu'à 90A mono et 60A tétra pour XL³400 et XL³160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-30",
+      "recordPath": "equipment/legrand-article-0-202-30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-30.json"
+    },
+    {
+      "id": "legrand-article-0-202-31",
+      "name": "0 202 31 — Kit pour branchement tarif bleu pour disjoncteur de branchement et compteur Linky pour XL³400 et XL³160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-31",
+      "recordPath": "equipment/legrand-article-0-202-31.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-31.json"
+    },
+    {
+      "id": "legrand-article-0-202-58",
+      "name": "0 202 58 — Porte galbée métal pour coffret et armoire XL³400 hauteur 1500mm ou 1600mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-58",
+      "recordPath": "equipment/legrand-article-0-202-58.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-58.json"
+    },
+    {
+      "id": "legrand-article-0-202-59",
+      "name": "0 202 59 — Porte galbée métal pour coffret et armoire XL³400 hauteur 1900mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-59",
+      "recordPath": "equipment/legrand-article-0-202-59.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-59.json"
+    },
+    {
+      "id": "legrand-article-0-202-66",
+      "name": "0 202 66 — Porte galbee vitree hauteur 1050",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-66",
+      "recordPath": "equipment/legrand-article-0-202-66.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-66.json"
+    },
+    {
+      "id": "legrand-article-0-202-89",
+      "name": "0 202 89 — Porte plate vitrée pour coffret et armoire XL³400 hauteur 1900mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-89",
+      "recordPath": "equipment/legrand-article-0-202-89.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-89.json"
+    },
+    {
+      "id": "legrand-article-0-212-64",
+      "name": "0 212 64 — Porte vitrée pour armoire XL³800 largeur 660mm et hauteur 1950mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-64",
+      "recordPath": "equipment/legrand-article-0-212-64.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-64.json"
+    },
+    {
+      "id": "legrand-article-020940",
+      "name": "020940 — Plastron plein métal à vis pour XL³4000 et XL³800 - hauteur 50mm - 24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020940",
+      "recordPath": "equipment/legrand-article-020940.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020940.json"
+    },
+    {
+      "id": "legrand-article-020941",
+      "name": "020941 — Plastron plein métal à vis pour XL³4000 et XL³800 - hauteur 100mm - 24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020941",
+      "recordPath": "equipment/legrand-article-020941.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020941.json"
+    },
+    {
+      "id": "legrand-article-020543",
+      "name": "020543 — Panneau arrière et latéral pour armoire XL³4000 - hauteur extérieure 2000mm et largeur 975mm - fixation par vis",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020543",
+      "recordPath": "equipment/legrand-article-020543.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020543.json"
+    },
+    {
+      "id": "legrand-article-020834",
+      "name": "020834 — Plastron métal 1/4 tour pour 1 DPX³1600 en position horizontale dans XL³4000 et XL³800 - hauteur 400mm - 24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020834",
+      "recordPath": "equipment/legrand-article-020834.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020834.json"
+    },
+    {
+      "id": "legrand-article-020836",
+      "name": "020836 — Plastron métal XL³4000 et XL³800 à vis pour 1 DPX-IS1600 en position horizontale - hauteur 400mm - 24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020836",
+      "recordPath": "equipment/legrand-article-020836.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020836.json"
+    },
+    {
+      "id": "legrand-article-0-201-48",
+      "name": "0 201 48 — Plastron plein métal 1/4 tour pour gaines à câbles XL³400 - hauteur 1450mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-201-48",
+      "recordPath": "equipment/legrand-article-0-201-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-201-48.json"
+    },
+    {
+      "id": "legrand-article-0-204-41",
+      "name": "0 204 41 — Plastron hauteur 1550mm prédécoupé pour DPX-IS630 dans gaine à câbles externe XL³800",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-41",
+      "recordPath": "equipment/legrand-article-0-204-41.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-41.json"
+    },
+    {
+      "id": "legrand-article-0-204-49",
+      "name": "0 204 49 — Plastron pour DPX³630 pour gaine à câbles interne XL³800 hauteur 1950mm ou 1995mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-49",
+      "recordPath": "equipment/legrand-article-0-204-49.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-49.json"
+    },
+    {
+      "id": "legrand-article-0-204-83",
+      "name": "0 204 83 — Porte pour gaines à câbles externe XL³800 hauteur 1595mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-83",
+      "recordPath": "equipment/legrand-article-0-204-83.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-83.json"
+    },
+    {
+      "id": "legrand-article-0-202-09",
+      "name": "0 202 09 — Platine pour DPX³160 et DPX³250 fixe avec commande rotative directe en montage vertical dans XL³400",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-09",
+      "recordPath": "equipment/legrand-article-0-202-09.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-09.json"
+    },
+    {
+      "id": "legrand-article-0-202-11",
+      "name": "0 202 11 — Platine pour DPX³160 et DPX³250 fixe en montage vertical dans XL³400",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-11",
+      "recordPath": "equipment/legrand-article-0-202-11.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-11.json"
+    },
+    {
+      "id": "legrand-article-0-202-13",
+      "name": "0 202 13 — Platine pour 1 DPX³160 magnétothermique fixe en montage horizontal dans XL³400",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-13",
+      "recordPath": "equipment/legrand-article-0-202-13.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-13.json"
+    },
+    {
+      "id": "legrand-article-0-202-17",
+      "name": "0 202 17 — Platine pour DPX³160 et DPX³250 fixe prises avant en position verticale en gaine à câbles XL³400",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-17",
+      "recordPath": "equipment/legrand-article-0-202-17.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-17.json"
+    },
+    {
+      "id": "legrand-article-0-202-23",
+      "name": "0 202 23 — Platine pour 1 DPX250 ou DPX³630 fixe avec différentiel en position verticale centrée dans XL³400",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-23",
+      "recordPath": "equipment/legrand-article-0-202-23.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-23.json"
+    },
+    {
+      "id": "legrand-article-0-202-36",
+      "name": "0 202 36 — Platine pour branchement tarif jaune pour DPX³630 calibre 400A montage vertical en coffret ou armoire XL³400",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-202-36",
+      "recordPath": "equipment/legrand-article-0-202-36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-202-36.json"
+    },
+    {
+      "id": "hager-article-jf003bp",
+      "name": "JF003BP — 3 Pole Blanking Plate 250A Frame",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf003bp",
+      "recordPath": "equipment/hager-article-jf003bp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf003bp.json"
+    },
+    {
+      "id": "hager-article-jf801eg",
+      "name": "JF801EG — Small DIN Rail Box Glazed",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf801eg",
+      "recordPath": "equipment/hager-article-jf801eg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf801eg.json"
+    },
+    {
+      "id": "hager-article-jf803eg",
+      "name": "JF803EG — Large DIN Rail Box Glazed",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf803eg",
+      "recordPath": "equipment/hager-article-jf803eg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf803eg.json"
+    },
+    {
+      "id": "hager-article-jf805dk",
+      "name": "JF805DK — Small Spreader Box Door Kit",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf805dk",
+      "recordPath": "equipment/hager-article-jf805dk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf805dk.json"
+    },
+    {
+      "id": "hager-article-jf806dk",
+      "name": "JF806DK — Large Extension Box Door Kit",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf806dk",
+      "recordPath": "equipment/hager-article-jf806dk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf806dk.json"
+    },
+    {
+      "id": "hager-article-jk222pk",
+      "name": "JK222PK — Door Lock Kit JK1/JK2 Quarter Turn Lock",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk222pk",
+      "recordPath": "equipment/hager-article-jk222pk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk222pk.json"
+    },
+    {
+      "id": "hager-article-jn203beg",
+      "name": "JN203BEG — Large DIN Rail Box Glazed",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jn203beg",
+      "recordPath": "equipment/hager-article-jn203beg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jn203beg.json"
+    },
+    {
+      "id": "hager-article-fm400",
+      "name": "Quadro5 Coupled Side Panels FM400",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm400",
+      "recordPath": "equipment/hager-article-fm400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm400.json"
+    },
+    {
+      "id": "hager-article-fm403",
+      "name": "FM403 — Jeu de 2 côtés Quadro5 h 960mm l 224mm p 260mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm403",
+      "recordPath": "equipment/hager-article-fm403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm403.json"
+    },
+    {
+      "id": "hager-article-fm404",
+      "name": "FM404 — Couple side panels, Quadro5, H1110 D260mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm404",
+      "recordPath": "equipment/hager-article-fm404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm404.json"
+    },
+    {
+      "id": "hager-article-fm409",
+      "name": "FM409 — Jeu de 2 panneaux de côté quadro5 2010x224x260mm Blanc pur",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm409",
+      "recordPath": "equipment/hager-article-fm409.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm409.json"
+    },
+    {
+      "id": "hager-article-fm417",
+      "name": "FM417 — Couple side panels, Quadro5, H1710 D400mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm417",
+      "recordPath": "equipment/hager-article-fm417.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm417.json"
+    },
+    {
+      "id": "hager-article-fm437",
+      "name": "FM437 — Cable duct, Quadro5, H1710 D400 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm437",
+      "recordPath": "equipment/hager-article-fm437.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm437.json"
+    },
+    {
+      "id": "hager-article-fm450",
+      "name": "FM450 — Plinth, Quadro5, H150 700x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm450",
+      "recordPath": "equipment/hager-article-fm450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm450.json"
+    },
+    {
+      "id": "hager-article-fm477",
+      "name": "FM477 — Functional uprights, Quadro5, H1710 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm477",
+      "recordPath": "equipment/hager-article-fm477.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm477.json"
+    },
+    {
+      "id": "hager-article-fm478",
+      "name": "FM478 — Functional uprights, Quadro5, H1860 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm478",
+      "recordPath": "equipment/hager-article-fm478.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm478.json"
+    },
+    {
+      "id": "hager-article-fm482",
+      "name": "FM482 — Internal back plate, Quadro5, 150x500 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm482",
+      "recordPath": "equipment/hager-article-fm482.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm482.json"
+    },
+    {
+      "id": "hager-article-fm483",
+      "name": "FM483 — Platina lisa a.200 l.500",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm483",
+      "recordPath": "equipment/hager-article-fm483.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm483.json"
+    },
+    {
+      "id": "hager-article-fm484",
+      "name": "FM484 — Internal back plate, Quadro5, 300x500 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm484",
+      "recordPath": "equipment/hager-article-fm484.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm484.json"
+    },
+    {
+      "id": "hager-article-fm485",
+      "name": "FM485 — Internal back plate, Quadro5, 450x500 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm485",
+      "recordPath": "equipment/hager-article-fm485.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm485.json"
+    },
+    {
+      "id": "hager-article-fm486",
+      "name": "FM486 — Internal back plate, Quadro5, 600x500 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm486",
+      "recordPath": "equipment/hager-article-fm486.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm486.json"
+    },
+    {
+      "id": "hager-article-fm487",
+      "name": "FM487 — Internal back plate, Quadro5, 1500x500 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm487",
+      "recordPath": "equipment/hager-article-fm487.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm487.json"
+    },
+    {
+      "id": "hager-article-fm488",
+      "name": "FM488 — Plaque de montage, quadro5, pleine, 1650x500mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm488",
+      "recordPath": "equipment/hager-article-fm488.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm488.json"
+    },
+    {
+      "id": "hager-article-fm492",
+      "name": "FM492 — Placa de montaje ciega, de 150x750 mm, para armarios quadro4/5/plus",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm492",
+      "recordPath": "equipment/hager-article-fm492.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm492.json"
+    },
+    {
+      "id": "hager-article-fm494",
+      "name": "FM494 — Internal back plate, Quadro5, 300x750 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm494",
+      "recordPath": "equipment/hager-article-fm494.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm494.json"
+    },
+    {
+      "id": "hager-article-fm495",
+      "name": "FM495 — Internal back plate Quadro5 300x750 mm Galvanised steel 2.5 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm495",
+      "recordPath": "equipment/hager-article-fm495.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm495.json"
+    },
+    {
+      "id": "hager-article-fm496",
+      "name": "FM496 — Internal back plate, Quadro5, 600x750 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm496",
+      "recordPath": "equipment/hager-article-fm496.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm496.json"
+    },
+    {
+      "id": "hager-article-fm497",
+      "name": "FM497 — Platina lisa a.1500 l.750",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm497",
+      "recordPath": "equipment/hager-article-fm497.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm497.json"
+    },
+    {
+      "id": "hager-article-fm498",
+      "name": "FM498 — Internal back plate, Quadro5, 1650x750 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm498",
+      "recordPath": "equipment/hager-article-fm498.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm498.json"
+    },
+    {
+      "id": "hager-article-fm517",
+      "name": "FM517 — Plain door, Quadro5, H1710 W400 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm517",
+      "recordPath": "equipment/hager-article-fm517.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm517.json"
+    },
+    {
+      "id": "hager-article-fm519",
+      "name": "FM519 — Plain door, Quadro5, H2010 W400 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm519",
+      "recordPath": "equipment/hager-article-fm519.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm519.json"
+    },
+    {
+      "id": "hager-article-fm530",
+      "name": "FM530 — Plain door Quadro5 660x700 mm IP55 steel 3-point 7 mm lock RAL9010",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm530",
+      "recordPath": "equipment/hager-article-fm530.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm530.json"
+    },
+    {
+      "id": "hager-article-fm533",
+      "name": "Porta opaca a.960 l.700 FM533",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm533",
+      "recordPath": "equipment/hager-article-fm533.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm533.json"
+    },
+    {
+      "id": "hager-article-fm534",
+      "name": "FM534 — Plain door, Quadro5, H1100 W700 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm534",
+      "recordPath": "equipment/hager-article-fm534.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm534.json"
+    },
+    {
+      "id": "hager-article-fm537",
+      "name": "FM537 — Plain door, Quadro5, H1710 W700 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm537",
+      "recordPath": "equipment/hager-article-fm537.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm537.json"
+    },
+    {
+      "id": "hager-article-fm538",
+      "name": "FM538 — Plain door, Quadro5, H700 W1860 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm538",
+      "recordPath": "equipment/hager-article-fm538.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm538.json"
+    },
+    {
+      "id": "hager-article-fm540",
+      "name": "FM540 — Glazed door, Quadro5, H510 W700 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm540",
+      "recordPath": "equipment/hager-article-fm540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm540.json"
+    },
+    {
+      "id": "hager-article-fm543",
+      "name": "FM543 — Glazed door, Quadro5, H960 W700 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm543",
+      "recordPath": "equipment/hager-article-fm543.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm543.json"
+    },
+    {
+      "id": "hager-article-fm544",
+      "name": "FM544 — Glazed door, Quadro5, H1110 W700 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm544",
+      "recordPath": "equipment/hager-article-fm544.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm544.json"
+    },
+    {
+      "id": "hager-article-fm547",
+      "name": "FM547 — Glazed door, Quadro5, H1710 W700 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm547",
+      "recordPath": "equipment/hager-article-fm547.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm547.json"
+    },
+    {
+      "id": "hager-article-fm548",
+      "name": "FM548 — Glazed door, Quadro5, H1860 W700 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm548",
+      "recordPath": "equipment/hager-article-fm548.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm548.json"
+    },
+    {
+      "id": "hager-article-fm557",
+      "name": "FM557 — Plain door, Quadro5, H1710 W900 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm557",
+      "recordPath": "equipment/hager-article-fm557.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm557.json"
+    },
+    {
+      "id": "hager-article-fm567",
+      "name": "FM567 — Porte transparente Quadro5 h 1710mm l 900mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm567",
+      "recordPath": "equipment/hager-article-fm567.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm567.json"
+    },
+    {
+      "id": "hager-article-fm630",
+      "name": "FM630 — Kit d'association verticale pour coffrets Quadro5",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm630",
+      "recordPath": "equipment/hager-article-fm630.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm630.json"
+    },
+    {
+      "id": "hager-article-fm635",
+      "name": "FM635 — Horizontal coupling kit, Quadro5",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm635",
+      "recordPath": "equipment/hager-article-fm635.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm635.json"
+    },
+    {
+      "id": "hager-article-fm640",
+      "name": "FM640 — Jeu de 2 pattes de fixation quadro4 murale horizont. et vertic. livrées avec vis",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm640",
+      "recordPath": "equipment/hager-article-fm640.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm640.json"
+    },
+    {
+      "id": "hager-article-fm653",
+      "name": "FM653 — Couple transport lug, Quadro5",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm653",
+      "recordPath": "equipment/hager-article-fm653.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm653.json"
+    },
+    {
+      "id": "hager-article-jf17009sm",
+      "name": "JF17009SM — 18-way Side Extension Enclosure DIN, Steel IP2XC IK05 Surface Mount 1 Door",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf17009sm",
+      "recordPath": "equipment/hager-article-jf17009sm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf17009sm.json"
+    },
+    {
+      "id": "danfoss-article-176f3539",
+      "name": "176F3539 — kit,pedestal,200mm,d7h d8h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3539",
+      "recordPath": "equipment/danfoss-article-176f3539.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3539.json"
+    },
+    {
+      "id": "legrand-article-4-016-14",
+      "name": "4 016 14 — Coffret de distribution XL³125 4 rangées de 18 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-016-14",
+      "recordPath": "equipment/legrand-article-4-016-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-016-14.json"
+    },
+    {
+      "id": "hager-article-fc014",
+      "name": "FC014 — Jeu de 2 côtés pour armoire électrique quadro4 1050x245,50mm RAL9010 Blanc pur",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc014",
+      "recordPath": "equipment/hager-article-fc014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc014.json"
+    },
+    {
+      "id": "hager-article-fc124",
+      "name": "FC124 — Kit de liaison entre enveloppes horizontal Quadro4 + supp plastrons h 1050mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc124",
+      "recordPath": "equipment/hager-article-fc124.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc124.json"
+    },
+    {
+      "id": "hager-article-fc210",
+      "name": "FC210 — Fond pour armoire électrique quadro4 450x620mm RAL9010 Blanc pur",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc210",
+      "recordPath": "equipment/hager-article-fc210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc210.json"
+    },
+    {
+      "id": "hager-article-fc211",
+      "name": "FC211 — Fondo para armarios quadro4 de 620 mm de ancho y 600 mm de alto",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc211",
+      "recordPath": "equipment/hager-article-fc211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc211.json"
+    },
+    {
+      "id": "hager-article-fc333",
+      "name": "FC333 — Plain door, Quadro4, H900 W620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc333",
+      "recordPath": "equipment/hager-article-fc333.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc333.json"
+    },
+    {
+      "id": "hager-article-fc334",
+      "name": "FC334 — Plain door, Quadro4, H1050 W620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc334",
+      "recordPath": "equipment/hager-article-fc334.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc334.json"
+    },
+    {
+      "id": "hager-article-fc337",
+      "name": "FC337 — Plain door, Quadro4, H1500 W620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc337",
+      "recordPath": "equipment/hager-article-fc337.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc337.json"
+    },
+    {
+      "id": "hager-article-fc343",
+      "name": "FC343 — Porte transparente pour armoire électrique quadro4 900x620mm RAL9010 Blanc pur",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc343",
+      "recordPath": "equipment/hager-article-fc343.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc343.json"
+    },
+    {
+      "id": "hager-article-fc344",
+      "name": "FC344 — Glazed door, Quadro4, H1050 W620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc344",
+      "recordPath": "equipment/hager-article-fc344.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc344.json"
+    },
+    {
+      "id": "hager-article-fc350",
+      "name": "FC350 — Kit equip. aparamenta modular, con tapas a nivel de puerta, para arm. quadro4",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc350",
+      "recordPath": "equipment/hager-article-fc350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc350.json"
+    },
+    {
+      "id": "hager-article-fc455",
+      "name": "FC455 — Panel superior y zócalo para armarios quadro4 de 620 mm ancho, IP40",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc455",
+      "recordPath": "equipment/hager-article-fc455.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc455.json"
+    },
+    {
+      "id": "hager-article-fc456",
+      "name": "FC456 — Top part and plinth, Quadro4, H150 W620 mm IP43",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc456",
+      "recordPath": "equipment/hager-article-fc456.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc456.json"
+    }
+  ]
+}

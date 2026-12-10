@@ -1,0 +1,92 @@
+# Mitsubishi Electric — NF125-SV 3P 80A — Mitsubishi Electric moulded case circuit breaker
+
+Mitsubishi Electric NF125-SV 3P 80A — Mitsubishi Electric moulded case circuit breaker. Circuit breaker 3pole. In = 80A; Icu = Ics = 25kA at AC 440V. Manufacturer datasheet for moulded case circuit breaker selection and layout, identified by part number NF125-SV 3P 80A.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-nf125-sv-3p-80a) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-nf125-sv-3p-80a.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-nf125-sv-3p-80a.json) · [Official manufacturer source](https://mitsubishi-electric-eshop.mee.com/mee/FA_IA/da/EUR/Catalogue/LVS/MCCB/Moulded-Case-Circuit-Breaker/NF125-SV-3P-80A/p/000000000000254841)
+
+- Category: Breakers & accessories
+- Entry type: product
+- Part number: NF125-SV 3P 80A
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-12-09
+
+Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: NF125-SV 3P 80A — Mitsubishi Electric moulded case circuit breaker
+- Manufacturer: Mitsubishi Electric
+- Resource type: Product
+- Part number: NF125-SV 3P 80A
+- Manufacturer reference: NF125-SV 3P 80A
+- Rated Current (A): 80
+- Number of Poles: 3
+- Rated Voltage (V): 690
+- Breaking Capacity at 400V (kA): 30/30
+- Product dimensions: 90 × 130 × 90 mm
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 0
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-12-09
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: NF125-SV 3P 80A ([source](https://mitsubishi-electric-eshop.mee.com/mee/FA_IA/da/EUR/Catalogue/LVS/MCCB/Moulded-Case-Circuit-Breaker/NF125-SV-3P-80A/p/000000000000254841))
+- Rated Current (A): 80 ([source](https://mitsubishi-electric-eshop.mee.com/mee/FA_IA/da/EUR/Catalogue/LVS/MCCB/Moulded-Case-Circuit-Breaker/NF125-SV-3P-80A/p/000000000000254841))
+- Number of Poles: 3 ([source](https://mitsubishi-electric-eshop.mee.com/mee/FA_IA/da/EUR/Catalogue/LVS/MCCB/Moulded-Case-Circuit-Breaker/NF125-SV-3P-80A/p/000000000000254841))
+- Rated Voltage (V): 690 ([source](https://mitsubishi-electric-eshop.mee.com/mee/FA_IA/da/EUR/Catalogue/LVS/MCCB/Moulded-Case-Circuit-Breaker/NF125-SV-3P-80A/p/000000000000254841))
+- Breaking Capacity at 400V (kA): 30/30 ([source](https://mitsubishi-electric-eshop.mee.com/mee/FA_IA/da/EUR/Catalogue/LVS/MCCB/Moulded-Case-Circuit-Breaker/NF125-SV-3P-80A/p/000000000000254841))
+- Product dimensions: 90 × 130 × 90 mm ([source](https://mitsubishi-electric-eshop.mee.com/mee/FA_IA/da/EUR/Catalogue/LVS/MCCB/Moulded-Case-Circuit-Breaker/NF125-SV-3P-80A/p/000000000000254841))
+- Available files: PDF ([source](https://mitsubishi-electric-eshop.mee.com/mee/FA_IA/da/EUR/Catalogue/LVS/MCCB/Moulded-Case-Circuit-Breaker/NF125-SV-3P-80A/p/000000000000254841))
+
+## What the equipment does
+
+A circuit breaker opens and closes a power circuit and can interrupt it when its protection or trip system responds to a fault.
+
+Mitsubishi Electric NF125-SV 3P 80A — Mitsubishi Electric moulded case circuit breaker. Circuit breaker 3pole. In = 80A; Icu = Ics = 25kA at AC 440V. Manufacturer datasheet for moulded case circuit breaker selection and layout, identified by part number NF125-SV 3P 80A.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- Match Mitsubishi Electric NF125-SV 3P 80A and the exact source filename shown above.
+- Number of Poles: 3
+- The source was checked on 2026-12-09. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for NF125-SV 3P 80A — Mitsubishi Electric moulded case circuit breaker?
+
+0 inspected originals for Mitsubishi Electric NF125-SV 3P 80A — Mitsubishi Electric moulded case circuit breaker: .
+
+### Where did these Mitsubishi Electric files come from?
+
+Mitsubishi Electric supplied the original files through https://mitsubishi-electric-eshop.mee.com/mee/FA\_IA/da/EUR/Catalogue/LVS/MCCB/Moulded-Case-Circuit-Breaker/NF125-SV-3P-80A/p/000000000000254841. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [Mitsubishi Electric official source](https://mitsubishi-electric-eshop.mee.com/mee/FA_IA/da/EUR/Catalogue/LVS/MCCB/Moulded-Case-Circuit-Breaker/NF125-SV-3P-80A/p/000000000000254841)
+
+## Choosing a file
+
+## Equipment references and drawing guides
+
+- [Air circuit breaker](https://eloragrid.ai/objects/ga-air-circuit-breaker)
+- [Moulded-case circuit breaker](https://eloragrid.ai/objects/ga-moulded-case-circuit-breaker)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/mitsubishi-electric-article-nf125-sv-3p-80a)
+
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+No individual file listed. Browse the official source or Request CAD on the equipment page.
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

@@ -589,6 +589,39 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/obo-bettermann-article-5403102",
       "recordPath": "equipment/obo-bettermann-article-5403102.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/obo-bettermann-article-5403102.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsopt018",
+      "name": "GVSOPT018 — Galaxy VS cable kit and conduit box for 59in tall maintenance bypass cabinet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsopt018",
+      "recordPath": "equipment/schneider-electric-article-gvsopt018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsopt018.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4432",
+      "name": "VW3A4432 — plate for EMC mounting, Altivar Machine ATV340, for variable speed drive size 3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4432",
+      "recordPath": "equipment/schneider-electric-article-vw3a4432.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4432.json"
+    },
+    {
+      "id": "legrand-article-0-204-29",
+      "name": "0 204 29 — Kit gaine à câbles interne pour armoire XL³800 hauteur 1950mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-29",
+      "recordPath": "equipment/legrand-article-0-204-29.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-29.json"
     }
   ]
 }

@@ -10,7 +10,7 @@ Schneider Electric ATS430D75S6 — Soft starter, Altivar Soft Starter ATS430, 75
 - Formats: STEP
 - Discovery markets: Global
 - Access: direct
-- Checked: 2026-11-17T15:50:41.709187+00:00
+- Checked: 2026-12-10
 
 Download the original CAD files directly from the manufacturer using the file controls. For publisher ZIPs, select the named CAD member for this equipment reference.
 Confirm regional configuration, ratings and approvals with the manufacturer.
@@ -28,7 +28,7 @@ Check the exact manufacturer article and selected configuration against the orig
 - Listed files: 1
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: Confirm the revision with the manufacturer
-- Source checked: 2026-11-17
+- Source checked: 2026-12-10
 - Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
@@ -48,7 +48,7 @@ Use ATS430\_SIZE\_1A\_3D-simpl.step to place the original solid geometry in your
 - **Revision**: The recorded version of a drawing or model.
 
 - Match Schneider Electric ATS430D75S6 and the exact source filename shown above.
-- The source was checked on 2026-11-17. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-12-10. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for ATS430D75S6 — Soft starter, Altivar Soft Starter ATS430, 75A, 208 to 600V AC, control supply 110 to 230V AC?
 

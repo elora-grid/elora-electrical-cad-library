@@ -1631,6 +1631,171 @@
       "canonicalUrl": "https://eloragrid.ai/tools/cad-library/equipment/eaton-article-199055",
       "recordPath": "equipment/eaton-article-199055.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/eaton-article-199055.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9335th",
+      "name": "AP9335TH — APC Temperature & Humidity Sensor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9335th",
+      "recordPath": "equipment/schneider-electric-article-ap9335th.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9335th.json"
+    },
+    {
+      "id": "schneider-electric-article-gvlopt001",
+      "name": "GVLOPT001 — Galaxy VL Air Filter Kit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvlopt001",
+      "recordPath": "equipment/schneider-electric-article-gvlopt001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvlopt001.json"
+    },
+    {
+      "id": "schneider-electric-article-vx5vps3002",
+      "name": "VX5VPS3002 — Fan, Altivar, ATV900, ATV600, spare part, fan kit for variable speed drives, 690V, size 3",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vx5vps3002",
+      "recordPath": "equipment/schneider-electric-article-vx5vps3002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vx5vps3002.json"
+    },
+    {
+      "id": "schneider-electric-article-vz3v481",
+      "name": "VZ3V481 — FAN D32-D38Q/Y ATS48 D32 TO D38Q/Y",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vz3v481",
+      "recordPath": "equipment/schneider-electric-article-vz3v481.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vz3v481.json"
+    },
+    {
+      "id": "danfoss-article-176f3527",
+      "name": "176F3527 — kit,cooling,in bottom out back,d2h d4h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3527",
+      "recordPath": "equipment/danfoss-article-176f3527.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3527.json"
+    },
+    {
+      "id": "danfoss-article-176f3530",
+      "name": "176F3530 — In-back/out-back cooling kit for the D5h/D6h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3530",
+      "recordPath": "equipment/danfoss-article-176f3530.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3530.json"
+    },
+    {
+      "id": "danfoss-article-176f3531",
+      "name": "176F3531 — In-back/out-back cooling kit for the D7h/D8h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3531",
+      "recordPath": "equipment/danfoss-article-176f3531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3531.json"
+    },
+    {
+      "id": "danfoss-article-176f3625",
+      "name": "176F3625 — Cooling Kit, in back/ out back, D3h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3625",
+      "recordPath": "equipment/danfoss-article-176f3625.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3625.json"
+    },
+    {
+      "id": "danfoss-article-176f3626",
+      "name": "176F3626 — Cooling Kit, in back/out back, D4h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3626",
+      "recordPath": "equipment/danfoss-article-176f3626.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3626.json"
+    },
+    {
+      "id": "danfoss-article-176f3627",
+      "name": "176F3627 — Cooling Kit, in btm/ out top, 1800, D3h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3627",
+      "recordPath": "equipment/danfoss-article-176f3627.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3627.json"
+    },
+    {
+      "id": "danfoss-article-176f3628",
+      "name": "176F3628 — Cooling Kit, in btm/out top, 1800mm D4h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3628",
+      "recordPath": "equipment/danfoss-article-176f3628.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3628.json"
+    },
+    {
+      "id": "danfoss-article-176f3629",
+      "name": "176F3629 — Cooling Kit, in btm/out top, 2000mm, D3h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3629",
+      "recordPath": "equipment/danfoss-article-176f3629.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3629.json"
+    },
+    {
+      "id": "danfoss-article-176f3630",
+      "name": "176F3630 — Cooling Kit, in btm/out top, 2000mm, D4h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3630",
+      "recordPath": "equipment/danfoss-article-176f3630.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3630.json"
+    },
+    {
+      "id": "danfoss-article-176f3633",
+      "name": "176F3633 — Cooling Kit, in back/out back, D3h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3633",
+      "recordPath": "equipment/danfoss-article-176f3633.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3633.json"
+    },
+    {
+      "id": "danfoss-article-176f3634",
+      "name": "176F3634 — Cooling Kit, in back/out back, D4h",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3634",
+      "recordPath": "equipment/danfoss-article-176f3634.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3634.json"
     }
   ]
 }

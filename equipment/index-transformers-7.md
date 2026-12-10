@@ -117,3 +117,6 @@
 - [Huaming: VCME — Huaming oil-immersed vacuum on-load tap changer](huaming-article-vcme.md)
 - [Huaming: W口G OCTC — Huaming drum-type off-circuit tap changer](huaming-article-w-g-octc.md)
 - [Huaming: ZXJY-II — Huaming on-load tap changer oil filtration unit](huaming-article-zxjy-ii.md)
+- [Schneider Electric: TRI0630245298IP210 — Trihal Cast Resin dry type transformer 630 kVA 20 kV IEC Dyn5 IP21](schneider-electric-article-tri0630245298ip210.md)
+- [Schneider Electric: TRI1600245298IP210 — Trihal Cast Resin dry type transformer 1600 kVA 20 kV IEC Dyn5 IP21](schneider-electric-article-tri1600245298ip210.md)
+- [Schneider Electric: TRI2500245298IP210 — Trihal Cast Resin dry type transformer 2500 kVA 20 kV IEC Dyn5 IP21](schneider-electric-article-tri2500245298ip210.md)

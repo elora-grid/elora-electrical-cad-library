@@ -1737,6 +1737,1051 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/smc-article-vp544-744-x555-585",
       "recordPath": "equipment/smc-article-vp544-744-x555-585.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/smc-article-vp544-744-x555-585.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850009",
+      "name": "LV850009 — Digital Module \"ERMS - Energy Reduction Maintenance Settings\" for Micrologic X",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850009",
+      "recordPath": "equipment/schneider-electric-article-lv850009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850009.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850013",
+      "name": "LV850013 — Digital module, MasterPact MTZ, ANSI 81 - under/over frequency protection, MicroLogic X control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850013",
+      "recordPath": "equipment/schneider-electric-article-lv850013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850013.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847283",
+      "name": "LV847283 — MicroLogic 5.0X control unit, MasterPact MTZ1/MTZ2/MTZ3, fixed circuit breakers, LSI protections",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847283",
+      "recordPath": "equipment/schneider-electric-article-lv847283.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847283.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847288",
+      "name": "LV847288 — MicroLogic 6.0X control unit, MasterPact MTZ1/MTZ2/MTZ3, fixed circuit breakers, LSIG protections",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847288",
+      "recordPath": "equipment/schneider-electric-article-lv847288.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847288.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432068",
+      "name": "LV432068 — trip unit MicroLogic 1.3 M for ComPact NSX 630 circuit breakers, electronic, rating 500 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432068",
+      "recordPath": "equipment/schneider-electric-article-lv432068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432068.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432069",
+      "name": "LV432069 — trip unit MicroLogic 1.3 M for ComPact NSX 400/630 circuit breakers, electronic, rating 320 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432069",
+      "recordPath": "equipment/schneider-electric-article-lv432069.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432069.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432075",
+      "name": "LV432075 — trip unit MicroLogic 6.3 E-M for ComPact NSX 400/630 circuit breakers, electronic, rating 320 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432075",
+      "recordPath": "equipment/schneider-electric-article-lv432075.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432075.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430420",
+      "name": "LV430420 — trip unit TM160D, ComPact NSX 160/250, thermal magnetic, distribution protection, 160 A rating, 3P 2d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430420",
+      "recordPath": "equipment/schneider-electric-article-lv430420.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430420.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431431",
+      "name": "LV431431 — trip unit TM200D for ComPact NSX 250 circuit breakers, thermal magnetic, rating 200 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431431",
+      "recordPath": "equipment/schneider-electric-article-lv431431.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431431.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430500",
+      "name": "LV430500 — trip unit MA150 for ComPact NSX 160/250 circuit breakers, magnetic, rating 150 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430500",
+      "recordPath": "equipment/schneider-electric-article-lv430500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430500.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430510",
+      "name": "LV430510 — trip unit MA150 for ComPact NSX 160/250 circuit breakers, magnetic, rating 150 A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430510",
+      "recordPath": "equipment/schneider-electric-article-lv430510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430510.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431515",
+      "name": "LV431515 — trip unit MicroLogic 6.2 A for ComPact NSX 250 circuit breakers, electronic, rating 250A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431515",
+      "recordPath": "equipment/schneider-electric-article-lv431515.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431515.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429489",
+      "name": "LV429489 — Earth-leakage VigiPacT add-on protection module, ComPacT NSX 100/160, 200 VAC to 440 VAC, 30 mA to 30 A, 4 poles",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429489",
+      "recordPath": "equipment/schneider-electric-article-lv429489.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429489.json"
+    },
+    {
+      "id": "schneider-electric-article-lv433961",
+      "name": "LV433961 — Unità di controllo Micrologic 4.3 AL 570A 3P NSX630",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv433961",
+      "recordPath": "equipment/schneider-electric-article-lv433961.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv433961.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432082",
+      "name": "LV432082 — MicroLogic 2.3 trip unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432082",
+      "recordPath": "equipment/schneider-electric-article-lv432082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432082.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432094",
+      "name": "LV432094 — MicroLogic 5.3 A trip unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432094",
+      "recordPath": "equipment/schneider-electric-article-lv432094.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432094.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432078",
+      "name": "LV432078 — trip unit MicroLogic 1.3 M for ComPact NSX 400/630 circuit breakers, electronic, rating 320 A, 4 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432078",
+      "recordPath": "equipment/schneider-electric-article-lv432078.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432078.json"
+    },
+    {
+      "id": "schneider-electric-article-s434206",
+      "name": "S434206 — Circuit breaker accessory, PowerPacT H/J/L, Micrologic, pocket tester",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-s434206",
+      "recordPath": "equipment/schneider-electric-article-s434206.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-s434206.json"
+    },
+    {
+      "id": "hager-article-jk101spd",
+      "name": "JK101SPD — Surge Protection Kit Type I/II Combined SPD 125A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk101spd",
+      "recordPath": "equipment/hager-article-jk101spd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk101spd.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847608fs",
+      "name": "LV847608FS — MicroLogic 6.0 X control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847608fs",
+      "recordPath": "equipment/schneider-electric-article-lv847608fs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847608fs.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847609fs",
+      "name": "LV847609FS — MicroLogic 5.0 X control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847609fs",
+      "recordPath": "equipment/schneider-electric-article-lv847609fs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847609fs.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850004",
+      "name": "LV850004 — Módulo digital Asistente de restablecimiento de energía para Micrologic X",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850004",
+      "recordPath": "equipment/schneider-electric-article-lv850004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850004.json"
+    },
+    {
+      "id": "siemens-article-3wa9111-0aa32",
+      "name": "3WA9111-0AA32 — External metering current sensor for N conductor",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3wa9111-0aa32",
+      "recordPath": "equipment/siemens-article-3wa9111-0aa32.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3wa9111-0aa32.json"
+    },
+    {
+      "id": "siemens-article-3wa9111-1eg10",
+      "name": "3WA9111-1EG10 — 3WA option plug LSIG GFs 1000 A",
+      "manufacturer": "Siemens",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/siemens-article-3wa9111-1eg10",
+      "recordPath": "equipment/siemens-article-3wa9111-1eg10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/siemens-article-3wa9111-1eg10.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850007x",
+      "name": "LV850007X — ANSI 51N/51G - Ground fault Alarm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850007x",
+      "recordPath": "equipment/schneider-electric-article-lv850007x.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850007x.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850015x",
+      "name": "LV850015X — ANSI 67 - Directional overcurrent",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850015x",
+      "recordPath": "equipment/schneider-electric-article-lv850015x.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850015x.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848500",
+      "name": "LV848500 — MicroLogic 6.0X control unit, MasterPact MTZ2/MTZ3, drawout circuit breakers, LSIG protections",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848500",
+      "recordPath": "equipment/schneider-electric-article-lv848500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848500.json"
+    },
+    {
+      "id": "schneider-electric-article-lv947600sp",
+      "name": "LV947600SP — MicroLogic Active 2.0E control unit, no wireless, MasterPacT MTZ1/MTZ2/MTZ3 circuit breakers, LI, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv947600sp",
+      "recordPath": "equipment/schneider-electric-article-lv947600sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv947600sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429211",
+      "name": "LV429211 — Vigi add-on protection module, Compact NSX 100/160, EasyPact CVS 100/160, MH type, 200 VAC to 440 VAC, 30 mA to 10 A, 4P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429211",
+      "recordPath": "equipment/schneider-electric-article-lv429211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429211.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432109",
+      "name": "LV432109 — trip unit MicroLogic 6.3 E for ComPact NSX 400/630 circuit breakers, electronic, rating 400A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432109",
+      "recordPath": "equipment/schneider-electric-article-lv432109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432109.json"
+    },
+    {
+      "id": "schneider-electric-article-33824",
+      "name": "33824 — MN undervoltage release, ComPact NS630b to NS1600 drawout, MasterPact NT drawout, rated voltage 380/480 VAC 50/60Hz",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-33824",
+      "recordPath": "equipment/schneider-electric-article-33824.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-33824.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430082",
+      "name": "LV430082 — trip unit TM125G for ComPact NSX 160/250 circuit breakers, thermal magnetic, rating 125 A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430082",
+      "recordPath": "equipment/schneider-electric-article-lv430082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430082.json"
+    },
+    {
+      "id": "schneider-electric-article-gvlopt003",
+      "name": "GVLOPT003 — Galaxy VL Internal Backfeed Kit, 480V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvlopt003",
+      "recordPath": "equipment/schneider-electric-article-gvlopt003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvlopt003.json"
+    },
+    {
+      "id": "schneider-electric-article-gvlopt004",
+      "name": "GVLOPT004 — Galaxy VL Internal Backfeed Kit, 400V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvlopt004",
+      "recordPath": "equipment/schneider-electric-article-gvlopt004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvlopt004.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3802",
+      "name": "VW3A3802 — safety module advanced electronic card, Altivar, 24V DC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3802",
+      "recordPath": "equipment/schneider-electric-article-vw3a3802.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3802.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3809",
+      "name": "VW3A3809 — Safety over Ethernet IP option card, Altivar",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3809",
+      "recordPath": "equipment/schneider-electric-article-vw3a3809.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3809.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-751-05",
+      "name": "751#05 — SEL-751 Feeder Protection Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-751-05",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-751-05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-751-05.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-751-10",
+      "name": "SEL-751 Feeder Protection Relay — 751#10",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-751-10",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-751-10.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-751-10.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-751-11",
+      "name": "SEL-751 Feeder Protection Relay — 751#11",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-751-11",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-751-11.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-751-11.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-751-12",
+      "name": "SEL-751 Feeder Protection Relay — 751#12",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-751-12",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-751-12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-751-12.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-751a-01",
+      "name": "751A#01 — SEL-751A Feeder Protection Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-751a-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-751a-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-751a-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-751a-02",
+      "name": "751A#02 — SEL-751A Feeder Protection Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-751a-02",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-751a-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-751a-02.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-751a-03",
+      "name": "751A#03 — SEL-751A Feeder Protection Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-751a-03",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-751a-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-751a-03.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-751a-04",
+      "name": "751A#04 — SEL-751A Feeder Protection Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-751a-04",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-751a-04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-751a-04.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-311-01",
+      "name": "311#01 — SEL-311C Transmission Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-311-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-311-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-311-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-311-02",
+      "name": "311#02 — SEL-311C Transmission Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-311-02",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-311-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-311-02.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-311-04",
+      "name": "311#04 — SEL-311C Transmission Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-311-04",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-311-04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-311-04.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-300g-03",
+      "name": "300G#03 — SEL-300G Generator Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-300g-03",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-300g-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-300g-03.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-300g-04",
+      "name": "300G#04 — SEL-300G Generator Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-300g-04",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-300g-04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-300g-04.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-387-01",
+      "name": "387#01 — SEL-387 Current Differential and Overcurrent Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-387-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-387-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-387-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-387-02",
+      "name": "387#02 — SEL-387 Current Differential and Overcurrent Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-387-02",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-387-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-387-02.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-387-03",
+      "name": "387#03 — SEL-387 Current Differential and Overcurrent Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-387-03",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-387-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-387-03.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-387-04",
+      "name": "387#04 — SEL-387 Current Differential and Overcurrent Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-387-04",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-387-04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-387-04.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-351a-01",
+      "name": "351A#01 — SEL-351A Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-351a-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-351a-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-351a-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-351s-01",
+      "name": "351S#01 — SEL-351S Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-351s-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-351s-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-351s-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-351s-02",
+      "name": "351S#02 — SEL-351S Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-351s-02",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-351s-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-351s-02.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-351s-03",
+      "name": "351S#03 — SEL-351S Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-351s-03",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-351s-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-351s-03.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-351s-04",
+      "name": "351S#04 — SEL-351S Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-351s-04",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-351s-04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-351s-04.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-387-05",
+      "name": "387#05 — SEL-387A Current Differential and Overcurrent Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-387-05",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-387-05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-387-05.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-article-387-06",
+      "name": "387#06 — SEL-387A Current Differential and Overcurrent Relay",
+      "manufacturer": "Schweitzer Engineering Laboratories",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-article-387-06",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-article-387-06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-article-387-06.json"
+    },
+    {
+      "id": "legrand-article-4-222-45",
+      "name": "4 222 45 — Déclencheur à minimum de tension pour DPX³-I1600, DPX³1600, DPX³630 ou DPX³-I630 à tension de bobine 24V~",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-222-45",
+      "recordPath": "equipment/legrand-article-4-222-45.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-222-45.json"
+    },
+    {
+      "id": "legrand-article-028304",
+      "name": "028304 — Unité de protection MP2.10 sans fonction mesure pour DMX³2500, DMX³4000 et DMX³6300",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028304",
+      "recordPath": "equipment/legrand-article-028304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028304.json"
+    },
+    {
+      "id": "legrand-article-028305",
+      "name": "028305 — Unité de protection MP2.10 avec fonction mesure pour DMX³2500, DMX³4000 et DMX³6300",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028305",
+      "recordPath": "equipment/legrand-article-028305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028305.json"
+    },
+    {
+      "id": "legrand-article-028306",
+      "name": "028306 — Unité de protection MP4.10 sans fonction mesure pour DMX³2500, DMX³4000 et DMX³6300",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028306",
+      "recordPath": "equipment/legrand-article-028306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028306.json"
+    },
+    {
+      "id": "legrand-article-028307",
+      "name": "028307 — Unité de protection MP4.10 avec fonction mesure pour DMX³2500, DMX³4000 et DMX³6300",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028307",
+      "recordPath": "equipment/legrand-article-028307.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028307.json"
+    },
+    {
+      "id": "danfoss-article-130b1137",
+      "name": "130B1137 — VLT® PTC Thermistor Card MCB 112, ctd",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1137",
+      "recordPath": "equipment/danfoss-article-130b1137.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1137.json"
+    },
+    {
+      "id": "danfoss-article-130b3280",
+      "name": "130B3280 — VLT® Safe option MCB 150, coated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3280",
+      "recordPath": "equipment/danfoss-article-130b3280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3280.json"
+    },
+    {
+      "id": "danfoss-article-130b9860",
+      "name": "130B9860 — VLT® Safety Option MCB152, coated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b9860",
+      "recordPath": "equipment/danfoss-article-130b9860.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b9860.json"
+    },
+    {
+      "id": "hager-article-hbt160f",
+      "name": "HBT160F — RCD add on P250 4P 160A Idn fix",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hbt160f",
+      "recordPath": "equipment/hager-article-hbt160f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hbt160f.json"
+    },
+    {
+      "id": "hager-article-hbt160h",
+      "name": "HBT160H — RCD add on P250 4P 160A Idn adj",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hbt160h",
+      "recordPath": "equipment/hager-article-hbt160h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hbt160h.json"
+    },
+    {
+      "id": "hager-article-hbt160l",
+      "name": "HBT160L — FI-Block Alarm P250 4P 160A Idn adj",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hbt160l",
+      "recordPath": "equipment/hager-article-hbt160l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hbt160l.json"
+    },
+    {
+      "id": "hager-article-hbt250h",
+      "name": "HBT250H — RCD add on P250 4P 250A Idn adj",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hbt250h",
+      "recordPath": "equipment/hager-article-hbt250h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hbt250h.json"
+    },
+    {
+      "id": "hager-article-hbt250l",
+      "name": "HBT250L — Alarm add on P250 4P 250A Idn adj",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hbt250l",
+      "recordPath": "equipment/hager-article-hbt250l.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hbt250l.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g1-d5-hi-a20-r",
+      "name": "750-P5-G1-D5-HI-A20-R — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g1-d5-hi-a20-r",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g1-d5-hi-a20-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g1-d5-hi-a20-r.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g1-s1-hi-a20-g-e",
+      "name": "750-P5-G1-S1-HI-A20-G-E — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g1-s1-hi-a20-g-e",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g1-s1-hi-a20-g-e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g1-s1-hi-a20-g-e.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g1-s1-hi-a20-r",
+      "name": "750-P5-G1-S1-HI-A20-R — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g1-s1-hi-a20-r",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g1-s1-hi-a20-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g1-s1-hi-a20-r.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g1-s1-lo-a1-r-e",
+      "name": "750-P5-G1-S1-LO-A1-R-E — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g1-s1-lo-a1-r-e",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g1-s1-lo-a1-r-e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g1-s1-lo-a1-r-e.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-d5-hi-a20-g",
+      "name": "750-P5-G5-D5-HI-A20-G — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-d5-hi-a20-g",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-d5-hi-a20-g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-d5-hi-a20-g.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-d5-hi-a20-r",
+      "name": "750-P5-G5-D5-HI-A20-R — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-d5-hi-a20-r",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-d5-hi-a20-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-d5-hi-a20-r.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-d5-hi-a20-r-e",
+      "name": "750-P5-G5-D5-HI-A20-R-E — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-d5-hi-a20-r-e",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-d5-hi-a20-r-e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-d5-hi-a20-r-e.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-s1-hi-a20-r",
+      "name": "750-P5-G5-S1-HI-A20-R — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-s1-hi-a20-r",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-s1-hi-a20-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-s1-hi-a20-r.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-s5-hi-a20-g",
+      "name": "750-P5-G5-S5-HI-A20-G — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-s5-hi-a20-g",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-s5-hi-a20-g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-s5-hi-a20-g.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-s5-hi-a20-r",
+      "name": "750-P5-G5-S5-HI-A20-R — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-s5-hi-a20-r",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-s5-hi-a20-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-s5-hi-a20-r.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-s5-hi-a20-r-e",
+      "name": "750-P5-G5-S5-HI-A20-R-E — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-s5-hi-a20-r-e",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-s5-hi-a20-r-e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-s5-hi-a20-r-e.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-s5-hi-a20-r-e-h",
+      "name": "750-P5-G5-S5-HI-A20-R-E-H — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-s5-hi-a20-r-e-h",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-s5-hi-a20-r-e-h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-s5-hi-a20-r-e-h.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-s5-hi-a20-r-t",
+      "name": "750-P5-G5-S5-HI-A20-R-T — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-s5-hi-a20-r-t",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-s5-hi-a20-r-t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-s5-hi-a20-r-t.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-s5-lo-a20",
+      "name": "750-P5-G5-S5-LO-A20 — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-s5-lo-a20",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-s5-lo-a20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-s5-lo-a20.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-s5-lo-a20-r-e",
+      "name": "750-P5-G5-S5-LO-A20-R-E — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-s5-lo-a20-r-e",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-s5-lo-a20-r-e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-s5-lo-a20-r-e.json"
+    },
+    {
+      "id": "ge-vernova-article-750-p5-g5-s5-lo-a20-r-t",
+      "name": "750-P5-G5-S5-LO-A20-R-T — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-750-p5-g5-s5-lo-a20-r-t",
+      "recordPath": "equipment/ge-vernova-article-750-p5-g5-s5-lo-a20-r-t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-750-p5-g5-s5-lo-a20-r-t.json"
+    },
+    {
+      "id": "ge-vernova-article-760-p1-g1-s1-lo-a10-r",
+      "name": "760-P1-G1-S1-LO-A10-R — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-760-p1-g1-s1-lo-a10-r",
+      "recordPath": "equipment/ge-vernova-article-760-p1-g1-s1-lo-a10-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-760-p1-g1-s1-lo-a10-r.json"
+    },
+    {
+      "id": "ge-vernova-article-760-p1-g1-s1-lo-a20-r",
+      "name": "760-P1-G1-S1-LO-A20-R — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-760-p1-g1-s1-lo-a20-r",
+      "recordPath": "equipment/ge-vernova-article-760-p1-g1-s1-lo-a20-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-760-p1-g1-s1-lo-a20-r.json"
+    },
+    {
+      "id": "ge-vernova-article-760-p5-g5-d5-hi-a1-r",
+      "name": "760-P5-G5-D5-HI-A1-R — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-760-p5-g5-d5-hi-a1-r",
+      "recordPath": "equipment/ge-vernova-article-760-p5-g5-d5-hi-a1-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-760-p5-g5-d5-hi-a1-r.json"
+    },
+    {
+      "id": "ge-vernova-article-760-p5-g5-s5-hi-a10-r",
+      "name": "760-P5-G5-S5-HI-A10-R — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-760-p5-g5-s5-hi-a10-r",
+      "recordPath": "equipment/ge-vernova-article-760-p5-g5-s5-hi-a10-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-760-p5-g5-s5-hi-a10-r.json"
+    },
+    {
+      "id": "ge-vernova-article-760-p5-g5-s5-hi-a20-r-t",
+      "name": "760-P5-G5-S5-HI-A20-R-T — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-760-p5-g5-s5-hi-a20-r-t",
+      "recordPath": "equipment/ge-vernova-article-760-p5-g5-s5-hi-a20-r-t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-760-p5-g5-s5-hi-a20-r-t.json"
+    },
+    {
+      "id": "ge-vernova-article-760-p5-g5-s5-lo-a20-r",
+      "name": "760-P5-G5-S5-LO-A20-R — Multilin 750/760 - Legacy",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-760-p5-g5-s5-lo-a20-r",
+      "recordPath": "equipment/ge-vernova-article-760-p5-g5-s5-lo-a20-r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-760-p5-g5-s5-lo-a20-r.json"
     }
   ]
 }

@@ -619,6 +619,512 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/westermo-article-sandcat-mc-3502-f1g-t1g-lv",
       "recordPath": "equipment/westermo-article-sandcat-mc-3502-f1g-t1g-lv.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/westermo-article-sandcat-mc-3502-f1g-t1g-lv.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850046",
+      "name": "LV850046 — Digital module, MasterPact MTZ, IEC 61850 for MasterPact MTZ, MicroLogic X control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850046",
+      "recordPath": "equipment/schneider-electric-article-lv850046.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850046.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434010",
+      "name": "LV434010 — IFE interface, Enerlin'X",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434010",
+      "recordPath": "equipment/schneider-electric-article-lv434010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434010.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434011",
+      "name": "LV434011 — Enerlin'X IFE switchboard server",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434011",
+      "recordPath": "equipment/schneider-electric-article-lv434011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434011.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434195",
+      "name": "LV434195 — Communication cable, ComPacT NS, MasterPact, breaker ULP cord, 0.35m length",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434195",
+      "recordPath": "equipment/schneider-electric-article-lv434195.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434195.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434196",
+      "name": "LV434196 — Communication cable, ComPacT NS, MasterPact, breaker ULP cord, 1.3m length",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434196",
+      "recordPath": "equipment/schneider-electric-article-lv434196.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434196.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434197",
+      "name": "LV434197 — Communication cable, ComPacT NS, MasterPact, breaker ULP cord, 3m length",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434197",
+      "recordPath": "equipment/schneider-electric-article-lv434197.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434197.json"
+    },
+    {
+      "id": "schneider-electric-article-s434201",
+      "name": "S434201 — Circuit breaker accessory, PowerPacT L, Micrologic, NSX communication cord only, length 1.3m, less than 480V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-s434201",
+      "recordPath": "equipment/schneider-electric-article-s434201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-s434201.json"
+    },
+    {
+      "id": "schneider-electric-article-trv00820",
+      "name": "TRV00820 — communication cable, 2 x RJ45 male connectors, 2 m length, set of 5 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-trv00820",
+      "recordPath": "equipment/schneider-electric-article-trv00820.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-trv00820.json"
+    },
+    {
+      "id": "schneider-electric-article-trv00830",
+      "name": "TRV00830 — Communication cable, ComPacT, MasterPact, 2 x RJ45 male connectors, 3m length, set of 5 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-trv00830",
+      "recordPath": "equipment/schneider-electric-article-trv00830.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-trv00830.json"
+    },
+    {
+      "id": "schneider-electric-article-trv00850",
+      "name": "TRV00850 — communication cable, 2 x RJ45 male connectors, 5 m length, set of 5 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-trv00850",
+      "recordPath": "equipment/schneider-electric-article-trv00850.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-trv00850.json"
+    },
+    {
+      "id": "schneider-electric-article-trv00870",
+      "name": "TRV00870 — Double RJ45 connector, ComPacT NS, MasterPact, female/female, set of 5 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-trv00870",
+      "recordPath": "equipment/schneider-electric-article-trv00870.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-trv00870.json"
+    },
+    {
+      "id": "schneider-electric-article-trv00880",
+      "name": "TRV00880 — ULP Line terminatiors, set of 10 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-trv00880",
+      "recordPath": "equipment/schneider-electric-article-trv00880.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-trv00880.json"
+    },
+    {
+      "id": "schneider-electric-article-s434205",
+      "name": "S434205 — Circuit breaker accessory, PowerPacT H, Breaker Status Control Module, BSCM",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-s434205",
+      "recordPath": "equipment/schneider-electric-article-s434205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-s434205.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3609",
+      "name": "VW3A3609 — communication module DeviceNet, Altivar, 500kbps, 1 removable 5 way screw connector",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3609",
+      "recordPath": "equipment/schneider-electric-article-vw3a3609.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3609.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3608",
+      "name": "VW3A3608 — communication module CANopen Daisy Chain, Altivar, 2 x RJ45 connectors",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3608",
+      "recordPath": "equipment/schneider-electric-article-vw3a3608.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3608.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9644",
+      "name": "AP9644 — Network Management Card 4 (NMC4) for Galaxy VS, Galaxy VL & Galaxy VXL, remote UPS monitoring and management",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9644",
+      "recordPath": "equipment/schneider-electric-article-ap9644.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9644.json"
+    },
+    {
+      "id": "schneider-electric-article-e3sopt001",
+      "name": "E3SOPT001 — Network Card for Easy UPS 3S, 3M, 3L and Galaxy PW 2nd Gen UPS",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-e3sopt001",
+      "recordPath": "equipment/schneider-electric-article-e3sopt001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-e3sopt001.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3616",
+      "name": "VW3A3616 — communication module Modbus TCP and Ethernet IP, Altivar, 10 or 100Mbps, 2 x RJ45 connectors",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3616",
+      "recordPath": "equipment/schneider-electric-article-vw3a3616.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3616.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3618",
+      "name": "VW3A3618 — communication module CANopen, Altivar, Lexium, 1 male SUB D9 connector",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3618",
+      "recordPath": "equipment/schneider-electric-article-vw3a3618.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3618.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3628",
+      "name": "VW3A3628 — Communication module CANopen, Altivar, Lexium, spring 5 way terminal block",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3628",
+      "recordPath": "equipment/schneider-electric-article-vw3a3628.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3628.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3720",
+      "name": "VW3A3720 — Communication module EtherNet IP Modbus TCP, 10 or 100Mbps, 2 x RJ45 connectors",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3720",
+      "recordPath": "equipment/schneider-electric-article-vw3a3720.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3720.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3721",
+      "name": "VW3A3721 — Communication module EtherNet IP ModbusTCP MultiDrive Link, Altivar, 10 or 100Mbps, 2 x RJ45 connectors",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3721",
+      "recordPath": "equipment/schneider-electric-article-vw3a3721.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3721.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3725",
+      "name": "VW3A3725 — communication module BACnet MS TP, Altivar, 5 pin removable terminal block, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3725",
+      "recordPath": "equipment/schneider-electric-article-vw3a3725.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3725.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3601",
+      "name": "VW3A3601 — communication module Ethercat, Altivar, 100Mbps, 2 x RJ45 connectors",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3601",
+      "recordPath": "equipment/schneider-electric-article-vw3a3601.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3601.json"
+    },
+    {
+      "id": "schneider-electric-article-lv851100",
+      "name": "LV851100 — Embedded Ethernet interface EIFE, MasterPact MTZ1 drawout",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv851100",
+      "recordPath": "equipment/schneider-electric-article-lv851100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv851100.json"
+    },
+    {
+      "id": "schneider-electric-article-trv00217",
+      "name": "TRV00217 — Stacking connectors, Enerlin'X, IFM communication interface accessory, set of 10 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-trv00217",
+      "recordPath": "equipment/schneider-electric-article-trv00217.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-trv00217.json"
+    },
+    {
+      "id": "schneider-electric-article-trv00803",
+      "name": "TRV00803 — Communication cable, ComPacT, MasterPact, 2 x RJ45 male connectors, 0.3m length, set of 10 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-trv00803",
+      "recordPath": "equipment/schneider-electric-article-trv00803.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-trv00803.json"
+    },
+    {
+      "id": "schneider-electric-article-trv00806",
+      "name": "TRV00806 — Communication cable, ComPacT, MasterPact, 2 x RJ45 male connectors, 0.6m length, set of 10 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-trv00806",
+      "recordPath": "equipment/schneider-electric-article-trv00806.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-trv00806.json"
+    },
+    {
+      "id": "schneider-electric-article-trv00810",
+      "name": "TRV00810 — Communication cable, ComPacT, MasterPact, 2 x RJ45 male connectors, 1m length, set of 5 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-trv00810",
+      "recordPath": "equipment/schneider-electric-article-trv00810.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-trv00810.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9631",
+      "name": "AP9631 — UPS Network Management Card 2 with Environmental Monitoring",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9631",
+      "recordPath": "equipment/schneider-electric-article-ap9631.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9631.json"
+    },
+    {
+      "id": "schneider-electric-article-ap9635",
+      "name": "AP9635 — UPS Network Management Card 2 w/ Environmental Monitoring, Out of Band Access and Modbus",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ap9635",
+      "recordPath": "equipment/schneider-electric-article-ap9635.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ap9635.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsopt006",
+      "name": "GVSOPT006 — Parallel Communications Kit for 3-phase UPS",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsopt006",
+      "recordPath": "equipment/schneider-electric-article-gvsopt006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsopt006.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3307",
+      "name": "VW3A3307 — Profibus DP communication card, Altivar, 9 way female SUB D connector",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3307",
+      "recordPath": "equipment/schneider-electric-article-vw3a3307.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3307.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3310d",
+      "name": "VW3A3310D Modbus TCP communication card",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3310d",
+      "recordPath": "equipment/schneider-electric-article-vw3a3310d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3310d.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3316",
+      "name": "VW3A3316 EtherNet/IP communication card",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3316",
+      "recordPath": "equipment/schneider-electric-article-vw3a3316.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3316.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-a8neip-2p",
+      "name": "A8NEIP_2P — Mitsubishi Electric EtherNet/IP interface option",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-a8neip-2p",
+      "recordPath": "equipment/mitsubishi-electric-article-a8neip-2p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-a8neip-2p.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-a8nprt-2p",
+      "name": "A8NPRT_2P — Mitsubishi Electric inverter communication option",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-a8nprt-2p",
+      "recordPath": "equipment/mitsubishi-electric-article-a8nprt-2p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-a8nprt-2p.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a8nc",
+      "name": "FR-A8NC — Mitsubishi Electric inverter communication option",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a8nc",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a8nc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a8nc.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a8nca",
+      "name": "FR-A8NCA — Mitsubishi Electric inverter communication interface",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a8nca",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a8nca.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a8nca.json"
+    },
+    {
+      "id": "danfoss-article-130b1135",
+      "name": "130B1135 — VLT® PROFINET MCA 120, uncoated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1135",
+      "recordPath": "equipment/danfoss-article-130b1135.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1135.json"
+    },
+    {
+      "id": "danfoss-article-130b1235",
+      "name": "130B1235 — VLT® PROFINET MCA 120, coated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1235",
+      "recordPath": "equipment/danfoss-article-130b1235.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1235.json"
+    },
+    {
+      "id": "danfoss-article-130b1103",
+      "name": "130B1103 — VLT® CAN Open MCA 105, uncoated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1103",
+      "recordPath": "equipment/danfoss-article-130b1103.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1103.json"
+    },
+    {
+      "id": "danfoss-article-130b1119",
+      "name": "130B1119 — VLT® EtherNet/IP MCA 121, uncoated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1119",
+      "recordPath": "equipment/danfoss-article-130b1119.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1119.json"
+    },
+    {
+      "id": "danfoss-article-130b1205",
+      "name": "130B1205 — VLT® CAN Open MCA 105, coated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1205",
+      "recordPath": "equipment/danfoss-article-130b1205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1205.json"
+    },
+    {
+      "id": "danfoss-article-130b5646",
+      "name": "130B5646 — VLT® EtherCAT MCA 124, coated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5646",
+      "recordPath": "equipment/danfoss-article-130b5646.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5646.json"
+    },
+    {
+      "id": "danfoss-article-181b0761",
+      "name": "181B0761 — OPT-EC-V:EtherCAT",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-181b0761",
+      "recordPath": "equipment/danfoss-article-181b0761.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-181b0761.json"
     }
   ]
 }

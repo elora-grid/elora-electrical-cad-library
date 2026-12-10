@@ -1,0 +1,2254 @@
+{
+  "schemaVersion": 1,
+  "category": "breakers",
+  "page": 78,
+  "entries": [
+    {
+      "id": "legrand-article-4-201-14",
+      "name": "4 201 14 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 36kA 400V~ - 4P - 80A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-201-14",
+      "recordPath": "equipment/legrand-article-4-201-14.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-201-14.json"
+    },
+    {
+      "id": "legrand-article-4-201-15",
+      "name": "4 201 15 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 36kA 400V~ - 4P - 100A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-201-15",
+      "recordPath": "equipment/legrand-article-4-201-15.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-201-15.json"
+    },
+    {
+      "id": "legrand-article-4-201-16",
+      "name": "4 201 16 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 36kA 400V~ - 4P - 125A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-201-16",
+      "recordPath": "equipment/legrand-article-4-201-16.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-201-16.json"
+    },
+    {
+      "id": "legrand-article-4-201-17",
+      "name": "4 201 17 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 36kA 400V~ - 4P - 160A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-201-17",
+      "recordPath": "equipment/legrand-article-4-201-17.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-201-17.json"
+    },
+    {
+      "id": "legrand-article-4-201-50",
+      "name": "4 201 50 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 50kA 400V~ - 4P - 16A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-201-50",
+      "recordPath": "equipment/legrand-article-4-201-50.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-201-50.json"
+    },
+    {
+      "id": "legrand-article-4-201-51",
+      "name": "4 201 51 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 50kA 400V~ - 4P - 25A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-201-51",
+      "recordPath": "equipment/legrand-article-4-201-51.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-201-51.json"
+    },
+    {
+      "id": "legrand-article-4-201-52",
+      "name": "4 201 52 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 50kA 400V~ - 4P - 40A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-201-52",
+      "recordPath": "equipment/legrand-article-4-201-52.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-201-52.json"
+    },
+    {
+      "id": "legrand-article-4-201-54",
+      "name": "4 201 54 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 50kA 400V~ - 4P - 80A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-201-54",
+      "recordPath": "equipment/legrand-article-4-201-54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-201-54.json"
+    },
+    {
+      "id": "legrand-article-4-201-55",
+      "name": "4 201 55 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 50kA 400V~ - 4P - 100A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-201-55",
+      "recordPath": "equipment/legrand-article-4-201-55.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-201-55.json"
+    },
+    {
+      "id": "legrand-article-4-201-56",
+      "name": "4 201 56 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 50kA 400V~ - 4P - 125A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-201-56",
+      "recordPath": "equipment/legrand-article-4-201-56.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-201-56.json"
+    },
+    {
+      "id": "legrand-article-028446",
+      "name": "028446 — Disjoncteur ouvert version débrochable DMX³2500 3P 2500A pouvoir de coupure 65kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028446",
+      "recordPath": "equipment/legrand-article-028446.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028446.json"
+    },
+    {
+      "id": "legrand-article-028742",
+      "name": "028742 — Disjoncteur ouvert débrochable DMX³2500 pouvoir de coupure 65kA taille 1 - 3P 1000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028742",
+      "recordPath": "equipment/legrand-article-028742.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028742.json"
+    },
+    {
+      "id": "legrand-article-028743",
+      "name": "028743 — Disjoncteur ouvert débrochable DMX³2500 pouvoir de coupure 65kA taille 1 - 3P 1250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028743",
+      "recordPath": "equipment/legrand-article-028743.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028743.json"
+    },
+    {
+      "id": "legrand-article-028744",
+      "name": "028744 — Disjoncteur ouvert débrochable DMX³2500 pouvoir de coupure 65kA taille 1 - 3P 1600A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028744",
+      "recordPath": "equipment/legrand-article-028744.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028744.json"
+    },
+    {
+      "id": "legrand-article-028746",
+      "name": "028746 — Disjoncteur ouvert débrochable DMX³2500 pouvoir de coupure 65kA taille 1 - 3P 2500A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028746",
+      "recordPath": "equipment/legrand-article-028746.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028746.json"
+    },
+    {
+      "id": "legrand-article-0-284-63",
+      "name": "0 284 63 — Disjoncteur ouvert version débrochable DMX³2500 3P 1250A pouvoir de coupure 100kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-284-63",
+      "recordPath": "equipment/legrand-article-0-284-63.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-284-63.json"
+    },
+    {
+      "id": "legrand-article-0-287-63",
+      "name": "0 287 63 — Disjoncteur ouvert débrochable DMX³2500 pouvoir de coupure 100kA taille 2 - 3P 1250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-287-63",
+      "recordPath": "equipment/legrand-article-0-287-63.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-287-63.json"
+    },
+    {
+      "id": "legrand-article-028370",
+      "name": "028370 — Disjoncteur ouvert version fixe DMX³2500 4P 630A pouvoir de coupure 50kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028370",
+      "recordPath": "equipment/legrand-article-028370.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028370.json"
+    },
+    {
+      "id": "legrand-article-028633",
+      "name": "028633 — Disjoncteur ouvert fixe DMX³2500 pouvoir de coupure 50kA taille 1 - 4P - 1250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028633",
+      "recordPath": "equipment/legrand-article-028633.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028633.json"
+    },
+    {
+      "id": "legrand-article-028634",
+      "name": "028634 — Disjoncteur ouvert fixe DMX³2500 pouvoir de coupure 50kA taille 1 - 4P - 1600A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028634",
+      "recordPath": "equipment/legrand-article-028634.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028634.json"
+    },
+    {
+      "id": "legrand-article-028635",
+      "name": "028635 — Disjoncteur ouvert fixe DMX³2500 pouvoir de coupure 50kA taille 1 - 4P - 2000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028635",
+      "recordPath": "equipment/legrand-article-028635.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028635.json"
+    },
+    {
+      "id": "legrand-article-028636",
+      "name": "028636 — Disjoncteur ouvert fixe DMX³2500 pouvoir de coupure 50kA taille 1 - 4P - 2500A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028636",
+      "recordPath": "equipment/legrand-article-028636.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028636.json"
+    },
+    {
+      "id": "legrand-article-028390",
+      "name": "028390 — Disjoncteur ouvert version fixe DMX³2500 4P 630A pouvoir de coupure 65kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028390",
+      "recordPath": "equipment/legrand-article-028390.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028390.json"
+    },
+    {
+      "id": "legrand-article-028391",
+      "name": "028391 — Disjoncteur ouvert version fixe DMX³2500 4P 800A pouvoir de coupure 65kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028391",
+      "recordPath": "equipment/legrand-article-028391.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028391.json"
+    },
+    {
+      "id": "legrand-article-028394",
+      "name": "028394 — Disjoncteur ouvert version fixe DMX³2500 4P 1600A pouvoir de coupure 65kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028394",
+      "recordPath": "equipment/legrand-article-028394.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028394.json"
+    },
+    {
+      "id": "legrand-article-028651",
+      "name": "028651 — Disjoncteur ouvert fixe DMX³2500 pouvoir de coupure 65kA taille 1 - 4P - 800A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028651",
+      "recordPath": "equipment/legrand-article-028651.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028651.json"
+    },
+    {
+      "id": "legrand-article-0-283-67",
+      "name": "0 283 67 — Disjoncteur ouvert version fixe DMX³4000 3P 3200A pouvoir de coupure 50kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-283-67",
+      "recordPath": "equipment/legrand-article-0-283-67.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-283-67.json"
+    },
+    {
+      "id": "legrand-article-0-283-87",
+      "name": "0 283 87 — Disjoncteur ouvert version fixe DMX³4000 3P 3200A pouvoir de coupure 65kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-283-87",
+      "recordPath": "equipment/legrand-article-0-283-87.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-283-87.json"
+    },
+    {
+      "id": "legrand-article-0-284-07",
+      "name": "0 284 07 — Disjoncteur ouvert version fixe DMX³4000 3P 3200A pouvoir de coupure 100kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-284-07",
+      "recordPath": "equipment/legrand-article-0-284-07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-284-07.json"
+    },
+    {
+      "id": "legrand-article-028627",
+      "name": "028627 — Disjoncteur ouvert fixe DMX³4000 pouvoir de coupure 50kA taille 2 - 3P - 3200A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028627",
+      "recordPath": "equipment/legrand-article-028627.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028627.json"
+    },
+    {
+      "id": "legrand-article-028647",
+      "name": "028647 — Disjoncteur ouvert fixe DMX³4000 pouvoir de coupure 65kA taille 2 - 3P - 3200A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028647",
+      "recordPath": "equipment/legrand-article-028647.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028647.json"
+    },
+    {
+      "id": "legrand-article-028667",
+      "name": "028667 — Disjoncteur ouvert fixe DMX³4000 pouvoir de coupure 100kA taille 2 - 3P - 3200A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028667",
+      "recordPath": "equipment/legrand-article-028667.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028667.json"
+    },
+    {
+      "id": "legrand-article-0-283-68",
+      "name": "0 283 68 — Disjoncteur ouvert version fixe DMX³4000 3P 4000A pouvoir de coupure 50kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-283-68",
+      "recordPath": "equipment/legrand-article-0-283-68.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-283-68.json"
+    },
+    {
+      "id": "legrand-article-0-284-08",
+      "name": "0 284 08 — Disjoncteur ouvert version fixe DMX³4000 3P 4000A pouvoir de coupure 100kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-284-08",
+      "recordPath": "equipment/legrand-article-0-284-08.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-284-08.json"
+    },
+    {
+      "id": "legrand-article-0-286-48",
+      "name": "0 286 48 — Disjoncteur ouvert fixe DMX³4000 pouvoir de coupure 65kA taille 2 - 3P - 4000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-286-48",
+      "recordPath": "equipment/legrand-article-0-286-48.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-286-48.json"
+    },
+    {
+      "id": "legrand-article-0-286-68",
+      "name": "0 286 68 — Disjoncteur ouvert fixe DMX³4000 pouvoir de coupure 100kA taille 2 - 3P - 4000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-286-68",
+      "recordPath": "equipment/legrand-article-0-286-68.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-286-68.json"
+    },
+    {
+      "id": "legrand-article-028417",
+      "name": "028417 — Disjoncteur ouvert version fixe DMX³4000 4P 3200A pouvoir de coupure 100kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028417",
+      "recordPath": "equipment/legrand-article-028417.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028417.json"
+    },
+    {
+      "id": "legrand-article-028637",
+      "name": "028637 — Disjoncteur ouvert fixe DMX³4000 pouvoir de coupure 50kA taille 2 - 4P - 3200A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028637",
+      "recordPath": "equipment/legrand-article-028637.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028637.json"
+    },
+    {
+      "id": "legrand-article-0-285-41",
+      "name": "0 285 41 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 3P 800A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-41",
+      "recordPath": "equipment/legrand-article-0-285-41.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-41.json"
+    },
+    {
+      "id": "legrand-article-0-285-42",
+      "name": "0 285 42 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 3P 1000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-42",
+      "recordPath": "equipment/legrand-article-0-285-42.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-42.json"
+    },
+    {
+      "id": "legrand-article-0-285-43",
+      "name": "0 285 43 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 3P 1250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-43",
+      "recordPath": "equipment/legrand-article-0-285-43.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-43.json"
+    },
+    {
+      "id": "legrand-article-0-285-44",
+      "name": "0 285 44 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 3P 1600A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-44",
+      "recordPath": "equipment/legrand-article-0-285-44.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-44.json"
+    },
+    {
+      "id": "legrand-article-0-285-45",
+      "name": "0 285 45 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 3P 2000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-45",
+      "recordPath": "equipment/legrand-article-0-285-45.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-45.json"
+    },
+    {
+      "id": "legrand-article-0-285-46",
+      "name": "0 285 46 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 3P 2500A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-46",
+      "recordPath": "equipment/legrand-article-0-285-46.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-46.json"
+    },
+    {
+      "id": "legrand-article-0-285-51",
+      "name": "0 285 51 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 4P 800A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-51",
+      "recordPath": "equipment/legrand-article-0-285-51.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-51.json"
+    },
+    {
+      "id": "legrand-article-0-285-52",
+      "name": "0 285 52 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 4P 1000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-52",
+      "recordPath": "equipment/legrand-article-0-285-52.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-52.json"
+    },
+    {
+      "id": "legrand-article-0-285-53",
+      "name": "0 285 53 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 4P 1250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-53",
+      "recordPath": "equipment/legrand-article-0-285-53.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-53.json"
+    },
+    {
+      "id": "legrand-article-0-285-54",
+      "name": "0 285 54 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 4P 1600A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-54",
+      "recordPath": "equipment/legrand-article-0-285-54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-54.json"
+    },
+    {
+      "id": "legrand-article-0-285-55",
+      "name": "0 285 55 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 4P 2000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-55",
+      "recordPath": "equipment/legrand-article-0-285-55.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-55.json"
+    },
+    {
+      "id": "legrand-article-0-285-56",
+      "name": "0 285 56 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 4P 2500A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-56",
+      "recordPath": "equipment/legrand-article-0-285-56.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-56.json"
+    },
+    {
+      "id": "legrand-article-028507",
+      "name": "028507 — Disjoncteur ouvert DMX³4000 pour photovoltaïque version fixe 3P 3200A 50kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028507",
+      "recordPath": "equipment/legrand-article-028507.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028507.json"
+    },
+    {
+      "id": "legrand-article-028547",
+      "name": "028547 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 3P 3200A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028547",
+      "recordPath": "equipment/legrand-article-028547.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028547.json"
+    },
+    {
+      "id": "legrand-article-028638",
+      "name": "028638 — Disjoncteur ouvert fixe DMX³4000 pouvoir de coupure 50kA taille 2 - 4P - 4000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028638",
+      "recordPath": "equipment/legrand-article-028638.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028638.json"
+    },
+    {
+      "id": "legrand-article-028510",
+      "name": "028510 — Disjoncteur ouvert DMX³4000 pour photovoltaïque version fixe 4P 630A 50kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028510",
+      "recordPath": "equipment/legrand-article-028510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028510.json"
+    },
+    {
+      "id": "legrand-article-028511",
+      "name": "028511 — Disjoncteur ouvert DMX³4000 pour photovoltaïque version fixe 4P 800A 50kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028511",
+      "recordPath": "equipment/legrand-article-028511.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028511.json"
+    },
+    {
+      "id": "legrand-article-420112",
+      "name": "420112 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 36kA 400V~ - 4P - 40A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420112",
+      "recordPath": "equipment/legrand-article-420112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420112.json"
+    },
+    {
+      "id": "legrand-article-420157",
+      "name": "420157 — Disjoncteur magnétothermique différentiel DPX³160 pouvoir de coupure 50kA 400V~ - 4P - 160A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420157",
+      "recordPath": "equipment/legrand-article-420157.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420157.json"
+    },
+    {
+      "id": "legrand-article-422588",
+      "name": "422588 — Base prises arrière pour DPX³1600 3P rendu débrochable par un mécanisme Débro-lift",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422588",
+      "recordPath": "equipment/legrand-article-422588.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422588.json"
+    },
+    {
+      "id": "legrand-article-028512",
+      "name": "028512 — Disjoncteur ouvert DMX³4000 pour photovoltaïque version fixe 4P 1000A 50kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028512",
+      "recordPath": "equipment/legrand-article-028512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028512.json"
+    },
+    {
+      "id": "legrand-article-028514",
+      "name": "028514 — Disjoncteur ouvert DMX³4000 pour photovoltaïque version fixe 4P 1600A 50kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028514",
+      "recordPath": "equipment/legrand-article-028514.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028514.json"
+    },
+    {
+      "id": "legrand-article-028550",
+      "name": "028550 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 4P 630A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028550",
+      "recordPath": "equipment/legrand-article-028550.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028550.json"
+    },
+    {
+      "id": "legrand-article-028558",
+      "name": "028558 — Disjoncteur ouvert version fixe DMX³4000 jusqu'à 1000V~ 50kA 4P 4000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028558",
+      "recordPath": "equipment/legrand-article-028558.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028558.json"
+    },
+    {
+      "id": "legrand-article-028953",
+      "name": "028953 — Disjoncteur ouvert débrochable DMX³6300 pouvoir de coupure 100kA taille 3 - 3P - 6300A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028953",
+      "recordPath": "equipment/legrand-article-028953.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028953.json"
+    },
+    {
+      "id": "legrand-article-028962",
+      "name": "028962 — Disjoncteur ouvert débrochable DMX³6300 pouvoir de coupure 100kA taille 3 - 4P - 5000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028962",
+      "recordPath": "equipment/legrand-article-028962.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028962.json"
+    },
+    {
+      "id": "legrand-article-028963",
+      "name": "028963 — Disjoncteur ouvert débrochable DMX³6300 pouvoir de coupure 100kA taille 3 - 4P - 6300A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028963",
+      "recordPath": "equipment/legrand-article-028963.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028963.json"
+    },
+    {
+      "id": "legrand-article-028960",
+      "name": "028960 — Disjoncteur ouvert fixe DMX³6300 pouvoir de coupure 100kA taille 3 - 4P - 5000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028960",
+      "recordPath": "equipment/legrand-article-028960.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028960.json"
+    },
+    {
+      "id": "legrand-article-028771",
+      "name": "028771 — Disjoncteur ouvert débrochable DMX³2500 pouvoir de coupure 100kA taille 2 - 4P 800A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028771",
+      "recordPath": "equipment/legrand-article-028771.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028771.json"
+    },
+    {
+      "id": "legrand-article-028773",
+      "name": "028773 — Disjoncteur ouvert débrochable DMX³2500 pouvoir de coupure 100kA taille 2 - 4P 1250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028773",
+      "recordPath": "equipment/legrand-article-028773.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028773.json"
+    },
+    {
+      "id": "legrand-article-028775",
+      "name": "028775 — Disjoncteur ouvert débrochable DMX³2500 pouvoir de coupure 100kA taille 2 - 4P 2000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028775",
+      "recordPath": "equipment/legrand-article-028775.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028775.json"
+    },
+    {
+      "id": "legrand-article-0-285-93",
+      "name": "0 285 93 — DMX³ 2500-800V disjoncteur 4P version débrochable 630A - Pouvoir de coupure 36kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-93",
+      "recordPath": "equipment/legrand-article-0-285-93.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-93.json"
+    },
+    {
+      "id": "legrand-article-0-285-94",
+      "name": "0 285 94 — DMX³ 2500-800V disjoncteur 4P version débrochable 800A - Pouvoir de coupure 36kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-94",
+      "recordPath": "equipment/legrand-article-0-285-94.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-94.json"
+    },
+    {
+      "id": "legrand-article-0-285-96",
+      "name": "0 285 96 — DMX³ 2500-800V disjoncteur 4P version débrochable 1250A - Pouvoir de coupure 36kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-96",
+      "recordPath": "equipment/legrand-article-0-285-96.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-96.json"
+    },
+    {
+      "id": "legrand-article-0-285-97",
+      "name": "0 285 97 — DMX³ 2500-800V disjoncteur 4P version débrochable 1600A - Pouvoir de coupure 36kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-97",
+      "recordPath": "equipment/legrand-article-0-285-97.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-97.json"
+    },
+    {
+      "id": "legrand-article-0-285-98",
+      "name": "0 285 98 — DMX³ 2500-800V disjoncteur 4P version débrochable 2000A - Pouvoir de coupure 36kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-98",
+      "recordPath": "equipment/legrand-article-0-285-98.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-98.json"
+    },
+    {
+      "id": "legrand-article-0-285-99",
+      "name": "0 285 99 — DMX³ 2500-800V disjoncteur 4P version débrochable 2500A - Pouvoir de coupure 36kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-285-99",
+      "recordPath": "equipment/legrand-article-0-285-99.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-285-99.json"
+    },
+    {
+      "id": "legrand-article-028434",
+      "name": "028434 — Disjoncteur ouvert version débrochable DMX³2500 4P 1600A pouvoir de coupure 50kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028434",
+      "recordPath": "equipment/legrand-article-028434.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028434.json"
+    },
+    {
+      "id": "legrand-article-028430",
+      "name": "028430 — Disjoncteur ouvert version débrochable DMX³2500 4P 630A pouvoir de coupure 50kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028430",
+      "recordPath": "equipment/legrand-article-028430.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028430.json"
+    },
+    {
+      "id": "legrand-article-028470",
+      "name": "028470 — Disjoncteur ouvert version débrochable DMX³2500 4P 630A pouvoir de coupure 100kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028470",
+      "recordPath": "equipment/legrand-article-028470.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028470.json"
+    },
+    {
+      "id": "legrand-article-028750",
+      "name": "028750 — Disjoncteur ouvert débrochable DMX³2500 pouvoir de coupure 65kA taille 1 - 4P 630A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028750",
+      "recordPath": "equipment/legrand-article-028750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028750.json"
+    },
+    {
+      "id": "legrand-article-028454",
+      "name": "028454 — Disjoncteur ouvert version débrochable DMX³2500 4P 1600A pouvoir de coupure 65kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028454",
+      "recordPath": "equipment/legrand-article-028454.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028454.json"
+    },
+    {
+      "id": "legrand-article-028456",
+      "name": "028456 — Disjoncteur ouvert version débrochable DMX³2500 4P 2500A pouvoir de coupure 65kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028456",
+      "recordPath": "equipment/legrand-article-028456.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028456.json"
+    },
+    {
+      "id": "legrand-article-028748",
+      "name": "028748 — Disjoncteur ouvert débrochable DMX³4000 pouvoir de coupure 65kA taille 2 - 3P - 4000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028748",
+      "recordPath": "equipment/legrand-article-028748.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028748.json"
+    },
+    {
+      "id": "legrand-article-028768",
+      "name": "028768 — Disjoncteur ouvert débrochable DMX³4000 pouvoir de coupure 100kA taille 2 - 3P - 4000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028768",
+      "recordPath": "equipment/legrand-article-028768.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028768.json"
+    },
+    {
+      "id": "legrand-article-028747",
+      "name": "028747 — Disjoncteur ouvert débrochable DMX³4000 pouvoir de coupure 65kA taille 2 - 3P - 3200A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028747",
+      "recordPath": "equipment/legrand-article-028747.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028747.json"
+    },
+    {
+      "id": "legrand-article-028767",
+      "name": "028767 — Disjoncteur ouvert débrochable DMX³4000 pouvoir de coupure 100kA taille 2 - 3P - 3200A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028767",
+      "recordPath": "equipment/legrand-article-028767.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028767.json"
+    },
+    {
+      "id": "legrand-article-0-287-77",
+      "name": "0 287 77 — Disjoncteur ouvert débrochable DMX³4000 pouvoir de coupure 100kA taille 2 - 4P - 3200A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-287-77",
+      "recordPath": "equipment/legrand-article-0-287-77.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-287-77.json"
+    },
+    {
+      "id": "legrand-article-028738",
+      "name": "028738 — Disjoncteur ouvert débrochable DMX³4000 pouvoir de coupure 50kA taille 2 - 4P - 4000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028738",
+      "recordPath": "equipment/legrand-article-028738.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028738.json"
+    },
+    {
+      "id": "legrand-article-028560",
+      "name": "028560 — ACB DMX3 draw-out version 3P - 630A - 1000Vac - 50kA - Frame 2",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028560",
+      "recordPath": "equipment/legrand-article-028560.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028560.json"
+    },
+    {
+      "id": "legrand-article-028561",
+      "name": "028561 — ACB DMX3 draw-out version 3P - 800A - 1000Vac - 50kA - Frame 2",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028561",
+      "recordPath": "equipment/legrand-article-028561.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028561.json"
+    },
+    {
+      "id": "legrand-article-028563",
+      "name": "028563 — ACB DMX3 draw-out version 3P - 1250A - 1000Vac - 50kA - Frame 2",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028563",
+      "recordPath": "equipment/legrand-article-028563.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028563.json"
+    },
+    {
+      "id": "legrand-article-028564",
+      "name": "028564 — ACB DMX3 draw-out version 3P - 1600A - 1000Vac - 50kA - Frame 2",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028564",
+      "recordPath": "equipment/legrand-article-028564.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028564.json"
+    },
+    {
+      "id": "legrand-article-028565",
+      "name": "028565 — ACB DMX3 draw-out version 3P - 2000A - 1000Vac - 50kA - Frame 2",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028565",
+      "recordPath": "equipment/legrand-article-028565.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028565.json"
+    },
+    {
+      "id": "legrand-article-028566",
+      "name": "028566 — ACB DMX3 draw-out version 3P - 2500A - 1000Vac - 50kA - Frame 2",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028566",
+      "recordPath": "equipment/legrand-article-028566.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028566.json"
+    },
+    {
+      "id": "legrand-article-028567",
+      "name": "028567 — ACB DMX3 draw-out version 3P - 3200A - 1000Vac - 50kA - Frame 2",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028567",
+      "recordPath": "equipment/legrand-article-028567.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028567.json"
+    },
+    {
+      "id": "legrand-article-028568",
+      "name": "028568 — ACB DMX3 draw-out version 3P - 4000A - 1000Vac - 50kA - Frame 2",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028568",
+      "recordPath": "equipment/legrand-article-028568.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028568.json"
+    },
+    {
+      "id": "legrand-article-028586",
+      "name": "028586 — Disjoncteur ouvert version débrochable DMX³4000 jusqu'à 1000V~ 50kA 4P 2500A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028586",
+      "recordPath": "equipment/legrand-article-028586.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028586.json"
+    },
+    {
+      "id": "legrand-article-028588",
+      "name": "028588 — Disjoncteur ouvert version débrochable DMX³4000 jusqu'à 1000V~ 50kA 4P 4000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028588",
+      "recordPath": "equipment/legrand-article-028588.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028588.json"
+    },
+    {
+      "id": "legrand-article-028515",
+      "name": "028515 — Disjoncteur ouvert DMX³4000 pour photovoltaïque version fixe 4P 2000A 50kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028515",
+      "recordPath": "equipment/legrand-article-028515.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028515.json"
+    },
+    {
+      "id": "legrand-article-028516",
+      "name": "028516 — Disjoncteur ouvert DMX³4000 pour photovoltaïque version fixe 4P 2500A 50kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028516",
+      "recordPath": "equipment/legrand-article-028516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028516.json"
+    },
+    {
+      "id": "legrand-article-028517",
+      "name": "028517 — Disjoncteur ouvert DMX³4000 pour photovoltaïque version fixe 4P 3200A 50kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028517",
+      "recordPath": "equipment/legrand-article-028517.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028517.json"
+    },
+    {
+      "id": "hager-article-hmc180t",
+      "name": "HMC180T — MCB 1P 15kA C-80A 1.5M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmc180t",
+      "recordPath": "equipment/hager-article-hmc180t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmc180t.json"
+    },
+    {
+      "id": "hager-article-hmc280t",
+      "name": "HMC280T — MCB 2P 15kA C-80A 3M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmc280t",
+      "recordPath": "equipment/hager-article-hmc280t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmc280t.json"
+    },
+    {
+      "id": "hager-article-hmc290t",
+      "name": "HMC290T — MCB 2P 15kA C-100A 3M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmc290t",
+      "recordPath": "equipment/hager-article-hmc290t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmc290t.json"
+    },
+    {
+      "id": "hager-article-hmc299t",
+      "name": "HMC299T — MCB 2P 15kA C-125A 3M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmc299t",
+      "recordPath": "equipment/hager-article-hmc299t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmc299t.json"
+    },
+    {
+      "id": "hager-article-hmd199t",
+      "name": "HMD199T — Circuit breaker 1P 125A 15kA Curve D 1.5M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmd199t",
+      "recordPath": "equipment/hager-article-hmd199t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmd199t.json"
+    },
+    {
+      "id": "hager-article-mt310a",
+      "name": "MT310A — MCB 3P 6kA B-10A 3M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mt310a",
+      "recordPath": "equipment/hager-article-mt310a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mt310a.json"
+    },
+    {
+      "id": "hager-article-mt316a",
+      "name": "MT316A — MCB 3P 6kA B-16A 3M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mt316a",
+      "recordPath": "equipment/hager-article-mt316a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mt316a.json"
+    },
+    {
+      "id": "hager-article-mt320a",
+      "name": "MT320A — MCB 3P 6kA B-20A 3M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mt320a",
+      "recordPath": "equipment/hager-article-mt320a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mt320a.json"
+    },
+    {
+      "id": "hager-article-mt325a",
+      "name": "MT325A — MCB 3P 6kA B-25A 3M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mt325a",
+      "recordPath": "equipment/hager-article-mt325a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mt325a.json"
+    },
+    {
+      "id": "hager-article-mt332a",
+      "name": "MT332A — MCB 3P 6kA B-32A 3M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mt332a",
+      "recordPath": "equipment/hager-article-mt332a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mt332a.json"
+    },
+    {
+      "id": "hager-article-adb406u",
+      "name": "ADB406U — RCBO 1M 1P 10kA B-6A 30mA Type A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adb406u",
+      "recordPath": "equipment/hager-article-adb406u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adb406u.json"
+    },
+    {
+      "id": "hager-article-adb432u",
+      "name": "ADB432U — RCBO 1M 1P 10kA B-32A 30mA Type A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adb432u",
+      "recordPath": "equipment/hager-article-adb432u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adb432u.json"
+    },
+    {
+      "id": "hager-article-adb440g",
+      "name": "ADB440G — RCBO 1M 1P 6kA B-40A 30mA Type A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adb440g",
+      "recordPath": "equipment/hager-article-adb440g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adb440g.json"
+    },
+    {
+      "id": "hager-article-adb440u",
+      "name": "ADB440U — RCBO 1M 1P 10kA B-40A 30mA Type A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adb440u",
+      "recordPath": "equipment/hager-article-adb440u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adb440u.json"
+    },
+    {
+      "id": "hager-article-adb445g",
+      "name": "ADB445G — RCBO 1M 1P 6kA B-45A 30mA Type A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adb445g",
+      "recordPath": "equipment/hager-article-adb445g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adb445g.json"
+    },
+    {
+      "id": "hager-article-adc406u",
+      "name": "ADC406U — RCBO 1M 1P 10kA C-6A 30mA Type A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc406u",
+      "recordPath": "equipment/hager-article-adc406u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc406u.json"
+    },
+    {
+      "id": "hager-article-adc440u",
+      "name": "ADC440U — RCBO 1M 1P 10kA C-40A 30mA Type A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc440u",
+      "recordPath": "equipment/hager-article-adc440u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc440u.json"
+    },
+    {
+      "id": "hager-article-adc445u",
+      "name": "ADC445U — RCBO 1M 1P 10kA C-45A 30mA Type A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-adc445u",
+      "recordPath": "equipment/hager-article-adc445u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-adc445u.json"
+    },
+    {
+      "id": "hager-article-add410u",
+      "name": "ADD410U — RCBO 1M 1P 10kA D-10A 30mA A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-add410u",
+      "recordPath": "equipment/hager-article-add410u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-add410u.json"
+    },
+    {
+      "id": "hager-article-add416u",
+      "name": "ADD416U — RCBO 1M 1P 10kA D-16A 30mA A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-add416u",
+      "recordPath": "equipment/hager-article-add416u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-add416u.json"
+    },
+    {
+      "id": "hager-article-add425u",
+      "name": "ADD425U — RCBO 1M 1P 10kA D-25A 30mA A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-add425u",
+      "recordPath": "equipment/hager-article-add425u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-add425u.json"
+    },
+    {
+      "id": "hager-article-add432u",
+      "name": "ADD432U — RCBO 1M 1P 10kA D-32A 30mA A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-add432u",
+      "recordPath": "equipment/hager-article-add432u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-add432u.json"
+    },
+    {
+      "id": "hager-article-hxa001h",
+      "name": "HXA001H — Shunt trip 24V DC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa001h",
+      "recordPath": "equipment/hager-article-hxa001h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa001h.json"
+    },
+    {
+      "id": "hager-article-hxa002h",
+      "name": "HXA002H — Shunt trip 48V DC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa002h",
+      "recordPath": "equipment/hager-article-hxa002h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa002h.json"
+    },
+    {
+      "id": "hager-article-hxa003h",
+      "name": "HXA003H — Shunt trip 100-120V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa003h",
+      "recordPath": "equipment/hager-article-hxa003h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa003h.json"
+    },
+    {
+      "id": "hager-article-hxa004h",
+      "name": "HXA004H — Shunt trip 200-240V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa004h",
+      "recordPath": "equipment/hager-article-hxa004h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa004h.json"
+    },
+    {
+      "id": "hager-article-hxa005h",
+      "name": "HXA005H — Shunt trip 380-450V AC for MCCB x160/P160/x250/P250/x630/P630",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa005h",
+      "recordPath": "equipment/hager-article-hxa005h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa005h.json"
+    },
+    {
+      "id": "hager-article-hxa011h",
+      "name": "HXA011H — Undervoltage release 24V DC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa011h",
+      "recordPath": "equipment/hager-article-hxa011h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa011h.json"
+    },
+    {
+      "id": "hager-article-hxa013h",
+      "name": "HXA013H — Undervoltage release 100-120V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa013h",
+      "recordPath": "equipment/hager-article-hxa013h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa013h.json"
+    },
+    {
+      "id": "hager-article-hxa014h",
+      "name": "HXA014H — Undervoltage release 200-240V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa014h",
+      "recordPath": "equipment/hager-article-hxa014h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa014h.json"
+    },
+    {
+      "id": "hager-article-hxa015h",
+      "name": "HXA015H — Undervoltage release 380-450V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa015h",
+      "recordPath": "equipment/hager-article-hxa015h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa015h.json"
+    },
+    {
+      "id": "hager-article-hxa021h",
+      "name": "HXA021H — Auxiliary contact 1NO+1NC 250V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa021h",
+      "recordPath": "equipment/hager-article-hxa021h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa021h.json"
+    },
+    {
+      "id": "hager-article-hxa024h",
+      "name": "HXA024H — Alarm contact 1NO+1NC 250V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa024h",
+      "recordPath": "equipment/hager-article-hxa024h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa024h.json"
+    },
+    {
+      "id": "hager-article-hxa025h",
+      "name": "HXA025H — Auxiliary low level 1NO+1NC 125V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa025h",
+      "recordPath": "equipment/hager-article-hxa025h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa025h.json"
+    },
+    {
+      "id": "hager-article-hxa026h",
+      "name": "HXA026H — Alarm contact low level 1NO+1NC 125V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa026h",
+      "recordPath": "equipment/hager-article-hxa026h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa026h.json"
+    },
+    {
+      "id": "hager-article-hxa053h",
+      "name": "HXA053H — UVR delayed 110-120V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa053h",
+      "recordPath": "equipment/hager-article-hxa053h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa053h.json"
+    },
+    {
+      "id": "hager-article-hxa054h",
+      "name": "HXA054H — UVR delayed 220-240V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa054h",
+      "recordPath": "equipment/hager-article-hxa054h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa054h.json"
+    },
+    {
+      "id": "hager-article-hxa055h",
+      "name": "HXA055H — UVR delayed 380-450V AC (x160-P160-x250-P250-x630-P630)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxa055h",
+      "recordPath": "equipment/hager-article-hxa055h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxa055h.json"
+    },
+    {
+      "id": "hager-article-hxb068h",
+      "name": "HXB068H — Electrical interlock for Motor type A (x250-P250-h250)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxb068h",
+      "recordPath": "equipment/hager-article-hxb068h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxb068h.json"
+    },
+    {
+      "id": "hager-article-hxb069h",
+      "name": "HXB069H — Electrical interlock for Motor type B (x250-P250-h250-h400-h630-h800-h1000)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxb069h",
+      "recordPath": "equipment/hager-article-hxb069h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxb069h.json"
+    },
+    {
+      "id": "hager-article-hxt030h",
+      "name": "HXT030H — Direct rotary handle for P250",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt030h",
+      "recordPath": "equipment/hager-article-hxt030h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt030h.json"
+    },
+    {
+      "id": "hager-article-hxt031h",
+      "name": "HXT031H — Rotary handle on door P250",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt031h",
+      "recordPath": "equipment/hager-article-hxt031h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt031h.json"
+    },
+    {
+      "id": "hager-article-hxt032h",
+      "name": "HXT032H — Direct rotary handle P250 with interlocking",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt032h",
+      "recordPath": "equipment/hager-article-hxt032h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt032h.json"
+    },
+    {
+      "id": "hager-article-hxt040h",
+      "name": "HXT040H — Motor Operator P250 24VDC with Auto-Reset",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt040h",
+      "recordPath": "equipment/hager-article-hxt040h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt040h.json"
+    },
+    {
+      "id": "hager-article-hxt040hk",
+      "name": "HXT040HK — Motor Operator P250 24VDC with Auto-Reset + key",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt040hk",
+      "recordPath": "equipment/hager-article-hxt040hk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt040hk.json"
+    },
+    {
+      "id": "hager-article-hxt041h",
+      "name": "HXT041H — Motor Operator P250 100-110VAC/DC with Auto-Reset",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt041h",
+      "recordPath": "equipment/hager-article-hxt041h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt041h.json"
+    },
+    {
+      "id": "hager-article-hxt041hk",
+      "name": "HXT041HK — Motor Operator P250 100-110VAC/DC with Auto-Reset + key",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt041hk",
+      "recordPath": "equipment/hager-article-hxt041hk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt041hk.json"
+    },
+    {
+      "id": "hager-article-hxt042h",
+      "name": "HXT042H — Motor Operator P250 230-240VAC with Auto-Reset",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt042h",
+      "recordPath": "equipment/hager-article-hxt042h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt042h.json"
+    },
+    {
+      "id": "hager-article-hxt042hk",
+      "name": "HXT042HK — Motor Operator P250 230-240VAC with Auto-Reset + key",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt042hk",
+      "recordPath": "equipment/hager-article-hxt042hk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt042hk.json"
+    },
+    {
+      "id": "hager-article-hxt043h",
+      "name": "HXT043H — Motor Operator P250 24VDC without Auto-Reset",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt043h",
+      "recordPath": "equipment/hager-article-hxt043h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt043h.json"
+    },
+    {
+      "id": "hager-article-hxt043hk",
+      "name": "HXT043HK — Motor Operator P250 24VDC without Auto-Reset + key",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt043hk",
+      "recordPath": "equipment/hager-article-hxt043hk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt043hk.json"
+    },
+    {
+      "id": "hager-article-hxt044h",
+      "name": "HXT044H — Motor operator P250 230-240V AC 50-60Hz without auto-reset",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt044h",
+      "recordPath": "equipment/hager-article-hxt044h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt044h.json"
+    },
+    {
+      "id": "hager-article-hxt044hk",
+      "name": "HXT044HK — Motor Operator P250 230-240VAC without Auto-Reset + key",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt044hk",
+      "recordPath": "equipment/hager-article-hxt044hk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt044hk.json"
+    },
+    {
+      "id": "hager-article-hxt045h",
+      "name": "HXT045H — Motor Operator P250 200-220VAC/DC with Auto-Reset",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt045h",
+      "recordPath": "equipment/hager-article-hxt045h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt045h.json"
+    },
+    {
+      "id": "hager-article-hxt045hk",
+      "name": "HXT045HK — Motor Operator P250 200-220VAC/DC with Auto-Reset +key",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt045hk",
+      "recordPath": "equipment/hager-article-hxt045hk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt045hk.json"
+    },
+    {
+      "id": "hager-article-hxt046h",
+      "name": "HXT046H — Motorantrieb für Baugröße P250 100-110V AC DC ohne Autoreset",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt046h",
+      "recordPath": "equipment/hager-article-hxt046h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt046h.json"
+    },
+    {
+      "id": "hager-article-hxt046hk",
+      "name": "HXT046HK — Motor Operator P250 100-110VAC/DC without Auto-Reset + key",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt046hk",
+      "recordPath": "equipment/hager-article-hxt046hk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt046hk.json"
+    },
+    {
+      "id": "hager-article-hxt047h",
+      "name": "HXT047H — Motor Operator P250 200-220VAC/DC without Auto-Reset",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt047h",
+      "recordPath": "equipment/hager-article-hxt047h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt047h.json"
+    },
+    {
+      "id": "hager-article-hxt047hk",
+      "name": "HXT047HK — Motor Operator P250 200-220VAC/DC without Auto-Reset +key",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxt047hk",
+      "recordPath": "equipment/hager-article-hxt047hk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxt047hk.json"
+    },
+    {
+      "id": "hager-article-hyb010h",
+      "name": "HYB010H — Straight extension (x/P250-P250) 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyb010h",
+      "recordPath": "equipment/hager-article-hyb010h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyb010h.json"
+    },
+    {
+      "id": "hager-article-hyb012h",
+      "name": "HYB012H — Spreader (x250-P250) 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyb012h",
+      "recordPath": "equipment/hager-article-hyb012h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyb012h.json"
+    },
+    {
+      "id": "hager-article-hyb032h",
+      "name": "HYB032H — Achteraansluiting h3+ P250 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyb032h",
+      "recordPath": "equipment/hager-article-hyb032h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyb032h.json"
+    },
+    {
+      "id": "hager-article-hyc322h",
+      "name": "HYC322H — PM Terminal Cover Base Plug In (P250-h250) LSI 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyc322h",
+      "recordPath": "equipment/hager-article-hyc322h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyc322h.json"
+    },
+    {
+      "id": "hager-article-hys256h",
+      "name": "HYS256H — Safety trip (P160-P250)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hys256h",
+      "recordPath": "equipment/hager-article-hys256h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hys256h.json"
+    },
+    {
+      "id": "hager-article-hyt002h",
+      "name": "HYT002H — Cage de raccordement P250 Cu/Al 4P 1x 10-150mm²",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt002h",
+      "recordPath": "equipment/hager-article-hyt002h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt002h.json"
+    },
+    {
+      "id": "hager-article-hyt006h",
+      "name": "HYT006H — Cage terminal P250 cage version Al 4P 1x 50-185mm²",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt006h",
+      "recordPath": "equipment/hager-article-hyt006h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt006h.json"
+    },
+    {
+      "id": "hager-article-hyt008h",
+      "name": "HYT008H — Cage terminal P250 cage version Cu/Al 4P 2x 35-120mm²",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt008h",
+      "recordPath": "equipment/hager-article-hyt008h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt008h.json"
+    },
+    {
+      "id": "hager-article-hyt019h",
+      "name": "HYT019H — Interphase barrier for P250 3/4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt019h",
+      "recordPath": "equipment/hager-article-hyt019h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt019h.json"
+    },
+    {
+      "id": "hager-article-hyt022h",
+      "name": "HYT022H — Terminal cover for Straight terminal extension P250 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt022h",
+      "recordPath": "equipment/hager-article-hyt022h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt022h.json"
+    },
+    {
+      "id": "hager-article-hyt024h",
+      "name": "HYT024H — Terminal cover for Spread terminal extension P250 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt024h",
+      "recordPath": "equipment/hager-article-hyt024h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt024h.json"
+    },
+    {
+      "id": "hager-article-hyt026h",
+      "name": "HYT026H — Terminal cover for Rear & Plug-in connection P250 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt026h",
+      "recordPath": "equipment/hager-article-hyt026h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt026h.json"
+    },
+    {
+      "id": "hager-article-hyt051h",
+      "name": "HYT051H — Earth plate for Straight terminal extension P250 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt051h",
+      "recordPath": "equipment/hager-article-hyt051h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt051h.json"
+    },
+    {
+      "id": "hager-article-hyt053h",
+      "name": "HYT053H — Earth plate for Spread terminal extension P250 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt053h",
+      "recordPath": "equipment/hager-article-hyt053h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt053h.json"
+    },
+    {
+      "id": "hager-article-hyt066h",
+      "name": "HYT066H — Cage terminal P250 cage version Cu/Al 4P 6x 6-35mm²",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt066h",
+      "recordPath": "equipment/hager-article-hyt066h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt066h.json"
+    },
+    {
+      "id": "hager-article-hyt201h",
+      "name": "HYT201H — Base para interruptor automático desenchufable P250 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt201h",
+      "recordPath": "equipment/hager-article-hyt201h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt201h.json"
+    },
+    {
+      "id": "hager-article-hyt328h",
+      "name": "HYT328H — L connection terminal Plug-in (P250-h250) 1P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt328h",
+      "recordPath": "equipment/hager-article-hyt328h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt328h.json"
+    },
+    {
+      "id": "hager-article-hyt331h",
+      "name": "HYT331H — Draw-out base for P250 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt331h",
+      "recordPath": "equipment/hager-article-hyt331h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt331h.json"
+    },
+    {
+      "id": "hager-article-hyt333h",
+      "name": "HYT333H — Draw-out adaptor for MCCB P250 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyt333h",
+      "recordPath": "equipment/hager-article-hyt333h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyt333h.json"
+    },
+    {
+      "id": "hager-article-mcn240",
+      "name": "MCN240 — MCB 2P 6kA C-40A 2M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn240",
+      "recordPath": "equipment/hager-article-mcn240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn240.json"
+    },
+    {
+      "id": "hager-article-mu220a",
+      "name": "MU220A — MCB 2P 6kA C-20A 2M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mu220a",
+      "recordPath": "equipment/hager-article-mu220a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mu220a.json"
+    },
+    {
+      "id": "hager-article-hmx132",
+      "name": "HMX132 — MCB 1P 50kA C-32A 1.5M",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hmx132",
+      "recordPath": "equipment/hager-article-hmx132.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hmx132.json"
+    },
+    {
+      "id": "hager-article-cd463b",
+      "name": "CD463B — RCCB 4P 63A 30mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cd463b",
+      "recordPath": "equipment/hager-article-cd463b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cd463b.json"
+    },
+    {
+      "id": "hager-article-ce440b",
+      "name": "CE440B — RCCB 4P 40A 100mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ce440b",
+      "recordPath": "equipment/hager-article-ce440b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ce440b.json"
+    },
+    {
+      "id": "hager-article-ce441j",
+      "name": "CE441J — RCCB 4P 40A 100mA AC Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ce441j",
+      "recordPath": "equipment/hager-article-ce441j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ce441j.json"
+    },
+    {
+      "id": "hager-article-cea440e",
+      "name": "CEA440E — RCCB 4P 40A 100mA A Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cea440e",
+      "recordPath": "equipment/hager-article-cea440e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cea440e.json"
+    },
+    {
+      "id": "hager-article-cf463j",
+      "name": "CF463J — RCCB 4P 63A 300mA A Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cf463j",
+      "recordPath": "equipment/hager-article-cf463j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cf463j.json"
+    },
+    {
+      "id": "hager-article-cp463b",
+      "name": "CP463B — RCCB 4P 63A 300mA AC S Class",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-cp463b",
+      "recordPath": "equipment/hager-article-cp463b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-cp463b.json"
+    },
+    {
+      "id": "hager-article-hnb201h",
+      "name": "HNB201H — Moulded Case Circuit Breaker X250 4P 40kA 200A TM",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hnb201h",
+      "recordPath": "equipment/hager-article-hnb201h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hnb201h.json"
+    },
+    {
+      "id": "hager-article-hnb202h",
+      "name": "HNB202H — Moulded Case Circuit Breaker X250 4P 60% 40kA 200A TM",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hnb202h",
+      "recordPath": "equipment/hager-article-hnb202h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hnb202h.json"
+    },
+    {
+      "id": "hager-article-hxw040h",
+      "name": "HXW040H — Motor Operator x630/P630 24-48VDC with Auto-Reset",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxw040h",
+      "recordPath": "equipment/hager-article-hxw040h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxw040h.json"
+    },
+    {
+      "id": "hager-article-hxw040hk",
+      "name": "HXW040HK — Motorantrieb x630/P630 24-48VDC mit Autoreset, abschließbar",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hxw040hk",
+      "recordPath": "equipment/hager-article-hxw040hk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hxw040hk.json"
+    },
+    {
+      "id": "hager-article-hyd034h",
+      "name": "HYD034H — Rear connection h/x/P 4P 630A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyd034h",
+      "recordPath": "equipment/hager-article-hyd034h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyd034h.json"
+    },
+    {
+      "id": "hager-article-hyw012h",
+      "name": "HYW012H — Spread terminal extension x630/P630 4P (up to 400A)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw012h",
+      "recordPath": "equipment/hager-article-hyw012h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw012h.json"
+    },
+    {
+      "id": "hager-article-hyw013h",
+      "name": "HYW013H — Straight terminal extension x630/P630 4P (up to 630A)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw013h",
+      "recordPath": "equipment/hager-article-hyw013h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw013h.json"
+    },
+    {
+      "id": "hager-article-hyw015h",
+      "name": "HYW015H — Spread terminal extension x630/P630 4P (up to 630A)",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw015h",
+      "recordPath": "equipment/hager-article-hyw015h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw015h.json"
+    },
+    {
+      "id": "hager-article-hyw019h",
+      "name": "HYW019H — Interphase barrier for x630/P630 3/4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw019h",
+      "recordPath": "equipment/hager-article-hyw019h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw019h.json"
+    },
+    {
+      "id": "hager-article-hyw024h",
+      "name": "HYW024H — Terminal cover for Spread terminal extension x630/P630 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw024h",
+      "recordPath": "equipment/hager-article-hyw024h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw024h.json"
+    },
+    {
+      "id": "hager-article-hyw051h",
+      "name": "HYW051H — Earth plate for Straight terminal extension P630 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw051h",
+      "recordPath": "equipment/hager-article-hyw051h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw051h.json"
+    },
+    {
+      "id": "hager-article-hyw052h",
+      "name": "HYW052H — Earth plate for Spread terminal extension P630 3P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw052h",
+      "recordPath": "equipment/hager-article-hyw052h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw052h.json"
+    },
+    {
+      "id": "hager-article-hyw053h",
+      "name": "HYW053H — Earth plate for Spread terminal extension P630 4P",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw053h",
+      "recordPath": "equipment/hager-article-hyw053h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw053h.json"
+    },
+    {
+      "id": "hager-article-mcn310a",
+      "name": "MCB 3P 6kA C-10A 3M MCN310A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-mcn310a",
+      "recordPath": "equipment/hager-article-mcn310a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-mcn310a.json"
+    },
+    {
+      "id": "legrand-article-028518",
+      "name": "028518 — Disjoncteur ouvert DMX³4000 pour photovoltaïque version fixe 4P 4000A 50kA",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028518",
+      "recordPath": "equipment/legrand-article-028518.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028518.json"
+    },
+    {
+      "id": "legrand-article-028778",
+      "name": "028778 — Disjoncteur ouvert débrochable DMX³4000 pouvoir de coupure 100kA taille 2 - 4P - 4000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028778",
+      "recordPath": "equipment/legrand-article-028778.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028778.json"
+    },
+    {
+      "id": "legrand-article-028728",
+      "name": "028728 — Disjoncteur ouvert débrochable DMX³4000 pouvoir de coupure 50kA taille 2 - 3P - 4000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028728",
+      "recordPath": "equipment/legrand-article-028728.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028728.json"
+    }
+  ]
+}

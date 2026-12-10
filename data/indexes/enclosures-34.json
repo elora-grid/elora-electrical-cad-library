@@ -1,0 +1,2767 @@
+{
+  "schemaVersion": 1,
+  "category": "enclosures",
+  "page": 34,
+  "entries": [
+    {
+      "id": "schneider-electric-article-lvs03644",
+      "name": "LVS03644 — Placa frontal, PrismaSeT P, para Vigi NSX palanca/CVS giratorio, 4 P, 630 A, fijo horizontal, 4 M, An 650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03644",
+      "recordPath": "equipment/schneider-electric-article-lvs03644.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03644.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08478",
+      "name": "LVS08478 — Roof plate, PrismaSeT P, for enclosure, W800mm, D400mm, IP54, with cut-out for top hood, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08478",
+      "recordPath": "equipment/schneider-electric-article-lvs08478.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08478.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08593",
+      "name": "LVS08593 — Door, PrismaSeT P, for floor-standing, HSI cut-out, reversible opening, 36M, W300, 2 locks, IP30, White, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08593",
+      "recordPath": "equipment/schneider-electric-article-lvs08593.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08593.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03030",
+      "name": "LVS03030 — MOUNTING PLATE NSX/CVS/INS 250 HZ.FIXED TOGGLE",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03030",
+      "recordPath": "equipment/schneider-electric-article-lvs03030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03030.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03283",
+      "name": "LVS03283 — Placa frontal, PrismaSeT P y G, para NSX/NSX Vigi 400/630, 12M, vertical, fijo, mango giratorio, troquelado, AN300, blanco, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03283",
+      "recordPath": "equipment/schneider-electric-article-lvs03283.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03283.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03331",
+      "name": "LVS03331 — FR. PLATE NSXm/VIGI/SDx HZ.ROT.W600 3M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03331",
+      "recordPath": "equipment/schneider-electric-article-lvs03331.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03331.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03500",
+      "name": "LVS03500 — Mounting Plate Vert. Fixed/Withd. MTZ2/NW 3P/4P W650 PrismaSeT P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03500",
+      "recordPath": "equipment/schneider-electric-article-lvs03500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03500.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03710",
+      "name": "LVS03710 — FR.PL WITHD MTZ2/NW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03710",
+      "recordPath": "equipment/schneider-electric-article-lvs03710.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03710.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08103",
+      "name": "LVS08103 — Enclosure, PrismaSeT G, wall mounted, 9M, W600mm, H480mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08103",
+      "recordPath": "equipment/schneider-electric-article-lvs08103.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08103.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08126",
+      "name": "LVS08126 — Door, PrismaSeT G, plain type for enclosure, 18M, W600, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08126",
+      "recordPath": "equipment/schneider-electric-article-lvs08126.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08126.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08128",
+      "name": "LVS08128 — Door, PrismaSeT G, plain type for enclosure, 24M, W600, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08128",
+      "recordPath": "equipment/schneider-electric-article-lvs08128.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08128.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03806",
+      "name": "LVS03806 — PLAIN FRONT PLATE W600/W650 6M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03806",
+      "recordPath": "equipment/schneider-electric-article-lvs03806.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03806.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03851",
+      "name": "LVS03851 — PLAIN FRONT PLATE W850 1M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03851",
+      "recordPath": "equipment/schneider-electric-article-lvs03851.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03851.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03853",
+      "name": "LVS03853 — Front plate, PrismaSeT G, for enclosure W850, plain type, 3M, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03853",
+      "recordPath": "equipment/schneider-electric-article-lvs03853.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03853.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03854",
+      "name": "LVS03854 — Front plate, PrismaSeT G, for enclosure W850, plain type, 4M, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03854",
+      "recordPath": "equipment/schneider-electric-article-lvs03854.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03854.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03856",
+      "name": "LVS03856 — PLAIN FRONT PLATE W850 6M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03856",
+      "recordPath": "equipment/schneider-electric-article-lvs03856.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03856.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08538",
+      "name": "LVS08538 — Door, PrismaSeT P, Floor-standing, transparent, reversible opening, 36M, W800, 2 locks, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08538",
+      "recordPath": "equipment/schneider-electric-article-lvs08538.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08538.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08544",
+      "name": "LVS08544 — Door, PrismaSeT P, Floor-standing, transparent, reversible opening, 36M, W400, 3 locks, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08544",
+      "recordPath": "equipment/schneider-electric-article-lvs08544.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08544.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03202",
+      "name": "LVS03202 — Front plate, PrismaSeT P and G, for modular device, 2M, W600/W650, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03202",
+      "recordPath": "equipment/schneider-electric-article-lvs03202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03202.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03203",
+      "name": "LVS03203 — Front plate, PrismaSeT P and G, for modular device, 3M, W600/W650, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03203",
+      "recordPath": "equipment/schneider-electric-article-lvs03203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03203.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03203ax",
+      "name": "LVS03203AX — Front plate, PrismaSeT P and G, for modular device, 3M, W600/W650mm, special colour, coarse textured",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03203ax",
+      "recordPath": "equipment/schneider-electric-article-lvs03203ax.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03203ax.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03204",
+      "name": "LVS03204 — Front plate, PrismaSeT P and G, for modular device, 4M, W600/W650, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03204",
+      "recordPath": "equipment/schneider-electric-article-lvs03204.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03204.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03213",
+      "name": "LVS03213 — MODULAR FRONT PLATE W300 3M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03213",
+      "recordPath": "equipment/schneider-electric-article-lvs03213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03213.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03216",
+      "name": "LVS03216 — Front plate, PrismaSeT G, for modular device, 3M, W850, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03216",
+      "recordPath": "equipment/schneider-electric-article-lvs03216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03216.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03218",
+      "name": "LVS03218 — MODULAR FRONT PLATE W850 5M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03218",
+      "recordPath": "equipment/schneider-electric-article-lvs03218.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03218.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03303",
+      "name": "LVS03303 — FRONT PLATE 3-15 EZC100 V. W600/W650 5M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03303",
+      "recordPath": "equipment/schneider-electric-article-lvs03303.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03303.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03617",
+      "name": "LVS03617 — FR.PL.HZ.INS250",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03617",
+      "recordPath": "equipment/schneider-electric-article-lvs03617.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03617.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03807",
+      "name": "LVS03807 — Front plate, PrismaSeT P and G, for enclosure W600/W650, plain type, 9M, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03807",
+      "recordPath": "equipment/schneider-electric-article-lvs03807.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03807.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03911",
+      "name": "LVS03911 — FR.PL.96x96 3 CUT-OUT MET.DEV/PB W600 3M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03911",
+      "recordPath": "equipment/schneider-electric-article-lvs03911.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03911.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03932",
+      "name": "LVS03932 — Front plate, PrismaSeT P, for Vigilohm IM400 with 3 XD301 or with 1 or 2 IFL12 with cut-out, 6M, W600/W650, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03932",
+      "recordPath": "equipment/schneider-electric-article-lvs03932.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03932.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08302",
+      "name": "LVS08302 — PrismaSet_G OMARA ZIDNA Š600 7M IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08302",
+      "recordPath": "equipment/schneider-electric-article-lvs08302.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08302.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08303",
+      "name": "LVS08303 — Wall mounted/floor standing enclosure, PrismaSeT G, W 600mm, H 650mm (11M), IP55, without plinth",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08303",
+      "recordPath": "equipment/schneider-electric-article-lvs08303.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08303.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08178",
+      "name": "LVS08178 — Wall mounted duct, PrismaSeT G, W 300mm, H 1230mm (24M), IP30, without side plates",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08178",
+      "recordPath": "equipment/schneider-electric-article-lvs08178.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08178.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08072",
+      "name": "LVS08072 — Enclosure, PrismaSeT G, for modular devices, floor standing, W600mm, H1530mm (7R + incomer), IP30, with front plates, Pack 250",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08072",
+      "recordPath": "equipment/schneider-electric-article-lvs08072.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08072.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08073",
+      "name": "LVS08073 — Floor standing enclosure, PrismaSeT G Pack 250, W 600mm, H 1680mm (8R + incomer), IP30, with front plates, for modular devices",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08073",
+      "recordPath": "equipment/schneider-electric-article-lvs08073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08073.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03405",
+      "name": "LVS03405 — Montažna ploča NSXm ručica/zakretna -3P/4P vertikalni Š400",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03405",
+      "recordPath": "equipment/schneider-electric-article-lvs03405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03405.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03410",
+      "name": "LVS03410 — MOUNTING PLATE FOR 5/4 NSXm TOGGLE/ROTATIVE 3P/4P VERTICAL WIDTH 650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03410",
+      "recordPath": "equipment/schneider-electric-article-lvs03410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03410.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03461",
+      "name": "LVS03461 — MOUNT.PLATE 2 NSX/CVS/INS FIXED/PLUGIN TOGGLE/ROT/MOT -3P/4P 630A VERTICAL W650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03461",
+      "recordPath": "equipment/schneider-electric-article-lvs03461.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03461.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03484",
+      "name": "LVS03484 — Mounting Plate Vert. Fixed MTZ1/NT 3P/4P 1600A W650 Prisma P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03484",
+      "recordPath": "equipment/schneider-electric-article-lvs03484.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03484.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03482",
+      "name": "LVS03482 — MOUNTING PLATE FOR NS FIXED -3P/4P 1600A VERTICAL IN WIDTH 650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03482",
+      "recordPath": "equipment/schneider-electric-article-lvs03482.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03482.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03488",
+      "name": "LVS03488 — Mounting Plate Vert. Withd. NS-MTZ1/NT 3P 1600A W400 Prisma P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03488",
+      "recordPath": "equipment/schneider-electric-article-lvs03488.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03488.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03501",
+      "name": "LVS03501 — Mounting Plate, PrismaSeT P, for NS3200/INS-INV2500 3P/4P fixed vertical, enclosure W650mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03501",
+      "recordPath": "equipment/schneider-electric-article-lvs03501.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03501.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03411",
+      "name": "LVS03411 — MOUNTING PLATE VIGI NSX/CVS TOGGLE - 3P 250A HORIZONTAL WIDTH 650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03411",
+      "recordPath": "equipment/schneider-electric-article-lvs03411.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03411.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03509",
+      "name": "LVS03509 — Mounting plate, PrismaSeT 6300, for MTZ3 40 to 63 3P/4P, vertical withdrawable, 38M, W1200mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03509",
+      "recordPath": "equipment/schneider-electric-article-lvs03509.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03509.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03707",
+      "name": "LVS03707 — Precut Front Plate, PrismaSeT 6300, for MTZ3,12 modules height, 3P and 4P, 1200mm width",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03707",
+      "recordPath": "equipment/schneider-electric-article-lvs03707.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03707.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03708",
+      "name": "LVS03708 — Plain Front Plate, PrismaSeT 6300, for MTZ3,13 modules height, 3P and 4P, 1200mm width",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03708",
+      "recordPath": "equipment/schneider-electric-article-lvs03708.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03708.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04861",
+      "name": "LVS04861 — Front connection cover, PrismaSeT P, for MTZ2/NW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04861",
+      "recordPath": "equipment/schneider-electric-article-lvs04861.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04861.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04863",
+      "name": "LVS04863 — Rear connection cover, PrismaSeT P, for MTZ2/NW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04863",
+      "recordPath": "equipment/schneider-electric-article-lvs04863.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04863.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03420",
+      "name": "LVS03420 — M.PL.3-4V.FIXED NS-INS250 TOG.",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03420",
+      "recordPath": "equipment/schneider-electric-article-lvs03420.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03420.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08494",
+      "name": "LVS08494 — Two-part gland plate, PrismaSeT P, IP31, for enclosure W 400mm D 400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08494",
+      "recordPath": "equipment/schneider-electric-article-lvs08494.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08494.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08498",
+      "name": "LVS08498 — Gland plate, PrismaSeT P, Two-part gland plate, for enclosure W800mm, D400mm, IP31, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08498",
+      "recordPath": "equipment/schneider-electric-article-lvs08498.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08498.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08594",
+      "name": "LVS08594 — Puerta perforada P IP30, ancho 400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08594",
+      "recordPath": "equipment/schneider-electric-article-lvs08594.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08594.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08698",
+      "name": "LVS08698 — Two-part gland plate, PrismaSeT P, IP31, for enclosure W 800mm D 600mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08698",
+      "recordPath": "equipment/schneider-electric-article-lvs08698.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08698.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08483",
+      "name": "LVS08483 — Plain gland plate, PrismaSeT P, IP55, for enclosure W 300mm D 400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08483",
+      "recordPath": "equipment/schneider-electric-article-lvs08483.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08483.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08484",
+      "name": "LVS08484 — Plain gland plate, PrismaSeT P, IP55, for enclosure W 400mm D 400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08484",
+      "recordPath": "equipment/schneider-electric-article-lvs08484.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08484.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08486",
+      "name": "LVS08486 — Plain gland plate, PrismaSeT P, IP55, for enclosure W 650mm D 400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08486",
+      "recordPath": "equipment/schneider-electric-article-lvs08486.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08486.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08487",
+      "name": "LVS08487 — Plain gland plate, PrismaSeT P, IP55, for enclosure W 650+150mm D 400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08487",
+      "recordPath": "equipment/schneider-electric-article-lvs08487.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08487.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08686",
+      "name": "LVS08686 — Gland plate, PrismaSeT P, Plain type, for enclosure W650mm, D600mm, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08686",
+      "recordPath": "equipment/schneider-electric-article-lvs08686.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08686.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08523",
+      "name": "LVS08523 — Door, PrismaSeT P, plain type for enclosure, W300, 36M, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08523",
+      "recordPath": "equipment/schneider-electric-article-lvs08523.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08523.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08524",
+      "name": "LVS08524 — Door, PrismaSeT P, plain type for enclosure, W400, 36M, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08524",
+      "recordPath": "equipment/schneider-electric-article-lvs08524.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08524.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03299",
+      "name": "LVS03299 — FRONT PL.VIGI NSX630 V.FIX.TOG.W300 10M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03299",
+      "recordPath": "equipment/schneider-electric-article-lvs03299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03299.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03243",
+      "name": "LVS03243 — FR.PL.3-4 NSX/CVS250 V.FIXED TOG/ROT 5M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03243",
+      "recordPath": "equipment/schneider-electric-article-lvs03243.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03243.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03292",
+      "name": "LVS03292 — FR.PL.VIGI NSX/CVS 250 H.TOG/ROT W600 4M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03292",
+      "recordPath": "equipment/schneider-electric-article-lvs03292.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03292.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03604",
+      "name": "LVS03604 — Front plate, PrismaSeT P, for Vigi NSX toggle/CVS rotary, 3P, 250A, 3M, horizontal,fixed, W650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03604",
+      "recordPath": "equipment/schneider-electric-article-lvs03604.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03604.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03454",
+      "name": "LVS03454 — Mounting plate, PrismaSeT P, for Vigi NSX/CVS 4P 630A, horizontal plugin toggle/rot handle/mot mech, W650mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DXF",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03454",
+      "recordPath": "equipment/schneider-electric-article-lvs03454.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03454.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08102",
+      "name": "LVS08102 — Enclosure, PrismaSeT G, wall mounted, 6M, W600mm, H330mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08102",
+      "recordPath": "equipment/schneider-electric-article-lvs08102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08102.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08132",
+      "name": "LVS08132 — Door, PrismaSeT G, transparent type for enclosure, 6M, W600, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08132",
+      "recordPath": "equipment/schneider-electric-article-lvs08132.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08132.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08133",
+      "name": "LVS08133 — TRANSPARENT DOOR W600 9M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08133",
+      "recordPath": "equipment/schneider-electric-article-lvs08133.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08133.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08134",
+      "name": "LVS08134 — Door, PrismaSeT G, transparent type for enclosure, 12M, W600, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08134",
+      "recordPath": "equipment/schneider-electric-article-lvs08134.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08134.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08135",
+      "name": "LVS08135 — Door, PrismaSeT G, transparent type for enclosure, 15M, W600, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08135",
+      "recordPath": "equipment/schneider-electric-article-lvs08135.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08135.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08136",
+      "name": "LVS08136 — TRANSPARENT DOOR W600 18M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08136",
+      "recordPath": "equipment/schneider-electric-article-lvs08136.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08136.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08137",
+      "name": "LVS08137 — TRANSPARENT DOOR W600 21M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08137",
+      "recordPath": "equipment/schneider-electric-article-lvs08137.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08137.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08122",
+      "name": "LVS08122 — PLAIN DOOR W600 6M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08122",
+      "recordPath": "equipment/schneider-electric-article-lvs08122.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08122.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08123",
+      "name": "LVS08123 — PLAIN DOOR W600 9M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08123",
+      "recordPath": "equipment/schneider-electric-article-lvs08123.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08123.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08124",
+      "name": "LVS08124 — Porta opaca G IP40, 12M, A=630mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08124",
+      "recordPath": "equipment/schneider-electric-article-lvs08124.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08124.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08125",
+      "name": "LVS08125 — PLAIN DOOR W600 15M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08125",
+      "recordPath": "equipment/schneider-electric-article-lvs08125.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08125.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08222",
+      "name": "LVS08222 — PLAIN DOOR W600 27M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08222",
+      "recordPath": "equipment/schneider-electric-article-lvs08222.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08222.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08223",
+      "name": "LVS08223 — PLAIN DOOR W600 30M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08223",
+      "recordPath": "equipment/schneider-electric-article-lvs08223.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08223.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08224",
+      "name": "LVS08224 — PLAIN DOOR W600 33M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08224",
+      "recordPath": "equipment/schneider-electric-article-lvs08224.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08224.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08225",
+      "name": "LVS08225 — Door, PrismaSeT G, plain type for enclosure, 36M, W600, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08225",
+      "recordPath": "equipment/schneider-electric-article-lvs08225.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08225.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08173",
+      "name": "LVS08173 — PrismaSeT G - Gaine extension coffret 9M - L300 - RAL9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08173",
+      "recordPath": "equipment/schneider-electric-article-lvs08173.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08173.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08252",
+      "name": "LVS08252 — Door, PrismaSeT G, plain type for enclosure, 27M, W850, IP30/4X, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08252",
+      "recordPath": "equipment/schneider-electric-article-lvs08252.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08252.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08253",
+      "name": "LVS08253 — PLAIN DOOR W850 30M PRISMA G IP30/4X",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08253",
+      "recordPath": "equipment/schneider-electric-article-lvs08253.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08253.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08255",
+      "name": "LVS08255 — Door, PrismaSeT G, plain type for enclosure, 36M, W850, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08255",
+      "recordPath": "equipment/schneider-electric-article-lvs08255.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08255.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08262",
+      "name": "LVS08262 — PrismaSeT G - Porte transparente - Armoire 27M - L850 - RAL9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08262",
+      "recordPath": "equipment/schneider-electric-article-lvs08262.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08262.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08263",
+      "name": "LVS08263 — Door, PrismaSeT G, transparent type for enclosure, 30M, W850 30M, IP30/4X, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08263",
+      "recordPath": "equipment/schneider-electric-article-lvs08263.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08263.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08264",
+      "name": "LVS08264 — Door, PrismaSeT G, transparent type for enclosure, 33M, W850, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08264",
+      "recordPath": "equipment/schneider-electric-article-lvs08264.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08264.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08265",
+      "name": "LVS08265 — Door, PrismaSeT G, transparent type for enclosure, 36M, W850, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08265",
+      "recordPath": "equipment/schneider-electric-article-lvs08265.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08265.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03900",
+      "name": "LVS03900 — SUPPORT 72X72 METERING DEVICE/PUSH-BUTTON FOR FRONT PLATE 03904/VISOR 03928",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03900",
+      "recordPath": "equipment/schneider-electric-article-lvs03900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03900.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03903",
+      "name": "LVS03903 — SUPPORT WITH 96X96 CUT-OUT FOR METERING DEV/P-BUTTON FOR FR.PL.03904/VISOR 03928",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03903",
+      "recordPath": "equipment/schneider-electric-article-lvs03903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03903.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03907",
+      "name": "LVS03907 — SUPPORT 72X72 METERING DEV/P-BUTTON FOR CUT-OUT FRONT PLATE 03910/03912",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03907",
+      "recordPath": "equipment/schneider-electric-article-lvs03907.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03907.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03908",
+      "name": "LVS03908 — SUPPORT 96X96 METERING DEV/P-BUTTON FOR CUT-OUT FRONT PLATE 03911/03913",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03908",
+      "recordPath": "equipment/schneider-electric-article-lvs03908.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03908.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03910",
+      "name": "LVS03910 — Front plate, PrismaSeT P and G, for Power meter/other devices 96x96 with 6 cut out, 3M, W600, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03910",
+      "recordPath": "equipment/schneider-electric-article-lvs03910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03910.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03913",
+      "name": "LVS03913 — Front plate, PrismaSeT P and G, for Power meter/other devices 96x96 with 1 cut out, 3M, W600, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03913",
+      "recordPath": "equipment/schneider-electric-article-lvs03913.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03913.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03923",
+      "name": "LVS03923 — FR.PL. 1 PRE CUT-OUT 96x96 W300 3M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03923",
+      "recordPath": "equipment/schneider-electric-article-lvs03923.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03923.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03925",
+      "name": "LVS03925 — Struttura, PrismaSeT, Piastra, Piast Front 4 pretran 96X96 L850 3M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03925",
+      "recordPath": "equipment/schneider-electric-article-lvs03925.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03925.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03205",
+      "name": "LVS03205 — MODULAR FRONT PLATE W600/W650 5M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03205",
+      "recordPath": "equipment/schneider-electric-article-lvs03205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03205.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03289",
+      "name": "LVS03289 — Front plate, PrismaSeT G, for NSX/NSX Vigi(ELCB) 400/630, 6M, horizontal, fixed, toggle, W850, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03289",
+      "recordPath": "equipment/schneider-electric-article-lvs03289.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03289.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03301",
+      "name": "LVS03301 — Front plate, PrismaSeT G, for NSX/CVS 250, 4M, horizontal, fixed, rotary handle, cut-out, W850",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03301",
+      "recordPath": "equipment/schneider-electric-article-lvs03301.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03301.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03808",
+      "name": "LVS03808 — PLAIN FRONT PLATE W600/W650 12M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03808",
+      "recordPath": "equipment/schneider-electric-article-lvs03808.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03808.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03811",
+      "name": "LVS03811 — Front plate, PrismaSeT P and G, for enclosure W300, plain type, 1M, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03811",
+      "recordPath": "equipment/schneider-electric-article-lvs03811.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03811.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03812",
+      "name": "LVS03812 — Front plate, PrismaSeT P and G, for enclosure W300, plain type, 2M, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03812",
+      "recordPath": "equipment/schneider-electric-article-lvs03812.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03812.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03813",
+      "name": "LVS03813 — Front plate, PrismaSeT P and G, for enclosure W300, plain type, 3M, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03813",
+      "recordPath": "equipment/schneider-electric-article-lvs03813.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03813.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03814",
+      "name": "LVS03814 — PLAIN FRONT PLATE W300 4M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03814",
+      "recordPath": "equipment/schneider-electric-article-lvs03814.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03814.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03815",
+      "name": "LVS03815 — PrismaSeT G - Plastron plein - 5M - L300",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03815",
+      "recordPath": "equipment/schneider-electric-article-lvs03815.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03815.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03816",
+      "name": "LVS03816 — Front plate, PrismaSeT P and G, for enclosure W300, plain type, 6M, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03816",
+      "recordPath": "equipment/schneider-electric-article-lvs03816.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03816.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08696",
+      "name": "LVS08696 — Two-part gland plate, PrismaSeT P, IP31, for enclosure W 650mm D 600mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08696",
+      "recordPath": "equipment/schneider-electric-article-lvs08696.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08696.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03002",
+      "name": "LVS03002 — W600 ADJUSTABLE MOD. DEV. RAIL PRISMA G",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03002",
+      "recordPath": "equipment/schneider-electric-article-lvs03002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03002.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03930",
+      "name": "LVS03930 — PrismaSeT P - Platine pour Vigilohm - 1 x IM400 - L650 - RAL9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03930",
+      "recordPath": "equipment/schneider-electric-article-lvs03930.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03930.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08282",
+      "name": "LVS08282 — PLAIN DUCT DOOR W300 27M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08282",
+      "recordPath": "equipment/schneider-electric-article-lvs08282.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08282.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08295",
+      "name": "LVS08295 — TRANSP. DUCT DOOR W300 36M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08295",
+      "recordPath": "equipment/schneider-electric-article-lvs08295.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08295.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08327",
+      "name": "LVS08327 — PRISMA G BLINDE DEUR+FRAME 27M B600 IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08327",
+      "recordPath": "equipment/schneider-electric-article-lvs08327.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08327.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08340",
+      "name": "LVS08340 — Puerta Transp.G IP55 33 mod,ancho 850mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08340",
+      "recordPath": "equipment/schneider-electric-article-lvs08340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08340.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08352",
+      "name": "LVS08352 — Side panel, PrismaSeT G, for extension enclosure H 450mm (7M), IP55, set of 2 (left/right)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08352",
+      "recordPath": "equipment/schneider-electric-article-lvs08352.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08352.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08353",
+      "name": "LVS08353 — Side panel, PrismaSeT G, for extension enclosure H 650mm (11M), IP55, set of 2 (left/right)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08353",
+      "recordPath": "equipment/schneider-electric-article-lvs08353.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08353.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08354",
+      "name": "LVS08354 — Side panel, PrismaSeT G, for extension enclosure, 15M, H850mm, IP55, white, RAL 9003, set of 2 (left/right)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08354",
+      "recordPath": "equipment/schneider-electric-article-lvs08354.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08354.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08355",
+      "name": "LVS08355 — Side panel, PrismaSeT G, for extension enclosure H 1050mm (19M), IP55, set of 2 (left/right)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08355",
+      "recordPath": "equipment/schneider-electric-article-lvs08355.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08355.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08356",
+      "name": "LVS08356 — Side panel, PrismaSeT G, for extension enclosure, 23M, H1250mm, IP55, white, RAL 9003, set of 2 (left/right)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08356",
+      "recordPath": "equipment/schneider-electric-article-lvs08356.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08356.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08393",
+      "name": "LVS08393 — Plinth cover panels, PrismaSeT G, Plinth cover panel, W600mm, IP55, set of 1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08393",
+      "recordPath": "equipment/schneider-electric-article-lvs08393.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08393.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08805",
+      "name": "LVS08805 — Plinth raiser, PrismaSeT G, Plinth raiser of H100mm, for floor-standing enclosure W600mm, IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08805",
+      "recordPath": "equipment/schneider-electric-article-lvs08805.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08805.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08887",
+      "name": "LVS08887 — Placa pasacables, PrismaSeT G, montaje zócalo, para carcasa montada en suelo, An 600 mm, IP31 a IP43, blanco, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08887",
+      "recordPath": "equipment/schneider-electric-article-lvs08887.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08887.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08888",
+      "name": "LVS08888 — Gland plate, PrismaSeT G, plinth mounted, for floor-standing enclosure, W300mm, IP31 to IP43, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08888",
+      "recordPath": "equipment/schneider-electric-article-lvs08888.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08888.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03170",
+      "name": "LVS03170 — SLOTTED MOUNTING PLATE W600 4M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03170",
+      "recordPath": "equipment/schneider-electric-article-lvs03170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03170.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03178",
+      "name": "LVS03178 — Mounting plate, PrismaSeT G, recessed slotted type, for enclosure, 9M, W300mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03178",
+      "recordPath": "equipment/schneider-electric-article-lvs03178.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03178.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03212",
+      "name": "LVS03212 — Front Plate, PrismaSeT G, 11M, for TransferPacT 250A, 3P/4P, vertical fixed, W600mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03212",
+      "recordPath": "equipment/schneider-electric-article-lvs03212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03212.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03427",
+      "name": "LVS03427 — Mounting Plate, PrismaSeT G, for Transfer Pact, 160A, 3P/4P, vertical fixed, W600",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03427",
+      "recordPath": "equipment/schneider-electric-article-lvs03427.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03427.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03020",
+      "name": "LVS03020 — MOUNTING PLATE NSXm/VIGI/SDx HZ. TOGGLE W600",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03020",
+      "recordPath": "equipment/schneider-electric-article-lvs03020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03020.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03032",
+      "name": "LVS03032 — MOUNTING PLATE NSX 250 HZ. FIX+MOT/PLUG-IN",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03032",
+      "recordPath": "equipment/schneider-electric-article-lvs03032.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03032.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03033",
+      "name": "LVS03033 — MOUNTING PLATE VIGI NSX/CVS 250 HZ.FIXED TOGGLE",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03033",
+      "recordPath": "equipment/schneider-electric-article-lvs03033.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03033.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03073",
+      "name": "LVS03073 — MOUNTING PLATE NSX/CVS/VIGI/INS 630 V. FIX. TOGGLE",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03073",
+      "recordPath": "equipment/schneider-electric-article-lvs03073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03073.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03074",
+      "name": "LVS03074 — Placa de montaje, PrismaSeT G, para NSX/CVS/Vigi 630 A, vertical, fijo, mango giratorio, An 600 mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03074",
+      "recordPath": "equipment/schneider-electric-article-lvs03074.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03074.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03080",
+      "name": "LVS03080 — MOUNTING PLATE NSX/CVS/VIGI/INS 630 V. FIX. TOGGLE",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03080",
+      "recordPath": "equipment/schneider-electric-article-lvs03080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03080.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03081",
+      "name": "LVS03081 — Mounting plate, PrismaSeT G, for NSX/CVS 630A, vertical fixed, rotary handle, W600mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03081",
+      "recordPath": "equipment/schneider-electric-article-lvs03081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03081.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03253",
+      "name": "LVS03253 — Front plate, PrismaSeT P and G, for NSX/CVS 250, 9M, vertical, fixed, toggle/rotary handle, W300, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03253",
+      "recordPath": "equipment/schneider-electric-article-lvs03253.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03253.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03259",
+      "name": "LVS03259 — FRONT PLATE TARIF NSX250 W300",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03259",
+      "recordPath": "equipment/schneider-electric-article-lvs03259.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03259.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03295",
+      "name": "LVS03295 — FRONT PLATE VIGI NSX250 HORIZONTAL FIXED TOGGLE/ROTARY HANDLE W850 4M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03295",
+      "recordPath": "equipment/schneider-electric-article-lvs03295.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03295.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03297",
+      "name": "LVS03297 — FR.PL.VIGI NSX/CVS630 V.TOG/ROT W600 9M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03297",
+      "recordPath": "equipment/schneider-electric-article-lvs03297.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03297.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03325",
+      "name": "LVS03325 — Priekinė plokštė, PrismaSeT P, skirta FupacT ISFT 100N, 8M, vertikali, fiksuota, su išpjova, W600/650 8M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03325",
+      "recordPath": "equipment/schneider-electric-article-lvs03325.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03325.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03413",
+      "name": "LVS03413 — Mounting plate Vigi NSX/CVS plugin toggle/rot/mot - 3P 250A horizontal width 650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03413",
+      "recordPath": "equipment/schneider-electric-article-lvs03413.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03413.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03414",
+      "name": "LVS03414 — Mounting plate Vigi NSX/CVS plugin toggle/rot/mot - 4P 250A horizontal width 650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03414",
+      "recordPath": "equipment/schneider-electric-article-lvs03414.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03414.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03415",
+      "name": "LVS03415 — Mounting plate Vigi NSX withdrawable all controls - 3/4P 250A horizontal width 650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03415",
+      "recordPath": "equipment/schneider-electric-article-lvs03415.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03415.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a47902",
+      "name": "VW3A47902 — metal kit IP21, Altivar, for input EMC filter IP20, 0.3kg",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a47902",
+      "recordPath": "equipment/schneider-electric-article-vw3a47902.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a47902.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a47903",
+      "name": "VW3A47903 — Altivar - kit métallique - IP21 pour filtre CEM IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a47903",
+      "recordPath": "equipment/schneider-electric-article-vw3a47903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a47903.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a47904",
+      "name": "VW3A47904 — metal kit IP21, Altivar, for input EMC filter IP20, 0.5kg",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a47904",
+      "recordPath": "equipment/schneider-electric-article-vw3a47904.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a47904.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a53902",
+      "name": "VW3A53902 — metal kit IP21, Altivar, for output filter IP20, 1.3kg",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a53902",
+      "recordPath": "equipment/schneider-electric-article-vw3a53902.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a53902.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a53903",
+      "name": "VW3A53903 — metal kit IP21, Altivar, for output filter IP20, 1.7kg",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a53903",
+      "recordPath": "equipment/schneider-electric-article-vw3a53903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a53903.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a53905",
+      "name": "VW3A53905 — Metal kit IP21 for output filter IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a53905",
+      "recordPath": "equipment/schneider-electric-article-vw3a53905.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a53905.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03001",
+      "name": "LVS03001 — W600 MODULAR DEVICE RAIL PRISMA G",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03001",
+      "recordPath": "equipment/schneider-electric-article-lvs03001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03001.json"
+    },
+    {
+      "id": "hager-article-fm109",
+      "name": "FM109 — Floor standing steel enclosure, Quadro5, 2010x400x260mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm109",
+      "recordPath": "equipment/hager-article-fm109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm109.json"
+    },
+    {
+      "id": "hager-article-fm117",
+      "name": "FM117 — Floor standing steel enclosure, Quadro5, 1710x400x400 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm117",
+      "recordPath": "equipment/hager-article-fm117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm117.json"
+    },
+    {
+      "id": "hager-article-fm200",
+      "name": "FM200 — Floor standing steel enclosure, Quadro5, 510x700x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm200",
+      "recordPath": "equipment/hager-article-fm200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm200.json"
+    },
+    {
+      "id": "hager-article-fm203",
+      "name": "FM203 — Wall mounting steel enclosure, Quadro5, 960x700x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm203",
+      "recordPath": "equipment/hager-article-fm203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm203.json"
+    },
+    {
+      "id": "hager-article-fm204",
+      "name": "FM204 — Wall mounting steel enclosure, Quadro5, 1110x700x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm204",
+      "recordPath": "equipment/hager-article-fm204.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm204.json"
+    },
+    {
+      "id": "hager-article-fm208",
+      "name": "FM208 — Floor standing steel enclosure, Quadro5, 1860x700x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm208",
+      "recordPath": "equipment/hager-article-fm208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm208.json"
+    },
+    {
+      "id": "hager-article-fm217",
+      "name": "FM217 — Floor standing steel enclosure, Quadro5, 1710x700x400 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm217",
+      "recordPath": "equipment/hager-article-fm217.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm217.json"
+    },
+    {
+      "id": "hager-article-fm218",
+      "name": "FM218 — Floor standing steel enclosure, Quadro5, 1860x700x400 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm218",
+      "recordPath": "equipment/hager-article-fm218.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm218.json"
+    },
+    {
+      "id": "hager-article-fm317",
+      "name": "FM317 — Floor standing steel enclosure, Quadro5, 1710x900x400 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm317",
+      "recordPath": "equipment/hager-article-fm317.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm317.json"
+    },
+    {
+      "id": "hager-article-fc016",
+      "name": "FC016 — Couple side panels, Quadro4, H1350 mm 2 pieces",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc016",
+      "recordPath": "equipment/hager-article-fc016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc016.json"
+    },
+    {
+      "id": "hager-article-fc126",
+      "name": "FC126 — Horizontal connecting kit, Quadro4, H1350 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc126",
+      "recordPath": "equipment/hager-article-fc126.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc126.json"
+    },
+    {
+      "id": "hager-article-fc192",
+      "name": "FC192 — Horizontal connecting rail, Quadro4, for 2 enclosures",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc192",
+      "recordPath": "equipment/hager-article-fc192.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc192.json"
+    },
+    {
+      "id": "hager-article-fc193",
+      "name": "FC193 — Horizontal connecting rail, Quadro4, for 3 enclosures",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc193",
+      "recordPath": "equipment/hager-article-fc193.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc193.json"
+    },
+    {
+      "id": "hager-article-fc216",
+      "name": "FC216 — Back plate, Quadro4, H1350 W620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc216",
+      "recordPath": "equipment/hager-article-fc216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc216.json"
+    },
+    {
+      "id": "hager-article-fc230",
+      "name": "FC230 — Vertical connecting kit, Quadro4",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc230",
+      "recordPath": "equipment/hager-article-fc230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc230.json"
+    },
+    {
+      "id": "hager-article-fc335",
+      "name": "FC335 — Plain door, Quadro4, H1200 W620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc335",
+      "recordPath": "equipment/hager-article-fc335.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc335.json"
+    },
+    {
+      "id": "hager-article-fc336",
+      "name": "FC336 — Plain door, Quadro4, H1350 W620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc336",
+      "recordPath": "equipment/hager-article-fc336.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc336.json"
+    },
+    {
+      "id": "hager-article-fc345",
+      "name": "FC345 — Glazed door, Quadro4, H1200 W620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc345",
+      "recordPath": "equipment/hager-article-fc345.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc345.json"
+    },
+    {
+      "id": "hager-article-fc346",
+      "name": "FC346 — Glazed door, Quadro4, H1350 W620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc346",
+      "recordPath": "equipment/hager-article-fc346.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc346.json"
+    },
+    {
+      "id": "hager-article-fc425",
+      "name": "FC425 — Top and bottom panel, Quadro4, W620 mm, IP40",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc425",
+      "recordPath": "equipment/hager-article-fc425.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc425.json"
+    },
+    {
+      "id": "hager-article-fc426",
+      "name": "FC426 — Top and bottom panel, Quadro4, W620 mm, IP43",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc426",
+      "recordPath": "equipment/hager-article-fc426.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc426.json"
+    },
+    {
+      "id": "hager-article-fc429",
+      "name": "FC429 — Cable gland plate, Quadro4, W620 mm IP40 spare part",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc429",
+      "recordPath": "equipment/hager-article-fc429.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc429.json"
+    },
+    {
+      "id": "hager-article-fc664",
+      "name": "FC664 — Horizontal partitioning panel, Quadro4, L620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc664",
+      "recordPath": "equipment/hager-article-fc664.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc664.json"
+    },
+    {
+      "id": "hager-article-fz597",
+      "name": "FZ597 — Door lock N° 1242E, for Univers IP43, FW2, Q4/5, with 2 keys",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fz597",
+      "recordPath": "equipment/hager-article-fz597.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fz597.json"
+    },
+    {
+      "id": "hager-article-fz680",
+      "name": "FZ680 — Insert lock for rotary handle Orion.Plus 8x8 mm knob for cover/door",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fz680",
+      "recordPath": "equipment/hager-article-fz680.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fz680.json"
+    },
+    {
+      "id": "hager-article-fz795d",
+      "name": "FZ795D — Document holder DIN A4 Plastic Light Grey Screw mounting",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fz795d",
+      "recordPath": "equipment/hager-article-fz795d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fz795d.json"
+    },
+    {
+      "id": "hager-article-uc237",
+      "name": "UC237 — Mounting plain front plate Quadro.system Galvanised steel 800x350 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc237",
+      "recordPath": "equipment/hager-article-uc237.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc237.json"
+    },
+    {
+      "id": "hager-article-uc300",
+      "name": "UC300 — Perforated front plate quadro.system 200x600 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc300",
+      "recordPath": "equipment/hager-article-uc300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc300.json"
+    },
+    {
+      "id": "hager-article-uc951",
+      "name": "UC951 — Adjustable DIN rail, quadro.system, W500 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc951",
+      "recordPath": "equipment/hager-article-uc951.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc951.json"
+    },
+    {
+      "id": "hager-article-uc960",
+      "name": "UC960 — Mounting perforated dished plate, quadro.system, 300x500 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc960",
+      "recordPath": "equipment/hager-article-uc960.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc960.json"
+    },
+    {
+      "id": "hager-article-uc962",
+      "name": "UC962 — Mounting perforated dished plate, quadro.system, 450x500 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc962",
+      "recordPath": "equipment/hager-article-uc962.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc962.json"
+    },
+    {
+      "id": "hager-article-uc964",
+      "name": "UC964 — Mounting perforated dished plate, quadro.system, 600x500 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uc964",
+      "recordPath": "equipment/hager-article-uc964.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uc964.json"
+    },
+    {
+      "id": "hager-article-ud12c1",
+      "name": "UD12C1 — Kit,universN,150x500mm, mounting plate adjustable",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ud12c1",
+      "recordPath": "equipment/hager-article-ud12c1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ud12c1.json"
+    },
+    {
+      "id": "hager-article-ud22c1",
+      "name": "UD22C1 — Kit, universN, 300x500mm, with mounting plate adjustable",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-ud22c1",
+      "recordPath": "equipment/hager-article-ud22c1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-ud22c1.json"
+    },
+    {
+      "id": "hager-article-uz02t1",
+      "name": "UZ02T1 — Partition, universN, horizontal, 2 section",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uz02t1",
+      "recordPath": "equipment/hager-article-uz02t1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uz02t1.json"
+    },
+    {
+      "id": "hager-article-uz02z2",
+      "name": "UZ02Z2 — Angle for rising, universN, for DIN rail, 50 pieces",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uz02z2",
+      "recordPath": "equipment/hager-article-uz02z2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uz02z2.json"
+    },
+    {
+      "id": "hager-article-uz03z1",
+      "name": "UZ03Z1 — Lowering bracket, universN, 50 pieces, with adjustable angle",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uz03z1",
+      "recordPath": "equipment/hager-article-uz03z1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uz03z1.json"
+    },
+    {
+      "id": "hager-article-uz03z2",
+      "name": "UZ03Z2 — Lowering bracket, universN, 2pieces, with adjustable angle",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uz03z2",
+      "recordPath": "equipment/hager-article-uz03z2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uz03z2.json"
+    },
+    {
+      "id": "hager-article-uz05a1",
+      "name": "UZ05A1 — Top tower overpart, universN, 4 pieces",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uz05a1",
+      "recordPath": "equipment/hager-article-uz05a1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uz05a1.json"
+    },
+    {
+      "id": "hager-article-uz06a2",
+      "name": "UZ06A2 — Adapter, universN, for tower top, 2pieces",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uz06a2",
+      "recordPath": "equipment/hager-article-uz06a2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uz06a2.json"
+    },
+    {
+      "id": "hager-article-uz30t1",
+      "name": "UZ30T1 — Partition, universN, vertical, 450mm, able to break of in grid of 150mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-uz30t1",
+      "recordPath": "equipment/hager-article-uz30t1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-uz30t1.json"
+    },
+    {
+      "id": "hager-article-jf806e",
+      "name": "JF806E — Large Extension Box No Door",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jf806e",
+      "recordPath": "equipment/hager-article-jf806e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jf806e.json"
+    },
+    {
+      "id": "hager-article-jk112ba3-dk",
+      "name": "JK112BA3-DK — 125A 12 Way TPN Plain Spare Door Kit Amendment 3",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk112ba3-dk",
+      "recordPath": "equipment/hager-article-jk112ba3-dk.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk112ba3-dk.json"
+    },
+    {
+      "id": "hager-article-jk132e",
+      "name": "JK132E — JK1 32 Module DIN Rail Box Plain",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk132e",
+      "recordPath": "equipment/hager-article-jk132e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk132e.json"
+    },
+    {
+      "id": "hager-article-jk132eg",
+      "name": "JK132EG — Surface steel DIN-rail enclosure 32M 2-row glazed door 125A lockable",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jk132eg",
+      "recordPath": "equipment/hager-article-jk132eg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jk132eg.json"
+    },
+    {
+      "id": "hager-article-fm107",
+      "name": "FM107 — Floor standing steel enclosure, Quadro5, 1710x400x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm107",
+      "recordPath": "equipment/hager-article-fm107.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm107.json"
+    },
+    {
+      "id": "hager-article-fm108",
+      "name": "FM108 — Floor standing steel enclosure, Quadro5, 1860x400x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm108",
+      "recordPath": "equipment/hager-article-fm108.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm108.json"
+    },
+    {
+      "id": "hager-article-fm207",
+      "name": "FM207 — Floor standing steel enclosure, Quadro5, 1710x700x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm207",
+      "recordPath": "equipment/hager-article-fm207.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm207.json"
+    },
+    {
+      "id": "hager-article-fm209",
+      "name": "FM209 — Floor standing steel enclosure, Quadro5, 2010x700x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm209",
+      "recordPath": "equipment/hager-article-fm209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm209.json"
+    },
+    {
+      "id": "hager-article-fm307",
+      "name": "FM307 — Floor standing steel enclosure, Quadro5, 1710x900x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm307",
+      "recordPath": "equipment/hager-article-fm307.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm307.json"
+    },
+    {
+      "id": "hager-article-fm309",
+      "name": "FM309 — Floor standing steel enclosure, Quadro5, 2010x900x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm309",
+      "recordPath": "equipment/hager-article-fm309.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm309.json"
+    },
+    {
+      "id": "hager-article-fm201",
+      "name": "FM201 — Wall mounting steel enclosure, Quadro5, 660x700x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm201",
+      "recordPath": "equipment/hager-article-fm201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm201.json"
+    },
+    {
+      "id": "hager-article-fm205",
+      "name": "FM205 — Wall mounting steel enclosure, Quadro5, 1260x700x260mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm205",
+      "recordPath": "equipment/hager-article-fm205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm205.json"
+    },
+    {
+      "id": "hager-article-fm206",
+      "name": "FM206 — Wall mounting steel enclosure, Quadro5, 1410x700x260 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm206",
+      "recordPath": "equipment/hager-article-fm206.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm206.json"
+    },
+    {
+      "id": "hager-article-fm305",
+      "name": "FM305 — Wall mounting steel enclosure, Quadro5, 1260x900x260mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm305",
+      "recordPath": "equipment/hager-article-fm305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm305.json"
+    },
+    {
+      "id": "hager-article-fm401",
+      "name": "FM401 — Couple side panels, Quadro5, H660 D260mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm401",
+      "recordPath": "equipment/hager-article-fm401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm401.json"
+    },
+    {
+      "id": "hager-article-fm418",
+      "name": "FM418 — Couple side panels, Quadro5, H1860 D400mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm418",
+      "recordPath": "equipment/hager-article-fm418.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm418.json"
+    },
+    {
+      "id": "hager-article-fm118",
+      "name": "FM118 — Floor standing steel enclosure, Quadro5, 1860x400x400 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm118",
+      "recordPath": "equipment/hager-article-fm118.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm118.json"
+    },
+    {
+      "id": "hager-article-fm119",
+      "name": "FM119 — Armoire,quadro 5, en acier,2010x400x400mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm119",
+      "recordPath": "equipment/hager-article-fm119.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm119.json"
+    },
+    {
+      "id": "hager-article-fm219",
+      "name": "FM219 — Quadro5 floor-standing steel enclosure 1860x700x400 IP55 IK10 single door 630A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm219",
+      "recordPath": "equipment/hager-article-fm219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm219.json"
+    },
+    {
+      "id": "hager-article-fm318",
+      "name": "FM318 — Floor-standing steel enclosure Quadro5 1710x900x400 IP55 IK10 630A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm318",
+      "recordPath": "equipment/hager-article-fm318.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm318.json"
+    },
+    {
+      "id": "hager-article-fm319",
+      "name": "FM319 — Quadro5 floor-standing steel enclosure IP55 IK10 1860x900x400 630A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fm319",
+      "recordPath": "equipment/hager-article-fm319.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fm319.json"
+    },
+    {
+      "id": "hager-article-fn006e",
+      "name": "FN006E — Corner steel enclosure Quadro.Plus 600x600x2100 IP55 IK10 RAL9010",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fn006e",
+      "recordPath": "equipment/hager-article-fn006e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fn006e.json"
+    },
+    {
+      "id": "hager-article-fn007e",
+      "name": "FN007E — Corner steel enclosure Quadro.Plus 800x800x1900 IP55 IK10 4000A",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fn007e",
+      "recordPath": "equipment/hager-article-fn007e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fn007e.json"
+    },
+    {
+      "id": "hager-article-fn008e",
+      "name": "FN008E — Corner enclosure Quadro.Plus 800x800x2100 IP55 IK10 Steel RAL9010",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fn008e",
+      "recordPath": "equipment/hager-article-fn008e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fn008e.json"
+    },
+    {
+      "id": "hager-article-fn009e",
+      "name": "FN009E — Enclosure NewVegaD flush-mounted 48M 2-row IP30 160A 537x600x182mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fn009e",
+      "recordPath": "equipment/hager-article-fn009e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fn009e.json"
+    },
+    {
+      "id": "hager-article-fn943e",
+      "name": "FN943E — Cover plate, Quadro.Plus, D600 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fn943e",
+      "recordPath": "equipment/hager-article-fn943e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fn943e.json"
+    },
+    {
+      "id": "hager-article-fn944e",
+      "name": "FN944E — Cover plate, Quadro.Plus, D800 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fn944e",
+      "recordPath": "equipment/hager-article-fn944e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fn944e.json"
+    },
+    {
+      "id": "hager-article-fn950",
+      "name": "FN950 — Lateral coupling kit, Quadro.Plus",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fn950",
+      "recordPath": "equipment/hager-article-fn950.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fn950.json"
+    },
+    {
+      "id": "hager-article-fn954e",
+      "name": "FN954E — Depth coupling kit, Quadro.Plus",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fn954e",
+      "recordPath": "equipment/hager-article-fn954e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fn954e.json"
+    },
+    {
+      "id": "hager-article-fc214",
+      "name": "FC214 — Back plate, Quadro4, H1050 W620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc214",
+      "recordPath": "equipment/hager-article-fc214.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc214.json"
+    },
+    {
+      "id": "hager-article-fc330",
+      "name": "FC330 — Plain door, Quadro4, H450 W620 mm",
+      "manufacturer": "Hager",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc330",
+      "recordPath": "equipment/hager-article-fc330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc330.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08676",
+      "name": "LVS08676 — Roof plate, PrismaSeT P, for enclosure, W650mm, D600mm, IP31, with cut-out for top hood, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08676",
+      "recordPath": "equipment/schneider-electric-article-lvs08676.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08676.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08678",
+      "name": "LVS08678 — Roof plate, PrismaSeT P, for enclosure, W800mm, D600mm, IP54, with cut-out for top hood, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08678",
+      "recordPath": "equipment/schneider-electric-article-lvs08678.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08678.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03801",
+      "name": "LVS03801 — Front plate, PrismaSeT P and G, for enclosure W600/W650, plain type, 1M, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03801",
+      "recordPath": "equipment/schneider-electric-article-lvs03801.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03801.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08653",
+      "name": "LVS08653 — Roof plate, PrismaSeT P, for enclosure W 300mm D 600mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08653",
+      "recordPath": "equipment/schneider-electric-article-lvs08653.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08653.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08654",
+      "name": "LVS08654 — Roof plate, PrismaSeT P, for enclosure W 400mm D 600mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08654",
+      "recordPath": "equipment/schneider-electric-article-lvs08654.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08654.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08497",
+      "name": "LVS08497 — Two-part gland plate, PrismaSeT P, IP31, for enclosure W 650+150mm D 400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08497",
+      "recordPath": "equipment/schneider-electric-article-lvs08497.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08497.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08684",
+      "name": "LVS08684 — Gland plate, PrismaSeT P, Plain type, for enclosure W400mm, D600mm, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08684",
+      "recordPath": "equipment/schneider-electric-article-lvs08684.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08684.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08694",
+      "name": "LVS08694 — PRISMA P WARTELPLAAT 2D B400 D600 IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08694",
+      "recordPath": "equipment/schneider-electric-article-lvs08694.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08694.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08697",
+      "name": "LVS08697 — Two-part gland plate, PrismaSeT P, IP31, for enclosure W 650+150mm D 600mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08697",
+      "recordPath": "equipment/schneider-electric-article-lvs08697.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08697.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08138",
+      "name": "LVS08138 — TRANSPARENT DOOR W600 24M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08138",
+      "recordPath": "equipment/schneider-electric-article-lvs08138.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08138.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03804",
+      "name": "LVS03804 — PLAIN FRONT PLATE W600/W650 4M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03804",
+      "recordPath": "equipment/schneider-electric-article-lvs03804.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03804.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08307",
+      "name": "LVS08307 — Enclosure, PrismaSeT G, wall mounted/floor standing, without plinth, 27M, W600mm, H1450mm, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08307",
+      "recordPath": "equipment/schneider-electric-article-lvs08307.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08307.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08254",
+      "name": "LVS08254 — PLAIN DOOR W850 33M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08254",
+      "recordPath": "equipment/schneider-electric-article-lvs08254.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08254.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03458",
+      "name": "LVS03458 — MOUNTING PLATE SOURCE CHANGEOVER NSX/INS/INV 630 3P/4P ROTARY HORIZONTAL",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03458",
+      "recordPath": "equipment/schneider-electric-article-lvs03458.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03458.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03691",
+      "name": "LVS03691 — Front plate, PrismaSeT P, for NS-MTZ1/NT, 8M, W650, withdrawable device, with cut-out, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03691",
+      "recordPath": "equipment/schneider-electric-article-lvs03691.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03691.json"
+    },
+    {
+      "id": "schneider-electric-article-03482",
+      "name": "03482 — MOUNTING PLATE FOR NS FIXED -3P/4P 1600A VERTICAL IN WIDTH 650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-03482",
+      "recordPath": "equipment/schneider-electric-article-03482.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-03482.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08493",
+      "name": "LVS08493 — Two-part gland plate, PrismaSeT P, IP31, for enclosure W 300mm D 400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08493",
+      "recordPath": "equipment/schneider-electric-article-lvs08493.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08493.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs04952",
+      "name": "LVS04952 — Gland plate, PrismaSeT P, H300mm, W325mm, lateral or rear mounting in form 4 partitioning",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs04952",
+      "recordPath": "equipment/schneider-electric-article-lvs04952.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs04952.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08513",
+      "name": "LVS08513 — IP30 PLAIN DOOR W300",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08513",
+      "recordPath": "equipment/schneider-electric-article-lvs08513.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08513.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08488",
+      "name": "LVS08488 — Plain gland plate, PrismaSeT P, IP55, for enclosure W 800mm D 400mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08488",
+      "recordPath": "equipment/schneider-electric-article-lvs08488.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08488.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08688",
+      "name": "LVS08688 — Plain gland plate, PrismaSeT P, IP55, for enclosure W 800mm D 600mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08688",
+      "recordPath": "equipment/schneider-electric-article-lvs08688.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08688.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03238",
+      "name": "LVS03238 — FR.PL.VIGI CVS250 HOR.FIX.TOGGLE W600 4m",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03238",
+      "recordPath": "equipment/schneider-electric-article-lvs03238.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03238.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03227",
+      "name": "LVS03227 — Front plate, PrismaSeT P, for NSXm/VIGI up to 160 4P, 5M, vertical, rotary handle, W650, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03227",
+      "recordPath": "equipment/schneider-electric-article-lvs03227.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03227.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03690",
+      "name": "LVS03690 — FR.PL.V.FIXED NS1600",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03690",
+      "recordPath": "equipment/schneider-electric-article-lvs03690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03690.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03817",
+      "name": "LVS03817 — Front plate, PrismaSeT P and G, for enclosure W300, plain type, 9M, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03817",
+      "recordPath": "equipment/schneider-electric-article-lvs03817.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03817.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03010",
+      "name": "LVS03010 — Rail, PrismaSeT G, for modular device, W300mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03010",
+      "recordPath": "equipment/schneider-electric-article-lvs03010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03010.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03011",
+      "name": "LVS03011 — Rail, PrismaSeT G, for adjustable modular device, W300mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03011",
+      "recordPath": "equipment/schneider-electric-article-lvs03011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03011.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08333",
+      "name": "LVS08333 — Door, PrismaSeT G, transparent with frame, 11M, W600, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08333",
+      "recordPath": "equipment/schneider-electric-article-lvs08333.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08333.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08337",
+      "name": "LVS08337 — Door, PrismaSeT G, transparent with frame, 27M, W600, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08337",
+      "recordPath": "equipment/schneider-electric-article-lvs08337.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08337.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08376",
+      "name": "LVS08376 — Partial door, PrismaSeT G, plain type for enclosure, 4M, cut-out, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08376",
+      "recordPath": "equipment/schneider-electric-article-lvs08376.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08376.json"
+    }
+  ]
+}

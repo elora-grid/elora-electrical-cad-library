@@ -11,7 +11,7 @@ Schneider Electric HC2652WP I-Line HCN, HCJ, HCP Panelboard Enclosure NEMA 3R/12
 - Formats: DXF
 - Discovery markets: Global
 - Access: direct
-- Checked: 2026-11-11
+- Checked: 2026-12-10
 
 Inspected originals are available from this website through the existing download email prompt.
 Manufacturer source discovery; confirm the exact regional equipment configuration and certification separately.
@@ -29,7 +29,7 @@ Use the manufacturer configuration named HC2652WP I-Line HCN, HCJ, HCP Panelboar
 - Listed files: 1
 - Available previews: 1 drawing previews
 - Recorded revisions: 1.1
-- Source checked: 2026-11-11
+- Source checked: 2026-12-10
 - Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## Source-linked technical facts
@@ -49,7 +49,7 @@ Use PBA475\_EN.dxf (revision 1.1) to insert the supplied editable drawing into y
 - **Revision**: The recorded version of a drawing or model.
 
 - Match Schneider Electric HC2652WP and the exact source filename shown above.
-- The source was checked on 2026-11-11; recorded file revisions: PBA475\_EN.dxf — 1.1. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-12-10; recorded file revisions: PBA475\_EN.dxf — 1.1. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for HC2652WP I-Line HCN, HCJ, HCP Panelboard Enclosure NEMA 3R/12 32W x 48-91H Model?
 

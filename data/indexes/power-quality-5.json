@@ -2426,6 +2426,523 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/iem-article-rbt-600",
       "recordPath": "equipment/iem-article-rbt-600.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/iem-article-rbt-600.json"
+    },
+    {
+      "id": "schneider-electric-article-lv434020",
+      "name": "LV434020 — PowerTag Monokonekcija bežični senzor 250 A, 3P",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv434020",
+      "recordPath": "equipment/schneider-electric-article-lv434020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv434020.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850006",
+      "name": "LV850006 — Digital module, MasterPact MTZ, individual harmonics analysis, MicroLogic X control unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850006",
+      "recordPath": "equipment/schneider-electric-article-lv850006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850006.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5301",
+      "name": "VW3A5301 — output dv dt filter, Altivar, for variable speed drive, 0.75 to 2.2kW, 6A, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5301",
+      "recordPath": "equipment/schneider-electric-article-vw3a5301.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5301.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4552",
+      "name": "VW3A4552 — Netzdrossel, 4mH, 10A, für Frequenzumrichter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4552",
+      "recordPath": "equipment/schneider-electric-article-vw3a4552.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4552.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4553",
+      "name": "VW3A4553 — Netzdrossel, 2mH, 16A, für Frequenzumrichter",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4553",
+      "recordPath": "equipment/schneider-electric-article-vw3a4553.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4553.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4554",
+      "name": "VW3A4554 — line/motor choke - 1 mH - 31 A - 3 phases - 90 W - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4554",
+      "recordPath": "equipment/schneider-electric-article-vw3a4554.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4554.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5106",
+      "name": "VW3A5106 — motor choke, Altivar, for variable speed drive, 481A, IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5106",
+      "recordPath": "equipment/schneider-electric-article-vw3a5106.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5106.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3ap0614",
+      "name": "VW3AP0614 — Altivar Process ATV900, Altivar Process ATV600, dv/dt Filter choke 300 m, for Drive Systems",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3ap0614",
+      "recordPath": "equipment/schneider-electric-article-vw3ap0614.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3ap0614.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4701",
+      "name": "VW3A4701 — EMC radio interference input filter, for variable speed drive, 3 phase supply",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4701",
+      "recordPath": "equipment/schneider-electric-article-vw3a4701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4701.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4704",
+      "name": "VW3A4704 — EMC radio interference input filter - for variable speed drive - 50 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4704",
+      "recordPath": "equipment/schneider-electric-article-vw3a4704.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4704.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4705",
+      "name": "VW3A4705 — EMC radio interference input filter, for variable speed drive, 70A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4705",
+      "recordPath": "equipment/schneider-electric-article-vw3a4705.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4705.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4706",
+      "name": "VW3A4706 — EMC radio interference input filter, for variable speed drive, 100A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4706",
+      "recordPath": "equipment/schneider-electric-article-vw3a4706.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4706.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4707",
+      "name": "VW3A4707 — EMC radio interference input filter - for variable speed drive - 160 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4707",
+      "recordPath": "equipment/schneider-electric-article-vw3a4707.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4707.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4708",
+      "name": "VW3A4708 — EMC radio interference input filter - for variable speed drive - 200 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4708",
+      "recordPath": "equipment/schneider-electric-article-vw3a4708.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4708.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4709",
+      "name": "VW3A4709 — Input Filtro EMC IP 00 230A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4709",
+      "recordPath": "equipment/schneider-electric-article-vw3a4709.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4709.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4710",
+      "name": "VW3A4710 — EMC radio interference input filter, for variable speed drive, 3 phase supply",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4710",
+      "recordPath": "equipment/schneider-electric-article-vw3a4710.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4710.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4420",
+      "name": "VW3A4420 — EMC input filter, Altivar, Lexium, 10.1A, 1 phase, 200…240V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4420",
+      "recordPath": "equipment/schneider-electric-article-vw3a4420.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4420.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4422",
+      "name": "VW3A4422 — EMC input filter, Altivar, Lexium, 15A, 3 phases, 380 to 500V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4422",
+      "recordPath": "equipment/schneider-electric-article-vw3a4422.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4422.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4423",
+      "name": "VW3A4423 — EMC input filter, Altivar, Lexium, 25A, 3 phases, 380 to 480V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4423",
+      "recordPath": "equipment/schneider-electric-article-vw3a4423.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4423.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a9524",
+      "name": "VW3A9524 — EMC conformity kits, Altivar Machine ATV320, Altivar 12, for variable speed drive size 2",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a9524",
+      "recordPath": "equipment/schneider-electric-article-vw3a9524.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a9524.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a9525",
+      "name": "VW3A9525 — EMC conformity kits - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a9525",
+      "recordPath": "equipment/schneider-electric-article-vw3a9525.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a9525.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4702",
+      "name": "VW3A4702 — EMC radio interference input filter, for variable speed drive, 3 phase supply",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4702",
+      "recordPath": "equipment/schneider-electric-article-vw3a4702.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4702.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4703",
+      "name": "VW3A4703 — EMC radio interference input filter - for variable speed drive - 35 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4703",
+      "recordPath": "equipment/schneider-electric-article-vw3a4703.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4703.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4711",
+      "name": "VW3A4711 — additionnal EMC filter - 50 A - IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4711",
+      "recordPath": "equipment/schneider-electric-article-vw3a4711.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4711.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4712",
+      "name": "VW3A4712 — additionnal EMC filter - 70 A - IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4712",
+      "recordPath": "equipment/schneider-electric-article-vw3a4712.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4712.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4502",
+      "name": "VW3A4502 — DC choke 10mH - 4.3A para variador de velocidad",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4502",
+      "recordPath": "equipment/schneider-electric-article-vw3a4502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4502.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5501",
+      "name": "VW3A5501 — common mode filter for bearing current reduction - 146.4 µH",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5501",
+      "recordPath": "equipment/schneider-electric-article-vw3a5501.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5501.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5502",
+      "name": "VW3A5502 — common mode filter for bearing current reduction, 219.6µH",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5502",
+      "recordPath": "equipment/schneider-electric-article-vw3a5502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5502.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5201",
+      "name": "VW3A5201 — sinus filter - 11 A - for Altivar variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5201",
+      "recordPath": "equipment/schneider-electric-article-vw3a5201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5201.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5209",
+      "name": "VW3A5209 — sinus filter - 400 A - for Altivar variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5209",
+      "recordPath": "equipment/schneider-electric-article-vw3a5209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5209.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5302",
+      "name": "VW3A5302 — Du/dt-Ausgangsfilter für Frequenzumrichter, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5302",
+      "recordPath": "equipment/schneider-electric-article-vw3a5302.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5302.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5303",
+      "name": "VW3A5303 — output dv/dt filter for variable speed drive - IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5303",
+      "recordPath": "equipment/schneider-electric-article-vw3a5303.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5303.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5304",
+      "name": "VW3A5304 — Altivar ATV600 φίλτρο εξόδου DV/DT - 50A - IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5304",
+      "recordPath": "equipment/schneider-electric-article-vw3a5304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5304.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5305",
+      "name": "VW3A5305 — output dv/dt filter for variable speed drive - IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5305",
+      "recordPath": "equipment/schneider-electric-article-vw3a5305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5305.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5306",
+      "name": "VW3A5306 — output dv/dt filter for variable speed drive - IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5306",
+      "recordPath": "equipment/schneider-electric-article-vw3a5306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5306.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5307",
+      "name": "VW3A5307 — väljund dv dt filter, Altivar, Sagedusmuundur, 55 kuni 160 kW, 305A, IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5307",
+      "recordPath": "equipment/schneider-electric-article-vw3a5307.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5307.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5401",
+      "name": "VW3A5401 — output sinus filter - 6 A - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5401",
+      "recordPath": "equipment/schneider-electric-article-vw3a5401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5401.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5402",
+      "name": "VW3A5402 — output sinus filter - 15 A - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5402",
+      "recordPath": "equipment/schneider-electric-article-vw3a5402.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5402.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5403",
+      "name": "VW3A5403 — output sinus filter - 25 A - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5403",
+      "recordPath": "equipment/schneider-electric-article-vw3a5403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5403.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5404",
+      "name": "VW3A5404 — output sinus filter, Altivar, 50A, for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5404",
+      "recordPath": "equipment/schneider-electric-article-vw3a5404.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5404.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5405",
+      "name": "VW3A5405 — output sinus filter - 95 A - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5405",
+      "recordPath": "equipment/schneider-electric-article-vw3a5405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5405.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5406",
+      "name": "VW3A5406 — output sinus filter - 180 A - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5406",
+      "recordPath": "equipment/schneider-electric-article-vw3a5406.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5406.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a5407",
+      "name": "VW3A5407 — Altivar Process ATV600 - Uitgang sinusfilter - 305A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a5407",
+      "recordPath": "equipment/schneider-electric-article-vw3a5407.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a5407.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4411",
+      "name": "VW3A4411 — EMC radio interference input filter - 336/546 A - 125 W - 3-phase supply",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4411",
+      "recordPath": "equipment/schneider-electric-article-vw3a4411.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4411.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4425",
+      "name": "VW3A4425 — EMC input filter, Altivar, Lexium, 49A, 3 phases, 380 to 500V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4425",
+      "recordPath": "equipment/schneider-electric-article-vw3a4425.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4425.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4421",
+      "name": "VW3A4421 — EMC input filter, Altivar, Lexium, 17.6A, 1 phase, 200...240V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4421",
+      "recordPath": "equipment/schneider-electric-article-vw3a4421.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4421.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a4424",
+      "name": "VW3A4424 — additionnal EMC filter - 47 A - 3 PH",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a4424",
+      "recordPath": "equipment/schneider-electric-article-vw3a4424.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a4424.json"
     }
   ]
 }

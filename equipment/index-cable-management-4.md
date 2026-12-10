@@ -55,3 +55,6 @@
 - [OBO Bettermann: 5403099 — Stand – TrayFix set 16 S](obo-bettermann-article-5403099.md)
 - [OBO Bettermann: 5403101 — Stand – TrayFix set 10 L](obo-bettermann-article-5403101.md)
 - [OBO Bettermann: 5403102 — Stand – TrayFix set 10 S](obo-bettermann-article-5403102.md)
+- [Schneider Electric: GVSOPT018 — Galaxy VS cable kit and conduit box for 59in tall maintenance bypass cabinet](schneider-electric-article-gvsopt018.md)
+- [Schneider Electric: VW3A4432 — plate for EMC mounting, Altivar Machine ATV340, for variable speed drive size 3](schneider-electric-article-vw3a4432.md)
+- [Legrand: 0 204 29 — Kit gaine à câbles interne pour armoire XL³800 hauteur 1950mm](legrand-article-0-204-29.md)

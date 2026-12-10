@@ -878,6 +878,193 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/puls-article-uzs24-100",
       "recordPath": "equipment/puls-article-uzs24-100.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/puls-article-uzs24-100.json"
+    },
+    {
+      "id": "schneider-electric-article-gvscbc10a2",
+      "name": "GVSCBC10A2 — Classic Battery Cabinet, IEC, 1000mm wide, Config A2, Galaxy VS/VL/PX and Easy UPS 3-Phase Modular",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvscbc10a2",
+      "recordPath": "equipment/schneider-electric-article-gvscbc10a2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvscbc10a2.json"
+    },
+    {
+      "id": "schneider-electric-article-gvxcbc600p540",
+      "name": "GVXCBC600P540 — Galaxy VX Battery Cabinet, 600A, Premium 540 watt/cell batt",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvxcbc600p540",
+      "recordPath": "equipment/schneider-electric-article-gvxcbc600p540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvxcbc600p540.json"
+    },
+    {
+      "id": "schneider-electric-article-e3sbt4",
+      "name": "E3SBT4 — Battery String for Easy UPS 3S & Easy UPS 3S Pro",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-e3sbt4",
+      "recordPath": "equipment/schneider-electric-article-e3sbt4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-e3sbt4.json"
+    },
+    {
+      "id": "schneider-electric-article-e3sxr6",
+      "name": "E3SXR6 — Easy UPS 3S Empty Modular Battery Cabinet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-e3sxr6",
+      "recordPath": "equipment/schneider-electric-article-e3sxr6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-e3sxr6.json"
+    },
+    {
+      "id": "schneider-electric-article-apcrbcv203",
+      "name": "APCRBCV203 — APC Replacement Battery Cartridge, VRLA, 9Ah, 24V DC, 2-year warranty",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-apcrbcv203",
+      "recordPath": "equipment/schneider-electric-article-apcrbcv203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-apcrbcv203.json"
+    },
+    {
+      "id": "schneider-electric-article-srv240rlbp-9a",
+      "name": "SRV240RLBP-9A — APC Easy UPS On-Line SRV Battery Pack (6/10kVA) for Extended Runtime Model 240V, 2160VAh, rackmount with kit, 3U",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-srv240rlbp-9a",
+      "recordPath": "equipment/schneider-electric-article-srv240rlbp-9a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-srv240rlbp-9a.json"
+    },
+    {
+      "id": "schneider-electric-article-srv72rlbp-9a",
+      "name": "SRV72RLBP-9A — APC Easy UPS On-Line SRV 72V RM Battery Pack for 2/3 kVA Extended Runtime Model",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-srv72rlbp-9a",
+      "recordPath": "equipment/schneider-electric-article-srv72rlbp-9a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-srv72rlbp-9a.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsbt4",
+      "name": "GVSBT4 — Galaxy VS 7Ah Smart Modular Battery String",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsbt4",
+      "recordPath": "equipment/schneider-electric-article-gvsbt4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsbt4.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsbth4",
+      "name": "GVSBTH4 — Galaxy VS Smart Modular Battery String High Capacity 9Ah",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsbth4",
+      "recordPath": "equipment/schneider-electric-article-gvsbth4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsbth4.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsbthu",
+      "name": "GVSBTHU — Galaxy VS 9Ah Smart High Capacity Battery Module",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsbthu",
+      "recordPath": "equipment/schneider-electric-article-gvsbthu.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsbthu.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsbtu",
+      "name": "GVSBTU — Galaxy VS 7Ah Smart Battery Module",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsbtu",
+      "recordPath": "equipment/schneider-electric-article-gvsbtu.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsbtu.json"
+    },
+    {
+      "id": "schneider-electric-article-libsesmg16iec",
+      "name": "LIBSESMG16IEC — Galaxy Lithium-ion Battery Cabinet IEC with 16 x 2.04 kWh battery modules",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-libsesmg16iec",
+      "recordPath": "equipment/schneider-electric-article-libsesmg16iec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-libsesmg16iec.json"
+    },
+    {
+      "id": "schneider-electric-article-libsesmg17iec",
+      "name": "LIBSESMG17IEC — Galaxy Lithium-ion Battery Cabinet IEC with 17 x 2.04 kWh battery modules",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-libsesmg17iec",
+      "recordPath": "equipment/schneider-electric-article-libsesmg17iec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-libsesmg17iec.json"
+    },
+    {
+      "id": "sungrow-article-st5015ux-2h",
+      "name": "ST5015UX-2H — PowerTitan 2.0",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-2h",
+      "recordPath": "equipment/sungrow-article-st5015ux-2h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-2h.json"
+    },
+    {
+      "id": "sungrow-article-st5015ux-2h-us",
+      "name": "ST5015UX-2H-US — PowerTitan 2.0 Liquid-Cooled Battery Energy Storage System Container",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-2h-us",
+      "recordPath": "equipment/sungrow-article-st5015ux-2h-us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-2h-us.json"
+    },
+    {
+      "id": "sungrow-article-st5015ux-4h-us",
+      "name": "ST5015UX-4H-US — PowerTitan 2.0 Liquid-Cooled Battery Energy Storage System Container",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-4h-us",
+      "recordPath": "equipment/sungrow-article-st5015ux-4h-us.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-4h-us.json"
+    },
+    {
+      "id": "sungrow-article-st5015ux-s-4h",
+      "name": "ST5015UX-S-4H — PowerTitan 2.0 Liquid-Cooled Battery Energy Storage System Container",
+      "manufacturer": "Sungrow",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-s-4h",
+      "recordPath": "equipment/sungrow-article-st5015ux-s-4h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-s-4h.json"
     }
   ]
 }

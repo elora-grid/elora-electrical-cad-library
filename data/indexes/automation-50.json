@@ -1,0 +1,2758 @@
+{
+  "schemaVersion": 1,
+  "category": "automation",
+  "page": 50,
+  "entries": [
+    {
+      "id": "schneider-electric-article-atv930c16n4f",
+      "name": "ATV930C16N4F — variable speed drive, Altivar Process ATV900, floor standing ATV930, 160kW, 400 to 440V, without braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930c16n4f",
+      "recordPath": "equipment/schneider-electric-article-atv930c16n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930c16n4f.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930c25n4f",
+      "name": "ATV930C25N4F — variable speed drive, Altivar Process ATV900, floor standing ATV930, 250kW, 400 to 440V, without braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930c25n4f",
+      "recordPath": "equipment/schneider-electric-article-atv930c25n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930c25n4f.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930c31n4f",
+      "name": "ATV930C31N4F — variable speed drive, Altivar Process ATV900, floor standing ATV930, 315kW, 400 to 440V, without braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930c31n4f",
+      "recordPath": "equipment/schneider-electric-article-atv930c31n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930c31n4f.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950d11n4",
+      "name": "ATV950D11N4 — variable speed drive, Altivar Process ATV900, ATV950, 11kW, 400 to 480V, with braking unit, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950d11n4",
+      "recordPath": "equipment/schneider-electric-article-atv950d11n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950d11n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950u15n4",
+      "name": "ATV950U15N4 — variable speed drive, Altivar Process ATV900, ATV950, 1.5kW, 400 to 480V, with braking unit, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950u15n4",
+      "recordPath": "equipment/schneider-electric-article-atv950u15n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950u15n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950u22n4",
+      "name": "ATV950U22N4 — variable speed drive, Altivar Process ATV900, ATV950, 2.2kW, 400 to 480V, with braking unit, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950u22n4",
+      "recordPath": "equipment/schneider-electric-article-atv950u22n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950u22n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950u30n4",
+      "name": "ATV950U30N4 — variable speed drive, Altivar Process ATV900, ATV950, 3kW, 400 to 480V, with braking unit, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950u30n4",
+      "recordPath": "equipment/schneider-electric-article-atv950u30n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950u30n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950d30n4eu",
+      "name": "ATV950D30N4EU — variable speed drive, Altivar Process ATV900, ATV950, 30kW, 40hp, 380 to 480V, IP55, UL type12, disconnect switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950d30n4eu",
+      "recordPath": "equipment/schneider-electric-article-atv950d30n4eu.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950d30n4eu.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950u15n4eu",
+      "name": "ATV950U15N4EU — variable speed drive, Altivar Process ATV900, ATV950, 1.5kW, 2hp, 380 to 480V, IP55, UL type12, disconnect switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950u15n4eu",
+      "recordPath": "equipment/schneider-electric-article-atv950u15n4eu.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950u15n4eu.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950u40n4eu",
+      "name": "ATV950U40N4EU — variable speed drive, Altivar Process ATV900, ATV950, 4kW, 5hp, 380 to 480V, IP55, UL type12, disconnect switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950u40n4eu",
+      "recordPath": "equipment/schneider-electric-article-atv950u40n4eu.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950u40n4eu.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950u55n4eu",
+      "name": "ATV950U55N4EU — variable speed drive, Altivar Process ATV900, ATV950, 5.5kW, 7.5hp, 380 to 480V, IP55, UL type12, disconnect switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950u55n4eu",
+      "recordPath": "equipment/schneider-electric-article-atv950u55n4eu.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950u55n4eu.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950u75n4eu",
+      "name": "ATV950U75N4EU — variable speed drive, Altivar Process ATV900, ATV950, 7.5kW, 10hp, 380 to 480V, IP55, UL type12, disconnect switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950u75n4eu",
+      "recordPath": "equipment/schneider-electric-article-atv950u75n4eu.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950u75n4eu.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950u22n4eu",
+      "name": "ATV950U22N4EU — variable speed drive, Altivar Process ATV900, ATV950, 2.2kW, 3hp, 380 to 480V, IP55, UL type12, disconnect switch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950u22n4eu",
+      "recordPath": "equipment/schneider-electric-article-atv950u22n4eu.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950u22n4eu.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950u07n4e",
+      "name": "ATV950U07N4E — variable speed drive, ATV950, 0,75kW, 400/480V, w braking unit/switch, IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950u07n4e",
+      "recordPath": "equipment/schneider-electric-article-atv950u07n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950u07n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950u15n4e",
+      "name": "ATV950U15N4E — Variable speed drive. Altivar Process ATV900. ATV950. 1.5 kW. 400/480 V. w braking unit/switch. IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950u15n4e",
+      "recordPath": "equipment/schneider-electric-article-atv950u15n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950u15n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c13q4x1",
+      "name": "ATV680C13Q4X1 — Variador Compacto en armario Regenerativo ATV680 - 132/110kW - 400 V - IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c13q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c13q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c13q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c20q4x1",
+      "name": "ATV680C20Q4X1 — Altivar ATV680 Low Harm Drive Sys - variateur armoir IP23 - 200/160kW - 380V415V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c20q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c20q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c20q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c40q4x1",
+      "name": "ATV680C40Q4X1 — Variable speed drive, Altivar Process ATV600, ATV680 Low Harmonic System, 400/315kW, 400V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c40q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c40q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c40q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c45q4x1",
+      "name": "ATV680C45Q4X1 — Variable speed drive, Altivar Process ATV600, ATV680 Low Harmonic System, 450/355kW, 400V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c45q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c45q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c45q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c63q4x1",
+      "name": "ATV680C63Q4X1 — Variador de velocidad, Altivar Process ATV600, Sistema armónico bajo ATV680, 630/500 kW, 400 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c63q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c63q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c63q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930d11n4",
+      "name": "ATV930D11N4 — Variable Speed Drive, Altivar Process ATV900, ATV930, 11kW, 400 to 480V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930d11n4",
+      "recordPath": "equipment/schneider-electric-article-atv930d11n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930d11n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930d15n4",
+      "name": "ATV930D15N4 — Variador de velocidad, ATV930, 15kW, 400/480V, con unidad de frenado, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930d15n4",
+      "recordPath": "equipment/schneider-electric-article-atv930d15n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930d15n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930d18n4",
+      "name": "ATV930D18N4 — Variable Speed Drive, Altivar Process ATV900, ATV930, 18.5kW, 400 to 480V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930d18n4",
+      "recordPath": "equipment/schneider-electric-article-atv930d18n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930d18n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950d18n4u",
+      "name": "ATV950D18N4U — variable speed drive, Altivar Process ATV900, ATV950, 18.5kW, 25hp, 380 to 480V, IP55, UL type 12",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950d18n4u",
+      "recordPath": "equipment/schneider-electric-article-atv950d18n4u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950d18n4u.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950d22n4u",
+      "name": "ATV950D22N4U — Frequenzumrichter, ATV950, 22kW/30HP, 380.480V, IP55/UL type 12",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950d22n4u",
+      "recordPath": "equipment/schneider-electric-article-atv950d22n4u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950d22n4u.json"
+    },
+    {
+      "id": "schneider-electric-article-atv950u55n4u",
+      "name": "ATV950U55N4U — Altivar Process - variateur de vitesse - 5,5kW - 400/480 - IP55 - Ul Type 12",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv950u55n4u",
+      "recordPath": "equipment/schneider-electric-article-atv950u55n4u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv950u55n4u.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a8120",
+      "name": "VW3A8120 — simple loader tool, Altivar, Easy Altivar, for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a8120",
+      "recordPath": "equipment/schneider-electric-article-vw3a8120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a8120.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3g22101",
+      "name": "VW3G22101 — remote terminal - ATS22 - for soft starter for asynchronous motor - IP54",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3g22101",
+      "recordPath": "equipment/schneider-electric-article-vw3g22101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3g22101.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u04m3c",
+      "name": "ATV320U04M3C — variable speed drive, Altivar Machine ATV320, 0.37kW, 200 to 240V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u04m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320u04m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u04m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u06m3c",
+      "name": "ATV320U06M3C — variable speed drive, ATV320, 0.55 kW, 200…240 V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u06m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320u06m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u06m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u11m3c",
+      "name": "ATV320U11M3C — Frekvensomriktare, Altivar 320, 1.1 kW, 6.9 Amp, 200 - 240 V, 3 fas, Kompakt, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u11m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320u11m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u11m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u15m3c",
+      "name": "ATV320U15M3C — variable speed drive, Altivar Machine ATV320, 1.5kW, 200 to 240V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u15m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320u15m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u15m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u22m3c",
+      "name": "ATV320U22M3C — variable speed drive, Altivar Machine ATV320, 2.2kW, 200 to 240V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u22m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320u22m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u22m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u55m3c",
+      "name": "ATV320U55M3C — variable speed drive, Altivar Machine ATV320, 5.5kW, 200 to 240V, 3 phases, compact",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u55m3c",
+      "recordPath": "equipment/schneider-electric-article-atv320u55m3c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u55m3c.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3620",
+      "name": "VW3A3620 — speed monitoring module - RS422 - 5V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3620",
+      "recordPath": "equipment/schneider-electric-article-vw3a3620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3620.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7606r07",
+      "name": "VW3A7606R07 — braking resistor - 72 ohm - 200 W - cable 0.75 m - IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7606r07",
+      "recordPath": "equipment/schneider-electric-article-vw3a7606r07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7606r07.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7608r07",
+      "name": "VW3A7608R07 — braking resistor - 100 Ohm - 100 W - cable 0.75 m - IP65",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7608r07",
+      "recordPath": "equipment/schneider-electric-article-vw3a7608r07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7608r07.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7701",
+      "name": "VW3A7701 — braking resistor - IP 20 - 100 Ohm - 50 W",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7701",
+      "recordPath": "equipment/schneider-electric-article-vw3a7701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7701.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7702",
+      "name": "VW3A7702 — braking resistor - IP 20 - 60 Ohm - 100 W",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7702",
+      "recordPath": "equipment/schneider-electric-article-vw3a7702.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7702.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0470",
+      "name": "FR-E820-0470 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0470",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0470.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0470.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e840-0380",
+      "name": "FR-E840-0380 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e840-0380",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e840-0380.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e840-0380.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a8ap",
+      "name": "FR-A8AP — Mitsubishi Electric inverter encoder option",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a8ap",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a8ap.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a8ap.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a8ar",
+      "name": "FR-A8AR — Mitsubishi Electric inverter relay output option",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a8ar",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a8ar.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a8ar.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a8ax",
+      "name": "FR-A8AX — Mitsubishi Electric inverter digital input option",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a8ax",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a8ax.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a8ax.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a8ay",
+      "name": "FR-A8AY — Mitsubishi Electric inverter output option",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a8ay",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a8ay.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a8ay.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-cs84-050-60",
+      "name": "FR-CS84-050-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-cs84-050-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-cs84-050-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-cs84-050-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-du08",
+      "name": "FR-DU08 — Mitsubishi Electric inverter operation panel",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-du08",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-du08.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-du08.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-pu07",
+      "name": "FR-PU07 — Mitsubishi Electric inverter parameter unit",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-pu07",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-pu07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-pu07.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-0-75k-1",
+      "name": "FR-A820-0.75K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-0-75k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-0-75k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-0-75k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-1-5k-1",
+      "name": "FREQROL FR-A820-1.5K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-1-5k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-1-5k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-1-5k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-2-2k-1",
+      "name": "FREQROL FR-A820-2.2K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-2-2k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-2-2k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-2-2k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-3-7k-1",
+      "name": "FREQROL FR-A820-3.7K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-3-7k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-3-7k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-3-7k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-5-5k-1",
+      "name": "FREQROL FR-A820-5.5K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-5-5k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-5-5k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-5-5k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-7-5k-1",
+      "name": "FREQROL FR-A820-7.5K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-7-5k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-7-5k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-7-5k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840m",
+      "name": "FR-A840M — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840m",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840m.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a842-crn",
+      "name": "FR-A842-CRN — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a842-crn",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a842-crn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a842-crn.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a842",
+      "name": "FR-A842 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a842",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a842.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a842.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a842-p",
+      "name": "FR-A842-P — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a842-p",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a842-p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a842-p.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a842-r2r",
+      "name": "FR-A842-R2R — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a842-r2r",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a842-r2r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a842-r2r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a846",
+      "name": "FR-A846 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a846",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a846.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a846.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f820-00046-e3-n6",
+      "name": "FR-F820-00046-E3-N6 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f820-00046-e3-n6",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f820-00046-e3-n6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f820-00046-e3-n6.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f820-01250-e3-n6",
+      "name": "FR-F820-01250-E3-N6 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f820-01250-e3-n6",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f820-01250-e3-n6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f820-01250-e3-n6.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f842-07700-e2-60",
+      "name": "FR-F842-07700-E2-60 — Mitsubishi Electric variable frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f842-07700-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f842-07700-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f842-07700-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00310-e2-60",
+      "name": "FR-F840-00310-E2-60 — Mitsubishi Electric variable frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00310-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00310-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00310-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-01800-e2-60",
+      "name": "FR-F840-01800-E2-60 — Mitsubishi Electric variable frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-01800-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-01800-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-01800-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e840-0095",
+      "name": "FR-E840-0095 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e840-0095",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e840-0095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e840-0095.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e840-0120",
+      "name": "FR-E840-0120 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e840-0120",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e840-0120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e840-0120.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e840-0170",
+      "name": "FR-E840-0170 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e840-0170",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e840-0170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e840-0170.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e840-0230",
+      "name": "FR-E840-0230 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e840-0230",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e840-0230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e840-0230.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e840-0300",
+      "name": "FR-E840-0300 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e840-0300",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e840-0300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e840-0300.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e840-0440",
+      "name": "FR-E840-0440 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e840-0440",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e840-0440.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e840-0440.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e860-0017",
+      "name": "FR-E860-0017 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e860-0017",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e860-0017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e860-0017.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e860-0027",
+      "name": "FR-E860-0027 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e860-0027",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e860-0027.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e860-0027.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e860-0061",
+      "name": "FR-E860-0061 — FREQROL-E800",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e860-0061",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e860-0061.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e860-0061.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e860-0090",
+      "name": "FR-E860-0090 — FREQROL-E800",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e860-0090",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e860-0090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e860-0090.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e860-0120",
+      "name": "FR-E860-0120 — FREQROL-E800",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e860-0120",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e860-0120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e860-0120.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e810w-0008",
+      "name": "FR-E810W-0008 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e810w-0008",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e810w-0008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e810w-0008.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e810w-0015",
+      "name": "FR-E810W-0015 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e810w-0015",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e810w-0015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e810w-0015.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e810w-0030",
+      "name": "FR-E810W-0030 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e810w-0030",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e810w-0030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e810w-0030.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e810w-0050",
+      "name": "FR-E810W-0050 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e810w-0050",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e810w-0050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e810w-0050.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820s-0008",
+      "name": "FR-E820S-0008 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820s-0008",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820s-0008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820s-0008.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720-0-1k",
+      "name": "FR-D720-0.1K — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720-0-1k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720-0-1k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720-0-1k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720-0-4k",
+      "name": "FR-D720-0.4K — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720-0-4k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720-0-4k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720-0-4k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720-0-75k",
+      "name": "FR-D720-0.75K — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720-0-75k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720-0-75k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720-0-75k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720-2-2k",
+      "name": "FR-D720-2.2K — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720-2-2k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720-2-2k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720-2-2k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720-3-7k",
+      "name": "FR-D720-3.7K — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720-3-7k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720-3-7k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720-3-7k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720-5-5k",
+      "name": "FR-D720-5.5K — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720-5-5k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720-5-5k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720-5-5k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720-7-5k",
+      "name": "FR-D720-7.5K — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720-7-5k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720-7-5k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720-7-5k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720s-008sc-ec",
+      "name": "FR-D720S-008SC-EC — Mitsubishi Electric inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720s-008sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720s-008sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720s-008sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720s-014sc-ec",
+      "name": "FR-D720S-014SC-EC — Mitsubishi Electric inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720s-014sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720s-014sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720s-014sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720s-025sc-ec",
+      "name": "FR-D720S-025SC-EC — Mitsubishi Electric inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720s-025sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720s-025sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720s-025sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720s-042sc-ec",
+      "name": "FR-D720S-042SC-EC — Mitsubishi Electric inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720s-042sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720s-042sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720s-042sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720s-070sc-ec",
+      "name": "FR-D720S-070SC-EC — Mitsubishi Electric inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720s-070sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720s-070sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720s-070sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d720s-100sc-ec",
+      "name": "FR-D720S-100SC-EC — Mitsubishi Electric inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d720s-100sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d720s-100sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d720s-100sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d740-012sc-ec",
+      "name": "FR-D740-012SC-EC — Mitsubishi Electric inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d740-012sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d740-012sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d740-012sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d740-022sc-ec",
+      "name": "FR-D740-022SC-EC — Mitsubishi Electric inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d740-022sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d740-022sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d740-022sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d740-050sc-ec",
+      "name": "FR-D740-050SC-EC — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d740-050sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d740-050sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d740-050sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d740-080sc-ec",
+      "name": "FR-D740-080SC-EC — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d740-080sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d740-080sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d740-080sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d740-120sc-ec",
+      "name": "FR-D740-120SC-EC — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d740-120sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d740-120sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d740-120sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d740-160sc-ec",
+      "name": "FR-D740-160SC-EC — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d740-160sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d740-160sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d740-160sc-ec.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a8apa",
+      "name": "FR-A8APA — Mitsubishi Electric encoder plug-in option",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a8apa",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a8apa.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a8apa.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-00046-na",
+      "name": "FR-F720-00046-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-00046-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-00046-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-00046-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-00077-na",
+      "name": "FR-F720-00077-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-00077-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-00077-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-00077-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-00105-na",
+      "name": "FR-F720-00105-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-00105-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-00105-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-00105-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-00167-na",
+      "name": "FR-F720-00167-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-00167-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-00167-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-00167-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-00250-na",
+      "name": "FR-F720-00250-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-00250-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-00250-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-00250-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-00340-na",
+      "name": "FR-F720-00340-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-00340-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-00340-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-00340-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-00490-na",
+      "name": "FR-F720-00490-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-00490-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-00490-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-00490-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-00630-na",
+      "name": "FR-F720-00630-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-00630-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-00630-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-00630-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-00770-na",
+      "name": "FR-F720-00770-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-00770-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-00770-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-00770-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-00930-na",
+      "name": "FR-F720-00930-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-00930-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-00930-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-00930-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-01250-na",
+      "name": "FR-F720-01250-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-01250-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-01250-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-01250-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-01540-na",
+      "name": "FR-F720-01540-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-01540-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-01540-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-01540-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-01870-na",
+      "name": "FR-F720-01870-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-01870-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-01870-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-01870-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-02330-na",
+      "name": "FR-F720-02330-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-02330-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-02330-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-02330-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-03160-na",
+      "name": "FR-F720-03160-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-03160-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-03160-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-03160-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-03800-na",
+      "name": "FR-F720-03800-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-03800-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-03800-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-03800-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f720-04750-na",
+      "name": "FR-F720-04750-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f720-04750-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f720-04750-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f720-04750-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f740-00023-na",
+      "name": "FR-F740-00023-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f740-00023-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f740-00023-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f740-00023-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f740-00038-na",
+      "name": "FR-F740-00038-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f740-00038-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f740-00038-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f740-00038-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f740-00052-na",
+      "name": "FR-F740-00052-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f740-00052-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f740-00052-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f740-00052-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f740-00083-na",
+      "name": "FR-F740-00083-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f740-00083-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f740-00083-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f740-00083-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f740-00126-na",
+      "name": "FR-F740-00126-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f740-00126-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f740-00126-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f740-00126-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f740-00170-na",
+      "name": "FR-F740-00170-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f740-00170-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f740-00170-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f740-00170-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f740-00250-na",
+      "name": "FR-F740-00250-NA — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f740-00250-na",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f740-00250-na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f740-00250-na.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f842-09620-e2-60",
+      "name": "FR-F842-09620-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f842-09620-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f842-09620-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f842-09620-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f842-10940-e2-60",
+      "name": "FR-F842-10940-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f842-10940-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f842-10940-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f842-10940-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d740-036sc-ec",
+      "name": "FR-D740-036SC-EC — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d740-036sc-ec",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d740-036sc-ec.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d740-036sc-ec.json"
+    },
+    {
+      "id": "danfoss-article-131b4997",
+      "name": "131B4997 — FC-102P7K5T4E20H2XXXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4997",
+      "recordPath": "equipment/danfoss-article-131b4997.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4997.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0008",
+      "name": "FR-E820-0008 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0008",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0008.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0015",
+      "name": "FR-E820-0015 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0015",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0015.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0030",
+      "name": "FR-E820-0030 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0030",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0030.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0050",
+      "name": "FR-E820-0050 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0050",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0050.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0080",
+      "name": "FR-E820-0080 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0080",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0080.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-e820-0110",
+      "name": "FR-E820-0110 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-e820-0110",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-e820-0110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-e820-0110.json"
+    },
+    {
+      "id": "danfoss-article-131f5456",
+      "name": "131F5456 — VLT® HVAC Drive FC- 102, (P18K) 18.5 KW / 25 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, B3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f5456",
+      "recordPath": "equipment/danfoss-article-131f5456.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f5456.json"
+    },
+    {
+      "id": "danfoss-article-131h2924",
+      "name": "131H2924 — VLT® HVAC Drive FC- 102, (P18K) 18.5 KW / 25 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, B3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131h2924",
+      "recordPath": "equipment/danfoss-article-131h2924.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131h2924.json"
+    },
+    {
+      "id": "danfoss-article-131b4272",
+      "name": "131B4272 — VLT® HVAC Drive FC- 102, (P22K) 22 KW / 30 HP, Three phase, 380 - 480 VAC, IP55 / Type 12, B2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4272",
+      "recordPath": "equipment/danfoss-article-131b4272.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4272.json"
+    },
+    {
+      "id": "danfoss-article-131b5665",
+      "name": "131B5665 — VLT® HVAC Drive FC- 102, (P22K) 22 KW / 30 HP, Three phase, 380 - 480 VAC, IP55 / Type12 Backplate, B2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b5665",
+      "recordPath": "equipment/danfoss-article-131b5665.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b5665.json"
+    },
+    {
+      "id": "danfoss-article-131f0187",
+      "name": "131F0187 — VLT® HVAC Drive FC- 102, (P15K) 15 KW / 20 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, B3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f0187",
+      "recordPath": "equipment/danfoss-article-131f0187.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f0187.json"
+    },
+    {
+      "id": "danfoss-article-131f5454",
+      "name": "131F5454 — VLT® HVAC Drive FC-102, 30 kW / 40 HP, three phase, 380–480 VAC, IP20 / chassis, B4",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f5454",
+      "recordPath": "equipment/danfoss-article-131f5454.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f5454.json"
+    },
+    {
+      "id": "danfoss-article-131b4978",
+      "name": "131B4978 — VLT® HVAC Drive FC- 102, (P30K) 30 KW / 40 HP, Three phase, 380 - 480 VAC, IP21 / Type 1, B2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4978",
+      "recordPath": "equipment/danfoss-article-131b4978.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4978.json"
+    },
+    {
+      "id": "danfoss-article-131b9894",
+      "name": "131B9894 — FC-102P37KT4P21H2XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b9894",
+      "recordPath": "equipment/danfoss-article-131b9894.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b9894.json"
+    },
+    {
+      "id": "danfoss-article-131f0342",
+      "name": "131F0342 — FC-102P75KT4E20H1XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f0342",
+      "recordPath": "equipment/danfoss-article-131f0342.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f0342.json"
+    },
+    {
+      "id": "danfoss-article-131g5086",
+      "name": "131G5086 — FC-102P75KT4E20H2XGXXXXSXXXXAXBKCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131g5086",
+      "recordPath": "equipment/danfoss-article-131g5086.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131g5086.json"
+    },
+    {
+      "id": "danfoss-article-131g9739",
+      "name": "131G9739 — FC-102P75KT4E20H2TGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131g9739",
+      "recordPath": "equipment/danfoss-article-131g9739.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131g9739.json"
+    },
+    {
+      "id": "danfoss-article-134u3012",
+      "name": "134U3012 — VLT® Midi Drive FC- 280, 3.0 kW / 4.0 HP, Three phase 380-480 VAC, IP20 / Chassis, K2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u3012",
+      "recordPath": "equipment/danfoss-article-134u3012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u3012.json"
+    },
+    {
+      "id": "danfoss-article-134u3013",
+      "name": "134U3013 — VLT® Midi Drive FC- 280, 4.0 kW / 5.0 HP, Three phase 380-480 VAC, IP20 / Chassis, K2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u3013",
+      "recordPath": "equipment/danfoss-article-134u3013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u3013.json"
+    },
+    {
+      "id": "danfoss-article-134u7752",
+      "name": "134U7752 — VLT® Midi Drive FC- 280, 7.5 kW / 10 HP, Three phase 380-480 VAC, IP20 / Chassis, K3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7752",
+      "recordPath": "equipment/danfoss-article-134u7752.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7752.json"
+    },
+    {
+      "id": "danfoss-article-134u7777",
+      "name": "134U7777 — VLT® Midi Drive FC- 280, 5.5 kW / 7.5 HP, Three phase 380-480 VAC, IP20 / Chassis, K2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7777",
+      "recordPath": "equipment/danfoss-article-134u7777.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7777.json"
+    },
+    {
+      "id": "danfoss-article-134u7778",
+      "name": "134U7778 — VLT® Midi Drive FC- 280, 7.5 kW / 10 HP, Three phase 380-480 VAC, IP20 / Chassis, K3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7778",
+      "recordPath": "equipment/danfoss-article-134u7778.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7778.json"
+    },
+    {
+      "id": "danfoss-article-134u7943",
+      "name": "134U7943 — VLT® Midi Drive FC- 280, 0.55 kW / 0.75 HP, Three phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7943",
+      "recordPath": "equipment/danfoss-article-134u7943.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7943.json"
+    },
+    {
+      "id": "danfoss-article-134u7948",
+      "name": "134U7948 — VLT® Midi Drive FC- 280, 3.7 kW / 5.0 HP, Three phase 200-240 VAC, IP20 / Chassis, K3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7948",
+      "recordPath": "equipment/danfoss-article-134u7948.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7948.json"
+    },
+    {
+      "id": "danfoss-article-134u7963",
+      "name": "134U7963 — VLT® Midi Drive FC- 280",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7963",
+      "recordPath": "equipment/danfoss-article-134u7963.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7963.json"
+    },
+    {
+      "id": "danfoss-article-134u7964",
+      "name": "134U7964 — VLT® Midi Drive FC- 280",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7964",
+      "recordPath": "equipment/danfoss-article-134u7964.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7964.json"
+    },
+    {
+      "id": "danfoss-article-134u7965",
+      "name": "134U7965 — VLT® Midi Drive FC- 280",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7965",
+      "recordPath": "equipment/danfoss-article-134u7965.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7965.json"
+    },
+    {
+      "id": "danfoss-article-134u7969",
+      "name": "134U7969 — VLT® Midi Drive FC- 280",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7969",
+      "recordPath": "equipment/danfoss-article-134u7969.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7969.json"
+    },
+    {
+      "id": "danfoss-article-134u7973",
+      "name": "134U7973 — VLT® Midi Drive FC- 280, 3.7 kW / 5.0 HP, Three phase 200-240 VAC, IP20 / Chassis, K3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7973",
+      "recordPath": "equipment/danfoss-article-134u7973.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7973.json"
+    },
+    {
+      "id": "danfoss-article-134x3059",
+      "name": "134X3059 — VLT® Midi Drive FC- 280, 0.55 kW / 0.75 HP, Single phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x3059",
+      "recordPath": "equipment/danfoss-article-134x3059.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x3059.json"
+    },
+    {
+      "id": "danfoss-article-134x3061",
+      "name": "134X3061 — VLT® Midi Drive FC- 280, 1.1 kW / 1.5 HP, Single phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x3061",
+      "recordPath": "equipment/danfoss-article-134x3061.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x3061.json"
+    },
+    {
+      "id": "danfoss-article-134x3062",
+      "name": "134X3062 — VLT® Midi Drive FC- 280, 1.5 kW / 2.0 HP, Single phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x3062",
+      "recordPath": "equipment/danfoss-article-134x3062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x3062.json"
+    },
+    {
+      "id": "danfoss-article-134x3066",
+      "name": "134X3066 — VLT® Midi Drive FC- 280, 0.75 kW / 1.0 HP, Single phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x3066",
+      "recordPath": "equipment/danfoss-article-134x3066.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x3066.json"
+    },
+    {
+      "id": "danfoss-article-134x3070",
+      "name": "134X3070 — FC-280PK37S2E20H1XXCXXXSXXXXAL",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x3070",
+      "recordPath": "equipment/danfoss-article-134x3070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x3070.json"
+    },
+    {
+      "id": "danfoss-article-134x3071",
+      "name": "134X3071 — VLT® Midi Drive FC- 280, 0.55 kW / 0.75 HP, Single phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x3071",
+      "recordPath": "equipment/danfoss-article-134x3071.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x3071.json"
+    },
+    {
+      "id": "danfoss-article-134x3072",
+      "name": "134X3072 — VLT® Midi Drive FC- 280, 0.75 kW / 1.0 HP, Single phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x3072",
+      "recordPath": "equipment/danfoss-article-134x3072.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x3072.json"
+    },
+    {
+      "id": "danfoss-article-135n1840",
+      "name": "135N1840 — VLT® Midi Drive FC- 280, 1.5 kW / 2.0 HP, Three phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135n1840",
+      "recordPath": "equipment/danfoss-article-135n1840.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135n1840.json"
+    },
+    {
+      "id": "danfoss-article-136l2246",
+      "name": "136L2246 — VLT® Midi Drive FC- 280, 0.55 kW / 0.75 HP, Single phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136l2246",
+      "recordPath": "equipment/danfoss-article-136l2246.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136l2246.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-02330-e1-60",
+      "name": "FR-A820-02330-E1-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-02330-e1-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-02330-e1-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-02330-e1-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00023-e2-60",
+      "name": "FR-F840-00023-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00023-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00023-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00023-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00038-e2-60",
+      "name": "FR-F840-00038-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00038-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00038-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00038-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00052-e2-60",
+      "name": "FR-F840-00052-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00052-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00052-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00052-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00083-e2-60",
+      "name": "FR-F840-00083-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00083-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00083-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00083-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00126-e2-60",
+      "name": "FR-F840-00126-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00126-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00126-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00126-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00170-e2-60",
+      "name": "FR-F840-00170-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00170-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00170-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00170-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00250-e2-60",
+      "name": "FR-F840-00250-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00250-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00250-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00250-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00380-e2-60",
+      "name": "FR-F840-00380-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00380-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00380-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00380-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00470-e2-60",
+      "name": "FR-F840-00470-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00470-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00470-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00470-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f840-00620-e2-60",
+      "name": "FR-F840-00620-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f840-00620-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f840-00620-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f840-00620-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-00930-e2-60",
+      "name": "FR-A840-00930-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-00930-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-00930-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-00930-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-02160-e2-60crn",
+      "name": "FR-A840-02160-E2-60CRN — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-02160-e2-60crn",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-02160-e2-60crn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-02160-e2-60crn.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-02600-e2-60crn",
+      "name": "FR-A840-02600-E2-60CRN — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-02600-e2-60crn",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-02600-e2-60crn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-02600-e2-60crn.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-03250-e2-60crn",
+      "name": "FR-A840-03250-E2-60CRN — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-03250-e2-60crn",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-03250-e2-60crn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-03250-e2-60crn.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-03610-e2-60crn",
+      "name": "FR-A840-03610-E2-60CRN — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-03610-e2-60crn",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-03610-e2-60crn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-03610-e2-60crn.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-04320-e2-60crn",
+      "name": "FR-A840-04320-E2-60CRN — Mitsubishi Electric frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-04320-e2-60crn",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-04320-e2-60crn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-04320-e2-60crn.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-04810-e2-60",
+      "name": "FR-A840-04810-E2-60 — Mitsubishi Electric frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-04810-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-04810-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-04810-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-04810-e2-60lc",
+      "name": "FR-A840-04810-E2-60LC — Mitsubishi Electric liquid-cooled frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-04810-e2-60lc",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-04810-e2-60lc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-04810-e2-60lc.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-05470-e2-60",
+      "name": "FR-A840-05470-E2-60 — Mitsubishi Electric frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-05470-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-05470-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-05470-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-05470-e2-60lc",
+      "name": "FR-A840-05470-E2-60LC — Mitsubishi Electric liquid-cooled frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-05470-e2-60lc",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-05470-e2-60lc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-05470-e2-60lc.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-06100-e2-60",
+      "name": "FR-A840-06100-E2-60 — Mitsubishi Electric frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-06100-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-06100-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-06100-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-06100-e2-60lc",
+      "name": "FR-A840-06100-E2-60LC — Mitsubishi Electric variable frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-06100-e2-60lc",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-06100-e2-60lc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-06100-e2-60lc.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-06830-e2-60",
+      "name": "FR-A840-06830-E2-60 — Mitsubishi Electric variable frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-06830-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-06830-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-06830-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840m-03630-e2-60",
+      "name": "FR-A840M-03630-E2-60 — Mitsubishi Electric variable frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840m-03630-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840m-03630-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840m-03630-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840m-04540-e2-60",
+      "name": "FR-A840M-04540-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840m-04540-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840m-04540-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840m-04540-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-03160-e1-60",
+      "name": "FR-A820-03160-E1-60 — Mitsubishi Electric variable frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-03160-e1-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-03160-e1-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-03160-e1-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-11k-1",
+      "name": "FR-A820-11K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-11k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-11k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-11k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-15k-1",
+      "name": "FR-A820-15K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-15k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-15k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-15k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-00023-e2-60r2r",
+      "name": "FR-A840-00023-E2-60R2R — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-00023-e2-60r2r",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-00023-e2-60r2r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-00023-e2-60r2r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-00052-e2-60r2r",
+      "name": "FR-A840-00052-E2-60R2R — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-00052-e2-60r2r",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-00052-e2-60r2r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-00052-e2-60r2r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-00126-e2-60r2r",
+      "name": "FR-A840-00126-E2-60R2R — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-00126-e2-60r2r",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-00126-e2-60r2r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-00126-e2-60r2r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-00250-e2-60r2r",
+      "name": "FR-A840-00250-E2-60R2R — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-00250-e2-60r2r",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-00250-e2-60r2r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-00250-e2-60r2r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-00310-e2-60r2r",
+      "name": "FR-A840-00310-E2-60R2R — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-00310-e2-60r2r",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-00310-e2-60r2r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-00310-e2-60r2r.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-00250-e2-60",
+      "name": "FR-A840-00250-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-00250-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-00250-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-00250-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f842-08660-e2-60",
+      "name": "FR-F842-08660-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f842-08660-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f842-08660-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f842-08660-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f842-12120-e2-60",
+      "name": "FR-F842-12120-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f842-12120-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f842-12120-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f842-12120-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f846-02160-e2-60l2",
+      "name": "FR-F846-02160-E2-60L2 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f846-02160-e2-60l2",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f846-02160-e2-60l2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f846-02160-e2-60l2.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f846-02600-e2-60l2",
+      "name": "FR-F846-02600-E2-60L2 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f846-02600-e2-60l2",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f846-02600-e2-60l2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f846-02600-e2-60l2.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f846-03250-e2-60l2",
+      "name": "FR-F846-03250-E2-60L2 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f846-03250-e2-60l2",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f846-03250-e2-60l2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f846-03250-e2-60l2.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-f846-03610-e2-60l2",
+      "name": "FR-F846-03610-E2-60L2 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-f846-03610-e2-60l2",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-f846-03610-e2-60l2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-f846-03610-e2-60l2.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-03250-e2-60lc",
+      "name": "FR-A840-03250-E2-60LC — Mitsubishi Electric liquid-cooled frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-03250-e2-60lc",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-03250-e2-60lc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-03250-e2-60lc.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-01800-e2-60",
+      "name": "FR-A840-01800-E2-60 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-01800-e2-60",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-01800-e2-60.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-01800-e2-60.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-00250-e2-60crn",
+      "name": "FR-A840-00250-E2-60CRN — Mitsubishi Electric crane frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-00250-e2-60crn",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-00250-e2-60crn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-00250-e2-60crn.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-01800-e2-60crn",
+      "name": "FR-A840-01800-E2-60CRN — Mitsubishi Electric crane frequency inverter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-01800-e2-60crn",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-01800-e2-60crn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-01800-e2-60crn.json"
+    },
+    {
+      "id": "danfoss-article-131f3238",
+      "name": "131F3238 — VLT® HVAC Drive FC-102, (P4K0) 4.0 kW / 5.0 HP, three phase, 380–480 VAC, (E20) IP20 / chassis, A2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f3238",
+      "recordPath": "equipment/danfoss-article-131f3238.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f3238.json"
+    },
+    {
+      "id": "danfoss-article-131b4593",
+      "name": "131B4593 — FC-102P7K5T4E55H2XNXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b4593",
+      "recordPath": "equipment/danfoss-article-131b4593.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b4593.json"
+    },
+    {
+      "id": "danfoss-article-132x9096",
+      "name": "132X9096 — VLT® HVAC Drive FC- 102, (P11K) 11 KW / 15 HP, 3-Phasig, 380 - 480 VAC, IP55 / Typ 12, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132x9096",
+      "recordPath": "equipment/danfoss-article-132x9096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132x9096.json"
+    },
+    {
+      "id": "danfoss-article-131f6631",
+      "name": "131F6631 — VLT® HVAC Drive FC- 102, (P15K) 15 KW / 20 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, B3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f6631",
+      "recordPath": "equipment/danfoss-article-131f6631.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f6631.json"
+    },
+    {
+      "id": "danfoss-article-131h0122",
+      "name": "131H0122 — FC-102P15KT4E20H2XGXXXXSXXXXAJBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131h0122",
+      "recordPath": "equipment/danfoss-article-131h0122.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131h0122.json"
+    },
+    {
+      "id": "danfoss-article-131b3319",
+      "name": "131B3319 — FC-102P15KT4P55H1XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3319",
+      "recordPath": "equipment/danfoss-article-131b3319.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3319.json"
+    },
+    {
+      "id": "danfoss-article-131f6627",
+      "name": "131F6627 — VLT® HVAC Drive FC- 102, (P45K) 45 KW / 60 HP, Three phase, 380 - 480 VAC, (E20) IP20 / Chassis, C3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f6627",
+      "recordPath": "equipment/danfoss-article-131f6627.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f6627.json"
+    },
+    {
+      "id": "danfoss-article-134l0115",
+      "name": "134L0115 — VLT® HVAC Drive FC- 102, (P45K) 45 KW / 60 HP, Three phase, 380 - 480 VAC, IP55 / Type12 Backplate, C1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134l0115",
+      "recordPath": "equipment/danfoss-article-134l0115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134l0115.json"
+    },
+    {
+      "id": "danfoss-article-131h3268",
+      "name": "131H3268 — FC-102P90KT4E20H2XGCXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131h3268",
+      "recordPath": "equipment/danfoss-article-131h3268.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131h3268.json"
+    },
+    {
+      "id": "danfoss-article-131b7632",
+      "name": "131B7632 — VLT® HVAC Drive FC-102, 3.0 kW, 200–240 VAC, IP20, A3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b7632",
+      "recordPath": "equipment/danfoss-article-131b7632.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b7632.json"
+    },
+    {
+      "id": "danfoss-article-134f8456",
+      "name": "134F8456 — FC-102N110T4E20H2XGC7XXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f8456",
+      "recordPath": "equipment/danfoss-article-134f8456.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f8456.json"
+    },
+    {
+      "id": "danfoss-article-131b8872",
+      "name": "131B8872 — VLT® AQUA Drive FC-202",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8872",
+      "recordPath": "equipment/danfoss-article-131b8872.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8872.json"
+    },
+    {
+      "id": "danfoss-article-131b8878",
+      "name": "131B8878 — VLT® AQUA Drive FC- 202, 0,55kW, Trifásica, 380-480V CA, IP20, A2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8878",
+      "recordPath": "equipment/danfoss-article-131b8878.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8878.json"
+    },
+    {
+      "id": "danfoss-article-131f3061",
+      "name": "131F3061 — FC-202P11KT4E20H2XXXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f3061",
+      "recordPath": "equipment/danfoss-article-131f3061.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f3061.json"
+    },
+    {
+      "id": "danfoss-article-131g9933",
+      "name": "131G9933 — FC-202P11KT4E20H1TGXXXXSXXXXANBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131g9933",
+      "recordPath": "equipment/danfoss-article-131g9933.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131g9933.json"
+    },
+    {
+      "id": "danfoss-article-131b8886",
+      "name": "131B8886 — FC-202PK75T4E20H2XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8886",
+      "recordPath": "equipment/danfoss-article-131b8886.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8886.json"
+    },
+    {
+      "id": "danfoss-article-131f6765",
+      "name": "131F6765 — FC-202P22KT4E20H2XGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131f6765",
+      "recordPath": "equipment/danfoss-article-131f6765.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131f6765.json"
+    },
+    {
+      "id": "danfoss-article-131g6777",
+      "name": "131G6777 — FC-202P30KT4E20H2TGXXXXSXXXXAXBXCXXXXDX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131g6777",
+      "recordPath": "equipment/danfoss-article-131g6777.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131g6777.json"
+    },
+    {
+      "id": "danfoss-article-132x0002",
+      "name": "132X0002 — VACON0100-3L-0072-5-FLOW+SBF4+SRBT+DPAP+FBIE",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132x0002",
+      "recordPath": "equipment/danfoss-article-132x0002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132x0002.json"
+    },
+    {
+      "id": "danfoss-article-136f6191",
+      "name": "136F6191 — VACON0100-3L-0087-5-FLOW+SDE3+FL04+DPAP+DLRU+GNUL",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136f6191",
+      "recordPath": "equipment/danfoss-article-136f6191.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136f6191.json"
+    },
+    {
+      "id": "danfoss-article-135n4933",
+      "name": "135N4933 — VACON 100 FLOW, 380-500 Vac, 87 Amp, IP54/NEMA12, Frame 07",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135n4933",
+      "recordPath": "equipment/danfoss-article-135n4933.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135n4933.json"
+    },
+    {
+      "id": "danfoss-article-137h4068",
+      "name": "137H4068 — VACON 100 FLOW, 525-690 Vac, 208 Amp, IP54/NEMA12, Frame 09",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-137h4068",
+      "recordPath": "equipment/danfoss-article-137h4068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-137h4068.json"
+    },
+    {
+      "id": "danfoss-article-136f8764",
+      "name": "136F8764 — VACON0100-3L-0038-5-FLOW-R02+IP54+DPAP",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136f8764",
+      "recordPath": "equipment/danfoss-article-136f8764.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136f8764.json"
+    },
+    {
+      "id": "danfoss-article-134u2184",
+      "name": "134U2184 — VLT® Midi Drive FC- 280, 0.37 kW / 0.50 HP, Three phase 380-480 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u2184",
+      "recordPath": "equipment/danfoss-article-134u2184.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u2184.json"
+    },
+    {
+      "id": "danfoss-article-131b1067",
+      "name": "131B1067 — VLT® AutomationDrive FC- 302, (P7K5) 7.5 KW / 10 HP, Three phase, 380 - 500 VAC, IP55 / Type 12, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1067",
+      "recordPath": "equipment/danfoss-article-131b1067.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1067.json"
+    },
+    {
+      "id": "danfoss-article-131b2022",
+      "name": "131B2022 — VLT® AutomationDrive FC- 302, 0.55 KW / 0.75 HP, Three phase, 380 - 500 VAC, IP55 / Type 12, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b2022",
+      "recordPath": "equipment/danfoss-article-131b2022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b2022.json"
+    },
+    {
+      "id": "danfoss-article-131b3149",
+      "name": "131B3149 — VLT® AutomationDrive FC- 302, (P5K5) 5.5 KW / 7.5 HP, Three phase, 380 - 500 VAC, IP55 / Type 12, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3149",
+      "recordPath": "equipment/danfoss-article-131b3149.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3149.json"
+    },
+    {
+      "id": "danfoss-article-134f0292",
+      "name": "134F0292 — VLT® AutomationDrive FC- 302, (N90K) 90 KW / 125 HP, Three phase, 380 - 500 VAC, (E20) IP20 / Chassis, D3H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134f0292",
+      "recordPath": "equipment/danfoss-article-134f0292.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134f0292.json"
+    },
+    {
+      "id": "danfoss-article-134l8040",
+      "name": "134L8040 — VLT® AutomationDrive FC- 302, (N110) 110 KW / 150 HP, Three phase, 380 - 500 VAC, (E20) IP20 / Chassis, D3H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134l8040",
+      "recordPath": "equipment/danfoss-article-134l8040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134l8040.json"
+    },
+    {
+      "id": "danfoss-article-131b3206",
+      "name": "131B3206 — VLT® AutomationDrive FC- 302, (P15K) 15 KW / 20 HP, Three phase, 380 - 500 VAC, IP21 / Type 1, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b3206",
+      "recordPath": "equipment/danfoss-article-131b3206.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b3206.json"
+    },
+    {
+      "id": "danfoss-article-132l4236",
+      "name": "132L4236 — VLT® AutomationDrive FC- 302, (N200) 200 KW / 300 HP, Three phase, 380 - 500 VAC, (E20) IP20 / Chassis, D4H",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132l4236",
+      "recordPath": "equipment/danfoss-article-132l4236.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132l4236.json"
+    },
+    {
+      "id": "danfoss-article-135n1814",
+      "name": "135N1814 — VLT® Midi Drive FC- 280, 3.0 kW / 4.0 HP, Three phase 380-480 VAC, IP20 / Chassis, K2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135n1814",
+      "recordPath": "equipment/danfoss-article-135n1814.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135n1814.json"
+    },
+    {
+      "id": "danfoss-article-136l2216",
+      "name": "136L2216 — VLT® Midi Drive FC- 280, 3.0 kW / 4.0 HP, Three phase 380-480 VAC, IP20 / Chassis, K2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136l2216",
+      "recordPath": "equipment/danfoss-article-136l2216.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136l2216.json"
+    },
+    {
+      "id": "danfoss-article-134u7721",
+      "name": "134U7721 — VLT® Midi Drive FC- 280, 7.5 kW / 10 HP, Three phase 380-480 VAC, IP20 / Chassis, K3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7721",
+      "recordPath": "equipment/danfoss-article-134u7721.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7721.json"
+    },
+    {
+      "id": "danfoss-article-136l2203",
+      "name": "136L2203 — FC-280P7K5T4E20H1BXCXXXSXXXXA8",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136l2203",
+      "recordPath": "equipment/danfoss-article-136l2203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136l2203.json"
+    },
+    {
+      "id": "danfoss-article-136l2219",
+      "name": "136L2219 — FC-280P7K5T4E20H2BXCXXXSXXXXA8",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136l2219",
+      "recordPath": "equipment/danfoss-article-136l2219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136l2219.json"
+    },
+    {
+      "id": "danfoss-article-132l1985",
+      "name": "132L1985 — FC-280P5K5T4E20H1BXCXXXSFS1XAL",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132l1985",
+      "recordPath": "equipment/danfoss-article-132l1985.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132l1985.json"
+    },
+    {
+      "id": "danfoss-article-134u3014",
+      "name": "134U3014 — FC-280P5K5T4E20H2BXCXXXSXXXXAX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u3014",
+      "recordPath": "equipment/danfoss-article-134u3014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u3014.json"
+    }
+  ]
+}

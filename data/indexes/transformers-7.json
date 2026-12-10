@@ -1336,6 +1336,39 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/huaming-article-zxjy-ii",
       "recordPath": "equipment/huaming-article-zxjy-ii.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/huaming-article-zxjy-ii.json"
+    },
+    {
+      "id": "schneider-electric-article-tri0630245298ip210",
+      "name": "TRI0630245298IP210 — Trihal Cast Resin dry type transformer 630 kVA 20 kV IEC Dyn5 IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-tri0630245298ip210",
+      "recordPath": "equipment/schneider-electric-article-tri0630245298ip210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-tri0630245298ip210.json"
+    },
+    {
+      "id": "schneider-electric-article-tri1600245298ip210",
+      "name": "TRI1600245298IP210 — Trihal Cast Resin dry type transformer 1600 kVA 20 kV IEC Dyn5 IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-tri1600245298ip210",
+      "recordPath": "equipment/schneider-electric-article-tri1600245298ip210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-tri1600245298ip210.json"
+    },
+    {
+      "id": "schneider-electric-article-tri2500245298ip210",
+      "name": "TRI2500245298IP210 — Trihal Cast Resin dry type transformer 2500 kVA 20 kV IEC Dyn5 IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-tri2500245298ip210",
+      "recordPath": "equipment/schneider-electric-article-tri2500245298ip210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-tri2500245298ip210.json"
     }
   ]
 }

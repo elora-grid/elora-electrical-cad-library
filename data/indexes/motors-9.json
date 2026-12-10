@@ -2344,6 +2344,490 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ls-electric-article-lslv0185s100-4exnns",
       "recordPath": "equipment/ls-electric-article-lslv0185s100-4exnns.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ls-electric-article-lslv0185s100-4exnns.json"
+    },
+    {
+      "id": "schneider-electric-article-atv320u07n4b",
+      "name": "ATV320U07N4B — Variable speed drive, Altivar Machine ATV320, 0.75kW, 380 to 500V, 3 phases, book",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv320u07n4b",
+      "recordPath": "equipment/schneider-electric-article-atv320u07n4b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv320u07n4b.json"
+    },
+    {
+      "id": "schneider-electric-article-atv610d55n4",
+      "name": "ATV610D55N4 — variable speed drive, Easy Altivar 610, 55kW, 75hp, 380 to 460V, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv610d55n4",
+      "recordPath": "equipment/schneider-electric-article-atv610d55n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv610d55n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv610u22n4",
+      "name": "ATV610U22N4 — Variable speed drive, Altivar 610, 2.2kW, 3hp, 380 to 460V, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv610u22n4",
+      "recordPath": "equipment/schneider-electric-article-atv610u22n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv610u22n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d11n4",
+      "name": "ATV340D11N4 — variable speed drive, Altivar Machine ATV340, 11kW, heavy duty, 400V, 3 phases",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d11n4",
+      "recordPath": "equipment/schneider-electric-article-atv340d11n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d11n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d11n4e",
+      "name": "ATV340D11N4E — Altivar Machine - variateur - 11kW - 400V - haute perf avec Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d11n4e",
+      "recordPath": "equipment/schneider-electric-article-atv340d11n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d11n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d15n4",
+      "name": "ATV340D15N4 — variable speed drive, Altivar Machine ATV340, 15kW, heavy duty, 400V, 3 phases",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d15n4",
+      "recordPath": "equipment/schneider-electric-article-atv340d15n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d15n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d15n4e",
+      "name": "ATV340D15N4E — variable speed drive, Altivar Machine ATV340, 15kW, heavy duty, 400V, 3 phases, Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d15n4e",
+      "recordPath": "equipment/schneider-electric-article-atv340d15n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d15n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d18n4",
+      "name": "ATV340D18N4 — Frekvensomriktare, Altivar 340, 18.5 kW, 39 Amp, 380 - 480 V, 3 fas, I/O, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d18n4",
+      "recordPath": "equipment/schneider-electric-article-atv340d18n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d18n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d18n4e",
+      "name": "ATV340D18N4E — variable speed drive, Altivar Machine ATV340, 18kW, heavy duty, 400V, 3 phases, Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d18n4e",
+      "recordPath": "equipment/schneider-electric-article-atv340d18n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d18n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d22n4",
+      "name": "ATV340D22N4 — variable speed drive, Altivar Machine ATV340, 22kW, heavy duty, 400V, 3 phases",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d22n4",
+      "recordPath": "equipment/schneider-electric-article-atv340d22n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d22n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d22n4e",
+      "name": "ATV340D22N4E — variable speed drive, Altivar Machine ATV340, 22kW, heavy duty, 400V, 3 phases, Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d22n4e",
+      "recordPath": "equipment/schneider-electric-article-atv340d22n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d22n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d30n4e",
+      "name": "ATV340D30N4E — variable speed drive, Altivar Machine ATV340, 30kW, heavy duty, 400V, 3 phases, Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d30n4e",
+      "recordPath": "equipment/schneider-electric-article-atv340d30n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d30n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d37n4e",
+      "name": "ATV340D37N4E — Variable speed drive. Altivar Machine ATV340. 37 kW Heavy Duty. 400 V. 3 phases. Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d37n4e",
+      "recordPath": "equipment/schneider-electric-article-atv340d37n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d37n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d45n4e",
+      "name": "ATV340D45N4E — variable speed drive, Altivar Machine ATV340, 45kW, heavy duty, 400V, 3 phases, Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d45n4e",
+      "recordPath": "equipment/schneider-electric-article-atv340d45n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d45n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d55n4e",
+      "name": "ATV340D55N4E — Pretvarač frekvencije - 55kW - 400V - 3 faze - ATV340 Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d55n4e",
+      "recordPath": "equipment/schneider-electric-article-atv340d55n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d55n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340d75n4e",
+      "name": "ATV340D75N4E — variable speed drive, Altivar Machine ATV340, 75kW, heavy duty, 400V, 3 phases, Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340d75n4e",
+      "recordPath": "equipment/schneider-electric-article-atv340d75n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340d75n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv340u07n4e",
+      "name": "ATV340U07N4E — variable speed drive, Altivar Machine ATV340, 0.75kW, heavy duty, 400V, 3 phases, Ethernet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv340u07n4e",
+      "recordPath": "equipment/schneider-electric-article-atv340u07n4e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv340u07n4e.json"
+    },
+    {
+      "id": "schneider-electric-article-atv650c16n4f",
+      "name": "ATV650C16N4F — variable speed drive, Altivar Process ATV600, ATV650, 160kW, 400 to 480V, floor standing",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv650c16n4f",
+      "recordPath": "equipment/schneider-electric-article-atv650c16n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv650c16n4f.json"
+    },
+    {
+      "id": "schneider-electric-article-atv650c31n4f",
+      "name": "ATV650C31N4F — variable speed drive, Altivar Process ATV600, ATV650, 315kW, 400 to 480V, floor standing",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv650c31n4f",
+      "recordPath": "equipment/schneider-electric-article-atv650c31n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv650c31n4f.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630d11m3",
+      "name": "ATV630D11M3 — variable speed drive, Altivar Process ATV600, ATV630, 11kW, 15hp, 200 to 240V, IP21, UL type 1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630d11m3",
+      "recordPath": "equipment/schneider-electric-article-atv630d11m3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630d11m3.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630d11n4",
+      "name": "ATV630D11N4 — variable speed drive, Altivar Process ATV600, ATV630, 11kW, 15hp, 380 to 480V, IP21, UL type 1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630d11n4",
+      "recordPath": "equipment/schneider-electric-article-atv630d11n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630d11n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630u07m3",
+      "name": "ATV630U07M3 — Variable Speed Drive, Altivar Process ATV600, ATV630, 0.75kW, 1hp, 200 to 240V, IP21, UL type 1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630u07m3",
+      "recordPath": "equipment/schneider-electric-article-atv630u07m3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630u07m3.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630u07n4",
+      "name": "ATV630U07N4 — variable speed drive, Altivar Process ATV600, ATV630, 0.75kW, 1hp, 380 to 480V, IP21, UL type 1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630u07n4",
+      "recordPath": "equipment/schneider-electric-article-atv630u07n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630u07n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630u15m3",
+      "name": "ATV630U15M3 — Variable Speed Drive, Altivar Process ATV600, ATV630, 1.5kW, 2hp, 200 to 240V, IP21, UL type 1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630u15m3",
+      "recordPath": "equipment/schneider-electric-article-atv630u15m3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630u15m3.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630u15n4",
+      "name": "ATV630U15N4 — Variable Speed Drive, Altivar Process ATV600, ATV630, 1.5kW, 2hp, 380 to 480V, IP21, UL type 1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630u15n4",
+      "recordPath": "equipment/schneider-electric-article-atv630u15n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630u15n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630u75n4",
+      "name": "ATV630U75N4 — variable speed drive ATV630 - 7.5kW/10HP - 380...480V - IP21/UL type 1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630u75n4",
+      "recordPath": "equipment/schneider-electric-article-atv630u75n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630u75n4.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c13t4x1",
+      "name": "ATV980C13T4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System,160/132 kW, 480 V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c13t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c13t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c13t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv980c16q4x1",
+      "name": "ATV980C16Q4X1 — Variable speed drive, Altivar Process ATV900, ATV980 Regenerative System, 160/132kW, 400V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv980c16q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv980c16q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv980c16q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv960c25q4x1",
+      "name": "ATV960C25Q4X1 — Variador compacto en armario ATV960 - 250/200kW - 400 V - IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv960c25q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv960c25q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv960c25q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv960c40q4x1",
+      "name": "ATV960C40Q4X1 — Variable speed drive, Altivar Process ATV900, ATV960 High Performance Drive System, 400/315kW, 400V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv960c40q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv960c40q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv960c40q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv960c50q4x1",
+      "name": "ATV960C50Q4X1 — Variable speed drive. Altivar Process ATV900. High Performance System ATV960. 500/400 kW. 400 V. IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv960c50q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv960c50q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv960c50q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv960c63q4x1",
+      "name": "ATV960C63Q4X1 — Variable speed drive, Altivar Process ATV900, High Performance System ATV960, 630/500 kW, 400 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv960c63q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv960c63q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv960c63q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv960c71q4x1",
+      "name": "ATV960C71Q4X1 — Variable speed drive, Altivar Process ATV900, ATV960 High Performance Drive System, 710/560kW, 400V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv960c71q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv960c71q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv960c71q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv960c80q4x1",
+      "name": "ATV960C80Q4X1 — Variable speed drive, Altivar Process ATV900, ATV960 High Performance Drive System, 800/630kW, 400V, CE, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv960c80q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv960c80q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv960c80q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930c11n4f",
+      "name": "ATV930C11N4F — variable speed drive, Altivar Process ATV900, floor standing ATV930, 110kW, 400 to 440V, without braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930c11n4f",
+      "recordPath": "equipment/schneider-electric-article-atv930c11n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930c11n4f.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930c20n4f",
+      "name": "ATV930C20N4F — floor standing drive, ATV930, 200kW, 400/440V, w/o braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930c20n4f",
+      "recordPath": "equipment/schneider-electric-article-atv930c20n4f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930c20n4f.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7101",
+      "name": "VW3A7101 — resistance braking unit - 200 kW - 400 V - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7101",
+      "recordPath": "equipment/schneider-electric-article-vw3a7101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7101.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7105",
+      "name": "VW3A7105 — braking unit, Altivar, 100kW, 400/480V, for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7105",
+      "recordPath": "equipment/schneider-electric-article-vw3a7105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7105.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7106",
+      "name": "VW3A7106 — braking unit, Altivar, 60kW, 200/240V, for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7106",
+      "recordPath": "equipment/schneider-electric-article-vw3a7106.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7106.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7730",
+      "name": "VW3A7730 — braking resistor, Altivar, 100Ohms, 0.1kW, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7730",
+      "recordPath": "equipment/schneider-electric-article-vw3a7730.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7730.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7731",
+      "name": "VW3A7731 — braking resistor, Altivar, 60Ohms, 0.16kW, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7731",
+      "recordPath": "equipment/schneider-electric-article-vw3a7731.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7731.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7732",
+      "name": "VW3A7732 — Braking resistor, Altivar, 28Ohms, 0.3kW, IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7732",
+      "recordPath": "equipment/schneider-electric-article-vw3a7732.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7732.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7733",
+      "name": "VW3A7733 — braking resistor - 16 ohms - 1.1 kW - IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7733",
+      "recordPath": "equipment/schneider-electric-article-vw3a7733.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7733.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7734",
+      "name": "VW3A7734 — braking resistor - 10 ohms - 1.1 kW - IP20",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7734",
+      "recordPath": "equipment/schneider-electric-article-vw3a7734.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7734.json"
     }
   ]
 }

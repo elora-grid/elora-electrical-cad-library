@@ -2,15 +2,15 @@
   "schemaVersion": 1,
   "canonical": "https://eloragrid.ai/tools/cad-library",
   "counts": {
-    "entries": 89537,
+    "entries": 92707,
     "manufacturers": 432,
     "categories": 19,
-    "listedFiles": 136613,
-    "hostedFileEntries": 118260,
-    "distinctHostedOriginals": 72056,
-    "previewableEntries": 52356,
+    "listedFiles": 136854,
+    "hostedFileEntries": 118501,
+    "distinctHostedOriginals": 72165,
+    "previewableEntries": 52475,
     "drawingEntries": 1175,
-    "publicArtifactAccessEntries": 132687,
+    "publicArtifactAccessEntries": 132928,
     "accountRequiredArtifactEntries": 3183,
     "reviewRequiredArtifactEntries": 743,
     "unavailableArtifactEntries": 0
@@ -19,7 +19,7 @@
     {
       "id": "switchgear",
       "name": "Switchboards & switchgear",
-      "count": 14318,
+      "count": 14398,
       "pages": [
         {
           "path": "data/indexes/switchgear-1.json",
@@ -309,14 +309,14 @@
         {
           "path": "data/indexes/switchgear-58.json",
           "directory": "equipment/index-switchgear-58.md",
-          "count": 68
+          "count": 148
         }
       ]
     },
     {
       "id": "breakers",
       "name": "Breakers & accessories",
-      "count": 18284,
+      "count": 19454,
       "pages": [
         {
           "path": "data/indexes/breakers-1.json",
@@ -686,14 +686,34 @@
         {
           "path": "data/indexes/breakers-74.json",
           "directory": "equipment/index-breakers-74.md",
-          "count": 34
+          "count": 250
+        },
+        {
+          "path": "data/indexes/breakers-75.json",
+          "directory": "equipment/index-breakers-75.md",
+          "count": 250
+        },
+        {
+          "path": "data/indexes/breakers-76.json",
+          "directory": "equipment/index-breakers-76.md",
+          "count": 250
+        },
+        {
+          "path": "data/indexes/breakers-77.json",
+          "directory": "equipment/index-breakers-77.md",
+          "count": 250
+        },
+        {
+          "path": "data/indexes/breakers-78.json",
+          "directory": "equipment/index-breakers-78.md",
+          "count": 204
         }
       ]
     },
     {
       "id": "enclosures",
       "name": "Enclosures & hardware",
-      "count": 8236,
+      "count": 8646,
       "pages": [
         {
           "path": "data/indexes/enclosures-1.json",
@@ -858,14 +878,24 @@
         {
           "path": "data/indexes/enclosures-33.json",
           "directory": "equipment/index-enclosures-33.md",
-          "count": 236
+          "count": 250
+        },
+        {
+          "path": "data/indexes/enclosures-34.json",
+          "directory": "equipment/index-enclosures-34.md",
+          "count": 250
+        },
+        {
+          "path": "data/indexes/enclosures-35.json",
+          "directory": "equipment/index-enclosures-35.md",
+          "count": 146
         }
       ]
     },
     {
       "id": "busbar",
       "name": "Busbar & distribution",
-      "count": 1446,
+      "count": 1492,
       "pages": [
         {
           "path": "data/indexes/busbar-1.json",
@@ -895,14 +925,14 @@
         {
           "path": "data/indexes/busbar-6.json",
           "directory": "equipment/index-busbar-6.md",
-          "count": 196
+          "count": 242
         }
       ]
     },
     {
       "id": "protection",
       "name": "Protection & metering",
-      "count": 3903,
+      "count": 3998,
       "pages": [
         {
           "path": "data/indexes/protection-1.json",
@@ -982,14 +1012,14 @@
         {
           "path": "data/indexes/protection-16.json",
           "directory": "equipment/index-protection-16.md",
-          "count": 153
+          "count": 248
         }
       ]
     },
     {
       "id": "automation",
       "name": "Automation & controls",
-      "count": 12114,
+      "count": 12769,
       "pages": [
         {
           "path": "data/indexes/automation-1.json",
@@ -1234,14 +1264,29 @@
         {
           "path": "data/indexes/automation-49.json",
           "directory": "equipment/index-automation-49.md",
-          "count": 114
+          "count": 250
+        },
+        {
+          "path": "data/indexes/automation-50.json",
+          "directory": "equipment/index-automation-50.md",
+          "count": 250
+        },
+        {
+          "path": "data/indexes/automation-51.json",
+          "directory": "equipment/index-automation-51.md",
+          "count": 250
+        },
+        {
+          "path": "data/indexes/automation-52.json",
+          "directory": "equipment/index-automation-52.md",
+          "count": 19
         }
       ]
     },
     {
       "id": "wiring",
       "name": "Wiring & terminals",
-      "count": 21517,
+      "count": 21575,
       "pages": [
         {
           "path": "data/indexes/wiring-1.json",
@@ -1676,14 +1721,14 @@
         {
           "path": "data/indexes/wiring-87.json",
           "directory": "equipment/index-wiring-87.md",
-          "count": 17
+          "count": 75
         }
       ]
     },
     {
       "id": "power-supplies",
       "name": "Auxiliary power & UPS",
-      "count": 2315,
+      "count": 2433,
       "pages": [
         {
           "path": "data/indexes/power-supplies-1.json",
@@ -1733,14 +1778,14 @@
         {
           "path": "data/indexes/power-supplies-10.json",
           "directory": "equipment/index-power-supplies-10.md",
-          "count": 65
+          "count": 183
         }
       ]
     },
     {
       "id": "motors",
       "name": "Motors & drives",
-      "count": 2206,
+      "count": 2563,
       "pages": [
         {
           "path": "data/indexes/motors-1.json",
@@ -1785,26 +1830,36 @@
         {
           "path": "data/indexes/motors-9.json",
           "directory": "equipment/index-motors-9.md",
-          "count": 206
+          "count": 250
+        },
+        {
+          "path": "data/indexes/motors-10.json",
+          "directory": "equipment/index-motors-10.md",
+          "count": 250
+        },
+        {
+          "path": "data/indexes/motors-11.json",
+          "directory": "equipment/index-motors-11.md",
+          "count": 63
         }
       ]
     },
     {
       "id": "thermal",
       "name": "Thermal management",
-      "count": 142,
+      "count": 157,
       "pages": [
         {
           "path": "data/indexes/thermal-1.json",
           "directory": "equipment/index-thermal-1.md",
-          "count": 142
+          "count": 157
         }
       ]
     },
     {
       "id": "power-quality",
       "name": "Power quality & drives",
-      "count": 1203,
+      "count": 1298,
       "pages": [
         {
           "path": "data/indexes/power-quality-1.json",
@@ -1829,14 +1884,19 @@
         {
           "path": "data/indexes/power-quality-5.json",
           "directory": "equipment/index-power-quality-5.md",
-          "count": 203
+          "count": 250
+        },
+        {
+          "path": "data/indexes/power-quality-6.json",
+          "directory": "equipment/index-power-quality-6.md",
+          "count": 48
         }
       ]
     },
     {
       "id": "transformers",
       "name": "Transformers & earthing",
-      "count": 1615,
+      "count": 1618,
       "pages": [
         {
           "path": "data/indexes/transformers-1.json",
@@ -1871,7 +1931,7 @@
         {
           "path": "data/indexes/transformers-7.json",
           "directory": "equipment/index-transformers-7.md",
-          "count": 115
+          "count": 118
         }
       ]
     },
@@ -1902,12 +1962,12 @@
     {
       "id": "storage",
       "name": "Battery storage & PCS",
-      "count": 78,
+      "count": 95,
       "pages": [
         {
           "path": "data/indexes/storage-1.json",
           "directory": "equipment/index-storage-1.md",
-          "count": 78
+          "count": 95
         }
       ]
     },
@@ -1926,7 +1986,7 @@
     {
       "id": "communications",
       "name": "Communications",
-      "count": 802,
+      "count": 848,
       "pages": [
         {
           "path": "data/indexes/communications-1.json",
@@ -1946,14 +2006,14 @@
         {
           "path": "data/indexes/communications-4.json",
           "directory": "equipment/index-communications-4.md",
-          "count": 52
+          "count": 98
         }
       ]
     },
     {
       "id": "cable-management",
       "name": "Cable management",
-      "count": 803,
+      "count": 806,
       "pages": [
         {
           "path": "data/indexes/cable-management-1.json",
@@ -1973,19 +2033,19 @@
         {
           "path": "data/indexes/cable-management-4.json",
           "directory": "equipment/index-cable-management-4.md",
-          "count": 53
+          "count": 56
         }
       ]
     },
     {
       "id": "switchroom-services",
       "name": "Switchroom services",
-      "count": 201,
+      "count": 203,
       "pages": [
         {
           "path": "data/indexes/switchroom-services-1.json",
           "directory": "equipment/index-switchroom-services-1.md",
-          "count": 201
+          "count": 203
         }
       ]
     }

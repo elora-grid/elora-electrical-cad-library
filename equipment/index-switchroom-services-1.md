@@ -203,3 +203,5 @@
 - [Schneider Electric: 60mm,24V,RYGBW,No Buzzer,3 pin](mfr-schneider-electric-60mm-24v-rygbw-no-buzzer-3-pin-cbc5750ee8.md)
 - [Schneider Electric: 60mm,24V,RYGBW,No Buzzer,L bracket with Pole](mfr-schneider-electric-60mm-24v-rygbw-no-buzzer-l-bracket-with-pole-8bc11ebc93.md)
 - [ABB: SLD - Intelligent Distribution for Emergency Lightings in Passenger Stations](mfr-abb-sld-intelligent-distribution-for-emergency-lightings-in-passenger-stations-def2493ae4.md)
+- [Schneider Electric: WPCAVUPS-UG-01 — 1 - Pre-Contract Audit for 1 - UPS up to 40 kVA](schneider-electric-article-wpcavups-ug-01.md)
+- [Schneider Electric: WASSEMUPS-3R-SB-00 — Scheduled 5X8 assembly service and Power-Up service](schneider-electric-article-wassemups-3r-sb-00.md)

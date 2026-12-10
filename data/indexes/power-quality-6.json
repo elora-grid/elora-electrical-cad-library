@@ -1,0 +1,557 @@
+{
+  "schemaVersion": 1,
+  "category": "power-quality",
+  "page": 6,
+  "entries": [
+    {
+      "id": "schneider-electric-article-vz1l018um20",
+      "name": "VZ1L018UM20 — line choke - 2 mH - 18 A - 1 phase - 30 W - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vz1l018um20",
+      "recordPath": "equipment/schneider-electric-article-vz1l018um20.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vz1l018um20.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a31401",
+      "name": "VW3A31401 — Lexium SD3/Altivar - Extra EMC-filter S3 S4 M2 - 1-fasevoeding - 9 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a31401",
+      "recordPath": "equipment/schneider-electric-article-vw3a31401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a31401.json"
+    },
+    {
+      "id": "danfoss-article-130b2412",
+      "name": "130B2412 — VLT® MCC101 Sine-wave filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DXF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b2412",
+      "recordPath": "equipment/danfoss-article-130b2412.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b2412.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-11k",
+      "name": "FR-XC-11K — Mitsubishi Electric multifunction regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-11k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-11k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-11k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-15k",
+      "name": "FR-XC-15K — Mitsubishi Electric multifunction regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-15k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-15k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-15k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-18-5k-pwm",
+      "name": "FR-XC-18.5K-PWM — Mitsubishi Electric multifunction regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-18-5k-pwm",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-18-5k-pwm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-18-5k-pwm.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-22k",
+      "name": "FR-XC-22K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-22k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-22k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-22k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-22k-pwm",
+      "name": "FR-XC-22K-PWM — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-22k-pwm",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-22k-pwm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-22k-pwm.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-30k",
+      "name": "FR-XC-30K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-30k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-30k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-30k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-37k",
+      "name": "FR-XC-37K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-37k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-37k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-37k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-37k-pwm",
+      "name": "FR-XC-37K-PWM — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-37k-pwm",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-37k-pwm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-37k-pwm.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-55k",
+      "name": "FR-XC-55K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-55k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-55k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-55k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-55k-pwm",
+      "name": "FR-XC-55K-PWM — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-55k-pwm",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-55k-pwm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-55k-pwm.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-7-5k",
+      "name": "FR-XC-7.5K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-7-5k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-7-5k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-7-5k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h110k",
+      "name": "FR-XC-H110K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h110k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h110k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h110k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h110k-pwm",
+      "name": "FR-XC-H110K-PWM — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h110k-pwm",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h110k-pwm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h110k-pwm.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h11k",
+      "name": "FR-XC-H11K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h11k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h11k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h11k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h15k",
+      "name": "FR-XC-H15K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h15k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h15k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h15k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h160k",
+      "name": "FR-XC-H160K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h160k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h160k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h160k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h160k-pwm",
+      "name": "FR-XC-H160K-PWM — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h160k-pwm",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h160k-pwm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h160k-pwm.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h18-5k-pwm",
+      "name": "FR-XC-H18.5K-PWM — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h18-5k-pwm",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h18-5k-pwm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h18-5k-pwm.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h220k",
+      "name": "FR-XC-H220K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h220k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h220k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h220k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h55k-pwm",
+      "name": "FR-XC-H55K-PWM — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h55k-pwm",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h55k-pwm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h55k-pwm.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h7-5k",
+      "name": "FR-XC-H7.5K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h7-5k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h7-5k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h7-5k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h75k",
+      "name": "FR-XC-H75K — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h75k",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h75k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h75k.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-xc-h75k-pwm",
+      "name": "FR-XC-H75K-PWM — Mitsubishi Electric regenerative converter",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-xc-h75k-pwm",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-xc-h75k-pwm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-xc-h75k-pwm.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a105tme54b",
+      "name": "MCC102A105TME54B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a105tme54b",
+      "recordPath": "equipment/danfoss-article-mcc102a105tme54b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a105tme54b.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a303tme00b",
+      "name": "MCC102A303TME00B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a303tme00b",
+      "recordPath": "equipment/danfoss-article-mcc102a303tme00b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a303tme00b.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a105tme20b",
+      "name": "MCC102A105TME20B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a105tme20b",
+      "recordPath": "equipment/danfoss-article-mcc102a105tme20b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a105tme20b.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a303tme23b",
+      "name": "MCC102A303TME23B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a303tme23b",
+      "recordPath": "equipment/danfoss-article-mcc102a303tme23b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a303tme23b.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a40ktme54b",
+      "name": "MCC102A40KTME54B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a40ktme54b",
+      "recordPath": "equipment/danfoss-article-mcc102a40ktme54b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a40ktme54b.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a40ktme00b",
+      "name": "MCC102A40KTME00B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a40ktme00b",
+      "recordPath": "equipment/danfoss-article-mcc102a40ktme00b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a40ktme00b.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a80ktme00b",
+      "name": "MCC102A80KTME00B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a80ktme00b",
+      "recordPath": "equipment/danfoss-article-mcc102a80ktme00b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a80ktme00b.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a80ktme20b",
+      "name": "MCC102A80KTME20B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a80ktme20b",
+      "recordPath": "equipment/danfoss-article-mcc102a80ktme20b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a80ktme20b.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a80ktme54b",
+      "name": "MCC102A80KTME54B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a80ktme54b",
+      "recordPath": "equipment/danfoss-article-mcc102a80ktme54b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a80ktme54b.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a40ktme20b",
+      "name": "MCC102A40KTME20B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a40ktme20b",
+      "recordPath": "equipment/danfoss-article-mcc102a40ktme20b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a40ktme20b.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a460tme00b",
+      "name": "MCC102A460TME00B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a460tme00b",
+      "recordPath": "equipment/danfoss-article-mcc102a460tme00b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a460tme00b.json"
+    },
+    {
+      "id": "danfoss-article-mcc102a645tme00b",
+      "name": "MCC102A645TME00B — Danfoss dU/dt filter",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-mcc102a645tme00b",
+      "recordPath": "equipment/danfoss-article-mcc102a645tme00b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-mcc102a645tme00b.json"
+    },
+    {
+      "id": "danfoss-article-130b3191",
+      "name": "130B3191 — MCC101A660T3E00B",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3191",
+      "recordPath": "equipment/danfoss-article-130b3191.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3191.json"
+    },
+    {
+      "id": "danfoss-article-130b3184",
+      "name": "130B3184 — MCC101A260T3E00B",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3184",
+      "recordPath": "equipment/danfoss-article-130b3184.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3184.json"
+    },
+    {
+      "id": "danfoss-article-130b9027",
+      "name": "130B9027 — MCC101A260T3L23B",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b9027",
+      "recordPath": "equipment/danfoss-article-130b9027.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b9027.json"
+    },
+    {
+      "id": "danfoss-article-130b5219",
+      "name": "130B5219 — AHF-DA-077-600-60-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5219",
+      "recordPath": "equipment/danfoss-article-130b5219.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5219.json"
+    },
+    {
+      "id": "danfoss-article-130b5293",
+      "name": "130B5293 — AHF-DA-240-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5293",
+      "recordPath": "equipment/danfoss-article-130b5293.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5293.json"
+    },
+    {
+      "id": "danfoss-article-130b5295",
+      "name": "130B5295 — AHF-DA-366-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5295",
+      "recordPath": "equipment/danfoss-article-130b5295.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5295.json"
+    },
+    {
+      "id": "danfoss-article-130b5296",
+      "name": "130B5296 — AHF-DA-395-690-50-20-A",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5296",
+      "recordPath": "equipment/danfoss-article-130b5296.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5296.json"
+    },
+    {
+      "id": "danfoss-article-130b3186",
+      "name": "130B3186 — MCC101A410T3E00B",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3186",
+      "recordPath": "equipment/danfoss-article-130b3186.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3186.json"
+    },
+    {
+      "id": "danfoss-article-130b3185",
+      "name": "130B3185 — MCC101A260T3E23B",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "DWG",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3185",
+      "recordPath": "equipment/danfoss-article-130b3185.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3185.json"
+    },
+    {
+      "id": "danfoss-article-130b5480",
+      "name": "130B5480 — MCC101A180T3L23B",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5480",
+      "recordPath": "equipment/danfoss-article-130b5480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5480.json"
+    }
+  ]
+}

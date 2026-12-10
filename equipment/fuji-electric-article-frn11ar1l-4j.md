@@ -1,0 +1,87 @@
+# Fuji Electric — FRN11AR1L-4J — Fuji Electric variable frequency drive
+
+Fuji Electric FRN11AR1L-4J — Fuji Electric variable frequency drive. FRENIC-HVAC low-voltage inverter, standard specification, three-phase 400 V series. Manufacturer equipment manual for variable frequency drive selection and layout, identified by part number FRN11AR1L-4J.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/fuji-electric-article-frn11ar1l-4j) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/fuji-electric-article-frn11ar1l-4j.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/fuji-electric-article-frn11ar1l-4j.json) · [Official manufacturer source](https://www.fujielectric.co.jp/products/inverter/frenic-hvac/frn11ar1l-4j/)
+
+- Category: Motors & drives
+- Entry type: product
+- Part number: FRN11AR1L-4J
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-12-10
+
+Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: FRN11AR1L-4J — Fuji Electric variable frequency drive
+- Manufacturer: Fuji Electric
+- Resource type: Product
+- Part number: FRN11AR1L-4J
+- Manufacturer reference: FRN11AR1L-4J
+- Standard applicable motor output: 11 kW
+- Rated output current: 24.5 A
+- Output voltage: Three-phase 380–480 V
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 0
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-12-10
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: FRN11AR1L-4J ([source](https://www.fujielectric.co.jp/products/inverter/frenic-hvac/frn11ar1l-4j/))
+- Standard applicable motor output: 11 kW ([source](https://www.fujielectric.co.jp/products/inverter/frenic-hvac/frn11ar1l-4j/))
+- Rated output current: 24.5 A ([source](https://www.fujielectric.co.jp/products/inverter/frenic-hvac/frn11ar1l-4j/))
+- Output voltage: Three-phase 380–480 V ([source](https://www.fujielectric.co.jp/products/inverter/frenic-hvac/frn11ar1l-4j/))
+- Available files: PDF ([source](https://www.fujielectric.co.jp/products/inverter/frenic-hvac/frn11ar1l-4j/))
+
+## What the equipment does
+
+A variable-speed drive changes the electrical supply to a motor so its speed can be controlled.
+
+Fuji Electric FRN11AR1L-4J — Fuji Electric variable frequency drive. FRENIC-HVAC low-voltage inverter, standard specification, three-phase 400 V series. Manufacturer equipment manual for variable frequency drive selection and layout, identified by part number FRN11AR1L-4J.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- Match Fuji Electric FRN11AR1L-4J and the exact source filename shown above.
+- The source was checked on 2026-12-10. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for FRN11AR1L-4J — Fuji Electric variable frequency drive?
+
+0 inspected originals for Fuji Electric FRN11AR1L-4J — Fuji Electric variable frequency drive: .
+
+### Where did these Fuji Electric files come from?
+
+Fuji Electric supplied the original files through https://www.fujielectric.co.jp/products/inverter/frenic-hvac/frn11ar1l-4j/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [Fuji Electric official source](https://www.fujielectric.co.jp/products/inverter/frenic-hvac/frn11ar1l-4j/)
+
+## Choosing a file
+
+## Equipment references and drawing guides
+
+- [Motor control centre lineup](https://eloragrid.ai/objects/ga-motor-control-centre-lineup)
+- [Withdrawable motor feeder unit](https://eloragrid.ai/objects/ga-withdrawable-motor-feeder-unit)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/fuji-electric-article-frn11ar1l-4j)
+
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+No individual file listed. Browse the official source or Request CAD on the equipment page.
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

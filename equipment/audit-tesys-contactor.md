@@ -10,7 +10,7 @@ Manufacturer Australian product page links the TeSys D 3D CAD archive. HTTP 403 
 - Formats: ZIP
 - Discovery markets: AU, Global
 - Access: direct
-- Checked: 2026-10-13T06:21:40.657961+00:00
+- Checked: 2026-12-10
 
 Original CAD is retained privately; explicit publisher restrictions keep public downloads on the official route. Use Request CAD for exact variants.
 Source discoverability only. Exact USA/Australia configuration, units, frequency and approvals require manufacturer verification.
@@ -27,7 +27,7 @@ Source and family discovery do not imply complete SKU or accessory coverage. Mat
 - Listed files: 1
 - Available previews: Manufacturer source / drawing request
 - Recorded revisions: 1.0
-- Source checked: 2026-10-13
+- Source checked: 2026-12-10
 - Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
 
 ## What the equipment does
@@ -42,7 +42,7 @@ MCADPP0003728\_3D-CAD.zip (revision 1.0) is the original Schneider Electric arch
 - **Revision**: The recorded version of a drawing or model.
 
 - Match Schneider Electric LC1D38F7 and the exact source filename shown above.
-- The source was checked on 2026-10-13; recorded file revisions: MCADPP0003728\_3D-CAD.zip — 1.0. Use Documentation & sources to check for a newer issue.
+- The source was checked on 2026-12-10; recorded file revisions: MCADPP0003728\_3D-CAD.zip — 1.0. Use Documentation & sources to check for a newer issue.
 
 ### Which original files are supplied for LC1D38F7 TeSys contactor 3D CAD source?
 

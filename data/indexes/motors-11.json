@@ -695,6 +695,988 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/fuji-electric-article-frn0520f2e-4g",
       "recordPath": "equipment/fuji-electric-article-frn0520f2e-4g.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/fuji-electric-article-frn0520f2e-4g.json"
+    },
+    {
+      "id": "weg-article-ssw900d0365t5e3b",
+      "name": "SSW900D0365T5E3B — WEG soft starter",
+      "manufacturer": "WEG",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/weg-article-ssw900d0365t5e3b",
+      "recordPath": "equipment/weg-article-ssw900d0365t5e3b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weg-article-ssw900d0365t5e3b.json"
+    },
+    {
+      "id": "weg-article-ssw900e0480t5e3b",
+      "name": "SSW900E0480T5E3B — WEG soft starter",
+      "manufacturer": "WEG",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/weg-article-ssw900e0480t5e3b",
+      "recordPath": "equipment/weg-article-ssw900e0480t5e3b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weg-article-ssw900e0480t5e3b.json"
+    },
+    {
+      "id": "weg-article-ssw900e0480t6e3b",
+      "name": "SSW900E0480T6E3B — WEG soft starter",
+      "manufacturer": "WEG",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/weg-article-ssw900e0480t6e3b",
+      "recordPath": "equipment/weg-article-ssw900e0480t6e3b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weg-article-ssw900e0480t6e3b.json"
+    },
+    {
+      "id": "weg-article-ssw900f0820t5e3b",
+      "name": "SSW900F0820T5E3B — WEG soft starter",
+      "manufacturer": "WEG",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/weg-article-ssw900f0820t5e3b",
+      "recordPath": "equipment/weg-article-ssw900f0820t5e3b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weg-article-ssw900f0820t5e3b.json"
+    },
+    {
+      "id": "weg-article-ssw900f0820t6e3b",
+      "name": "SSW900F0820T6E3B — WEG soft starter",
+      "manufacturer": "WEG",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/weg-article-ssw900f0820t6e3b",
+      "recordPath": "equipment/weg-article-ssw900f0820t6e3b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weg-article-ssw900f0820t6e3b.json"
+    },
+    {
+      "id": "weg-article-ssw900f0950t5e3b",
+      "name": "SSW900F0950T5E3B — WEG soft starter",
+      "manufacturer": "WEG",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/weg-article-ssw900f0950t5e3b",
+      "recordPath": "equipment/weg-article-ssw900f0950t5e3b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weg-article-ssw900f0950t5e3b.json"
+    },
+    {
+      "id": "weg-article-ssw900g1100t5e3b",
+      "name": "SSW900G1100T5E3B — WEG soft starter",
+      "manufacturer": "WEG",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/weg-article-ssw900g1100t5e3b",
+      "recordPath": "equipment/weg-article-ssw900g1100t5e3b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weg-article-ssw900g1100t5e3b.json"
+    },
+    {
+      "id": "danfoss-article-175u0009",
+      "name": "175U0009 — Mounting bracket Kit, 216 x 30 x 18mm",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-175u0009",
+      "recordPath": "equipment/danfoss-article-175u0009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-175u0009.json"
+    },
+    {
+      "id": "danfoss-article-175u0085",
+      "name": "175U0085 — Mounting bracket: Footprint, A2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-175u0085",
+      "recordPath": "equipment/danfoss-article-175u0085.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-175u0085.json"
+    },
+    {
+      "id": "danfoss-article-175u0087",
+      "name": "175U0087 — Flatpack monteringskit til 2 stk bremse, for VLT kapsling A2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-175u0087",
+      "recordPath": "equipment/danfoss-article-175u0087.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-175u0087.json"
+    },
+    {
+      "id": "weg-article-ssw900d0412t5e3b",
+      "name": "SSW900D0412T5E3B — WEG soft starter",
+      "manufacturer": "WEG",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/weg-article-ssw900d0412t5e3b",
+      "recordPath": "equipment/weg-article-ssw900d0412t5e3b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weg-article-ssw900d0412t5e3b.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630d55m3",
+      "name": "ATV630D55M3 — variable speed drive ATV630 - 55kW/75HP - 200...240V - IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630d55m3",
+      "recordPath": "equipment/schneider-electric-article-atv630d55m3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630d55m3.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630d75m3",
+      "name": "ATV630D75M3 — variable speed drive, Altivar Process ATV600, ATV630, 75kW, 100hp, 200 to 240V, IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630d75m3",
+      "recordPath": "equipment/schneider-electric-article-atv630d75m3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630d75m3.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930c11n4c",
+      "name": "ATV930C11N4C — Variador de velocidad, ATV930, 110kW, 400/480V, sin unidad de frenado, IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930c11n4c",
+      "recordPath": "equipment/schneider-electric-article-atv930c11n4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930c11n4c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930c13n4c",
+      "name": "ATV930C13N4C — Altivar 930 - variateur de vitesse - 130kW - 400/480V - sans frein - IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930c13n4c",
+      "recordPath": "equipment/schneider-electric-article-atv930c13n4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930c13n4c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930c16n4c",
+      "name": "ATV930C16N4C — Variable Speed Drive, Altivar Process ATV900, ATV930, 160kW, 400 to 480V, without braking unit, IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930c16n4c",
+      "recordPath": "equipment/schneider-electric-article-atv930c16n4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930c16n4c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930c25n4c",
+      "name": "ATV930C25N4C — Variable Speed Drive, Altivar Process ATV900, ATV930, 250kW, 400 to 480V, without braking unit, IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930c25n4c",
+      "recordPath": "equipment/schneider-electric-article-atv930c25n4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930c25n4c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630d11y6",
+      "name": "ATV630D11Y6 — variable speed drive, Altivar Process ATV600, ATV630, 11kW, 15hp, 500 to 690V, IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630d11y6",
+      "recordPath": "equipment/schneider-electric-article-atv630d11y6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630d11y6.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630d45y6",
+      "name": "ATV630D45Y6 — variable speed drive, Altivar Process ATV600, ATV630, 45kW, 60hp, 500 to 690V, IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630d45y6",
+      "recordPath": "equipment/schneider-electric-article-atv630d45y6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630d45y6.json"
+    },
+    {
+      "id": "schneider-electric-article-atv630u40y6",
+      "name": "ATV630U40Y6 — variable speed drive. ATV630. 4kW/5HP. 500V/690V. IP00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv630u40y6",
+      "recordPath": "equipment/schneider-electric-article-atv630u40y6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv630u40y6.json"
+    },
+    {
+      "id": "schneider-electric-article-ats48c11q",
+      "name": "ATS48C11Q — soft starter for asynchronous motor - ATS48 - 100 A - 230..415 V - 22..90 KW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats48c11q",
+      "recordPath": "equipment/schneider-electric-article-ats48c11q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats48c11q.json"
+    },
+    {
+      "id": "schneider-electric-article-ats48c11y",
+      "name": "ATS48C11Y — soft starter for asynchronous motor, Altistart 48, 96A, 208 to 690V, 22 to 90kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats48c11y",
+      "recordPath": "equipment/schneider-electric-article-ats48c11y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats48c11y.json"
+    },
+    {
+      "id": "schneider-electric-article-ats48d17q",
+      "name": "ATS48D17Q — soft starter for asynchronous motor, Altistart 48, 14.8A, 230 to 415V, 3 to 15kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats48d17q",
+      "recordPath": "equipment/schneider-electric-article-ats48d17q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats48d17q.json"
+    },
+    {
+      "id": "schneider-electric-article-ats48d17y",
+      "name": "ATS48D17Y — soft starter for asynchronous motor, Altistart 48, 14A, 208 to 690V, 4 to 15kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats48d17y",
+      "recordPath": "equipment/schneider-electric-article-ats48d17y.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats48d17y.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22c17q",
+      "name": "ATS22C17Q — Soft starter, Altistart 22, ATS22 control 220V power 230V(45kW)/400...440V(90kW)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22c17q",
+      "recordPath": "equipment/schneider-electric-article-ats22c17q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22c17q.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c63t4x1",
+      "name": "ATV680C63T4X1 — Variador Compacto en armario Regenerativo ATV680 - 710/560kW - 480 V - IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c63t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c63t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c63t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930d30m3",
+      "name": "ATV930D30M3 — variable speed drive, Altivar Process ATV900, ATV930, 30kW, 200 to 240V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930d30m3",
+      "recordPath": "equipment/schneider-electric-article-atv930d30m3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930d30m3.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930d37m3",
+      "name": "ATV930D37M3 — Frequenzumrichter, ATV930, 37kW, 200/240V- mit Bremsmodul, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930d37m3",
+      "recordPath": "equipment/schneider-electric-article-atv930d37m3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930d37m3.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930d45m3",
+      "name": "ATV930D45M3 — variable speed drive, Altivar Process ATV900, ATV930, 45kW, 200 to 240V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930d45m3",
+      "recordPath": "equipment/schneider-electric-article-atv930d45m3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930d45m3.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930c22n4c",
+      "name": "ATV930C22N4C — Frekvensomriktare, Altivar 930, 220/260 kW, 380-480V, 3 fas, IP00/IP21, vägghängd",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930c22n4c",
+      "recordPath": "equipment/schneider-electric-article-atv930c22n4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930c22n4c.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22d32q",
+      "name": "ATS22D32Q — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 440V, 7.5 to 15kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22d32q",
+      "recordPath": "equipment/schneider-electric-article-ats22d32q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22d32q.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22d47q",
+      "name": "ATS22D47Q — Soft Starter Ats22 Comanda 220V Forta 230V(11Kw)/400, 440V(22Kw)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22d47q",
+      "recordPath": "equipment/schneider-electric-article-ats22d47q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22d47q.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22d62q",
+      "name": "ATS22D62Q — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 440V, 15 to 30kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22d62q",
+      "recordPath": "equipment/schneider-electric-article-ats22d62q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22d62q.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22c11s6u",
+      "name": "ATS22C11S6U — soft starter-ATS22-control110V-power208V(30hp)/230V(40hp)/460V(75hp)/575V(100hp)",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22c11s6u",
+      "recordPath": "equipment/schneider-electric-article-ats22c11s6u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22c11s6u.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22c14s6",
+      "name": "ATS22C14S6 — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 500V, 37 to 90kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22c14s6",
+      "recordPath": "equipment/schneider-electric-article-ats22c14s6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22c14s6.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22c14s6u",
+      "name": "ATS22C14S6U — soft starter for asynchronous motor, Altistart 22, control 110V, 208 to 575V, 40 to 125hp",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22c14s6u",
+      "recordPath": "equipment/schneider-electric-article-ats22c14s6u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22c14s6u.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22c17s6",
+      "name": "ATS22C17S6 — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 500V, 45 to 110kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22c17s6",
+      "recordPath": "equipment/schneider-electric-article-ats22c17s6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22c17s6.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22c17s6u",
+      "name": "ATS22C17S6U — soft starter for asynchronous motor, Altistart 22, control 110V, 208 to 575V, 50 to 150hp",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22c17s6u",
+      "recordPath": "equipment/schneider-electric-article-ats22c17s6u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22c17s6u.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22c21q",
+      "name": "ATS22C21Q — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 440V, 55 to 110kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22c21q",
+      "recordPath": "equipment/schneider-electric-article-ats22c21q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22c21q.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22c21s6",
+      "name": "ATS22C21S6 — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 500V, 55 to 132kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22c21s6",
+      "recordPath": "equipment/schneider-electric-article-ats22c21s6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22c21s6.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22c21s6u",
+      "name": "ATS22C21S6U — soft starter for asynchronous motor, Altistart 22, control 110V, 208 to 575V, 60 to 200hp",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22c21s6u",
+      "recordPath": "equipment/schneider-electric-article-ats22c21s6u.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22c21s6u.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c11q4x1",
+      "name": "ATV680C11Q4X1 — Altivar ATV680 low harmonic drive, 110/90 kW, 400 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c11q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c11q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c11q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c16q4x1",
+      "name": "ATV680C16Q4X1 — Variable speed drive, Altivar Process ATV600, ATV680 Low Harmonic System, 160/132kW, 400V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c16q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c16q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c16q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c25q4x1",
+      "name": "ATV680C25Q4X1 — Variable speed drive, Altivar Process ATV600, ATV680 Low Harmonic System, 250/200kW, 400V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c25q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c25q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c25q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c71q4x1",
+      "name": "ATV680C71Q4X1 — Variable speed drive, Altivar Process ATV600, ATV680 Low Harmonic System, 710/560kW, 400V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c71q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c71q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c71q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c80q4x1",
+      "name": "ATV680C80Q4X1 — Variable speed drive, Altivar Process ATV600, ATV680 Low Harmonic System, 800/630kW, 400V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c80q4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c80q4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c80q4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c11t4x1",
+      "name": "ATV680C11T4X1 — Variable speed drive, Altivar Process ATV600, Compact System ATV680, 132/110 kW, 480 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c11t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c11t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c11t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c13t4x1",
+      "name": "ATV680C13T4X1 — Variable speed drive, Altivar Process ATV600, Compact System ATV680, 160/132 kW, 480 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c13t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c13t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c13t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c16t4x1",
+      "name": "ATV680C16T4X1 — Variable speed drive, Altivar Process ATV600, Compact System ATV680, 180/160 kW, 480 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c16t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c16t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c16t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c80t4x1",
+      "name": "ATV680C80T4X1 — Variable speed drive, Altivar Process ATV600, ATV680 Low Harmonic System, 900/710kW, 480V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c80t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c80t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c80t4x1.json"
+    },
+    {
+      "id": "toshiba-article-vfs15-4004pl1-w1",
+      "name": "VFS15-4004PL1-W1 — Toshiba variable frequency drive",
+      "manufacturer": "Toshiba",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/toshiba-article-vfs15-4004pl1-w1",
+      "recordPath": "equipment/toshiba-article-vfs15-4004pl1-w1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/toshiba-article-vfs15-4004pl1-w1.json"
+    },
+    {
+      "id": "toshiba-article-vfs15-4007pl1-w1",
+      "name": "VFS15-4007PL1-W1 — Toshiba variable frequency drive",
+      "manufacturer": "Toshiba",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/toshiba-article-vfs15-4007pl1-w1",
+      "recordPath": "equipment/toshiba-article-vfs15-4007pl1-w1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/toshiba-article-vfs15-4007pl1-w1.json"
+    },
+    {
+      "id": "toshiba-article-vfs15-4015pl1-w1",
+      "name": "VFS15-4015PL1-W1 — Toshiba variable frequency drive",
+      "manufacturer": "Toshiba",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/toshiba-article-vfs15-4015pl1-w1",
+      "recordPath": "equipment/toshiba-article-vfs15-4015pl1-w1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/toshiba-article-vfs15-4015pl1-w1.json"
+    },
+    {
+      "id": "toshiba-article-vfs15-4022pl1-w1",
+      "name": "VFS15-4022PL1-W1 — Toshiba variable frequency drive",
+      "manufacturer": "Toshiba",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/toshiba-article-vfs15-4022pl1-w1",
+      "recordPath": "equipment/toshiba-article-vfs15-4022pl1-w1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/toshiba-article-vfs15-4022pl1-w1.json"
+    },
+    {
+      "id": "toshiba-article-vfs15-4037pl1-w1",
+      "name": "VFS15-4037PL1-W1 — Toshiba variable frequency drive",
+      "manufacturer": "Toshiba",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/toshiba-article-vfs15-4037pl1-w1",
+      "recordPath": "equipment/toshiba-article-vfs15-4037pl1-w1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/toshiba-article-vfs15-4037pl1-w1.json"
+    },
+    {
+      "id": "circutor-article-f140010pc",
+      "name": "F140010PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f140010pc",
+      "recordPath": "equipment/circutor-article-f140010pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f140010pc.json"
+    },
+    {
+      "id": "circutor-article-f140025pc",
+      "name": "F140025PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f140025pc",
+      "recordPath": "equipment/circutor-article-f140025pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f140025pc.json"
+    },
+    {
+      "id": "circutor-article-f140030pc",
+      "name": "F140030PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f140030pc",
+      "recordPath": "equipment/circutor-article-f140030pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f140030pc.json"
+    },
+    {
+      "id": "circutor-article-f140040pc",
+      "name": "F140040PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f140040pc",
+      "recordPath": "equipment/circutor-article-f140040pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f140040pc.json"
+    },
+    {
+      "id": "circutor-article-f140050pc",
+      "name": "F140050PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f140050pc",
+      "recordPath": "equipment/circutor-article-f140050pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f140050pc.json"
+    },
+    {
+      "id": "circutor-article-f140060pc",
+      "name": "F140060PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f140060pc",
+      "recordPath": "equipment/circutor-article-f140060pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f140060pc.json"
+    },
+    {
+      "id": "circutor-article-f140070pc",
+      "name": "F140070PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f140070pc",
+      "recordPath": "equipment/circutor-article-f140070pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f140070pc.json"
+    },
+    {
+      "id": "circutor-article-f1m40010pc",
+      "name": "F1M40010PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f1m40010pc",
+      "recordPath": "equipment/circutor-article-f1m40010pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f1m40010pc.json"
+    },
+    {
+      "id": "circutor-article-f1m40015pc",
+      "name": "F1M40015PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f1m40015pc",
+      "recordPath": "equipment/circutor-article-f1m40015pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f1m40015pc.json"
+    },
+    {
+      "id": "circutor-article-f1m40020pc",
+      "name": "F1M40020PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f1m40020pc",
+      "recordPath": "equipment/circutor-article-f1m40020pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f1m40020pc.json"
+    },
+    {
+      "id": "circutor-article-f1m40025pc",
+      "name": "F1M40025PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f1m40025pc",
+      "recordPath": "equipment/circutor-article-f1m40025pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f1m40025pc.json"
+    },
+    {
+      "id": "circutor-article-f1m40030pc",
+      "name": "F1M40030PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f1m40030pc",
+      "recordPath": "equipment/circutor-article-f1m40030pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f1m40030pc.json"
+    },
+    {
+      "id": "circutor-article-f1m40040pc",
+      "name": "F1M40040PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f1m40040pc",
+      "recordPath": "equipment/circutor-article-f1m40040pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f1m40040pc.json"
+    },
+    {
+      "id": "circutor-article-f1m40050pc",
+      "name": "F1M40050PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f1m40050pc",
+      "recordPath": "equipment/circutor-article-f1m40050pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f1m40050pc.json"
+    },
+    {
+      "id": "circutor-article-f1m40060pc",
+      "name": "F1M40060PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f1m40060pc",
+      "recordPath": "equipment/circutor-article-f1m40060pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f1m40060pc.json"
+    },
+    {
+      "id": "circutor-article-f1m40080pc",
+      "name": "F1M40080PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f1m40080pc",
+      "recordPath": "equipment/circutor-article-f1m40080pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f1m40080pc.json"
+    },
+    {
+      "id": "circutor-article-f1m40500pc",
+      "name": "F1M40500PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f1m40500pc",
+      "recordPath": "equipment/circutor-article-f1m40500pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f1m40500pc.json"
+    },
+    {
+      "id": "circutor-article-f1m40650pc",
+      "name": "F1M40650PC — Circutor motor run capacitor",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-f1m40650pc",
+      "recordPath": "equipment/circutor-article-f1m40650pc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-f1m40650pc.json"
+    },
+    {
+      "id": "schneider-electric-article-ats22c14q",
+      "name": "ATS22C14Q — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 440V, 37 to 75kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22c14q",
+      "recordPath": "equipment/schneider-electric-article-ats22c14q.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22c14q.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d810w-0-1k-008",
+      "name": "FREQROL FR-D810W-0.1K-008",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d810w-0-1k-008",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d810w-0-1k-008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d810w-0-1k-008.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d810w-0-2k-014",
+      "name": "FR-D810W-0.2K-014 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d810w-0-2k-014",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d810w-0-2k-014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d810w-0-2k-014.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d810w-0-4k-025",
+      "name": "FR-D810W-0.4K-025 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d810w-0-4k-025",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d810w-0-4k-025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d810w-0-4k-025.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820-0-1k-008",
+      "name": "FR-D820-0.1K-008 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820-0-1k-008",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820-0-1k-008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820-0-1k-008.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820-0-4k-025",
+      "name": "FR-D820-0.4K-025 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820-0-4k-025",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820-0-4k-025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820-0-4k-025.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820-0-75k-042",
+      "name": "FR-D820-0.75K-042 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820-0-75k-042",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820-0-75k-042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820-0-75k-042.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820-1-5k-070",
+      "name": "FR-D820-1.5K-070 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820-1-5k-070",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820-1-5k-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820-1-5k-070.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820s-0-75k-042",
+      "name": "FREQROL FR-D820S-0.75K-042",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820s-0-75k-042",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820s-0-75k-042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820s-0-75k-042.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820s-1-5k-070",
+      "name": "FREQROL FR-D820S-1.5K-070",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820s-1-5k-070",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820s-1-5k-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820s-1-5k-070.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820s-2-2k-100",
+      "name": "FREQROL FR-D820S-2.2K-100",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820s-2-2k-100",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820s-2-2k-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820s-2-2k-100.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d840-0-4k-012",
+      "name": "FREQROL FR-D840-0.4K-012",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d840-0-4k-012",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d840-0-4k-012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d840-0-4k-012.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d840-0-75k-022",
+      "name": "FREQROL FR-D840-0.75K-022",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d840-0-75k-022",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d840-0-75k-022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d840-0-75k-022.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d840-1-5k-037",
+      "name": "FREQROL FR-D840-1.5K-037",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d840-1-5k-037",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d840-1-5k-037.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d840-1-5k-037.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d840-11k-230",
+      "name": "FREQROL FR-D840-11K-230",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d840-11k-230",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d840-11k-230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d840-11k-230.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-30k-1",
+      "name": "FR-A820-30K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-30k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-30k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-30k-1.json"
     }
   ]
 }

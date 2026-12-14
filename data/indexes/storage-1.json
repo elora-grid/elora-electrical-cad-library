@@ -1065,6 +1065,171 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/sungrow-article-st5015ux-s-4h",
       "recordPath": "equipment/sungrow-article-st5015ux-s-4h.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/sungrow-article-st5015ux-s-4h.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsbth4ll",
+      "name": "GVSBTH4LL — Galaxy VS Smart Modular Battery String High Capacity 9Ah Long Life",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsbth4ll",
+      "recordPath": "equipment/schneider-electric-article-gvsbth4ll.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsbth4ll.json"
+    },
+    {
+      "id": "circutor-article-m84011",
+      "name": "M84011. — MYeBOX-BAT",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m84011",
+      "recordPath": "equipment/circutor-article-m84011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m84011.json"
+    },
+    {
+      "id": "kehua-article-bcs1000k-c-hud",
+      "name": "BCS1000K-C-HUD — Kehua power conversion system",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs1000k-c-hud",
+      "recordPath": "equipment/kehua-article-bcs1000k-c-hud.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs1000k-c-hud.json"
+    },
+    {
+      "id": "kehua-article-bcs100k-a",
+      "name": "BCS100K-A — Kehua power conversion system",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs100k-a",
+      "recordPath": "equipment/kehua-article-bcs100k-a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs100k-a.json"
+    },
+    {
+      "id": "kehua-article-bcs100k-b-hm-x2",
+      "name": "BCS100K-B-HM X2 — Kehua power conversion system",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs100k-b-hm-x2",
+      "recordPath": "equipment/kehua-article-bcs100k-b-hm-x2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs100k-b-hm-x2.json"
+    },
+    {
+      "id": "kehua-article-bcs1250k-b-hud",
+      "name": "BCS1250K-B-HUD — Kehua power conversion system",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs1250k-b-hud",
+      "recordPath": "equipment/kehua-article-bcs1250k-b-hud.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs1250k-b-hud.json"
+    },
+    {
+      "id": "kehua-article-bcs1250k-c-hud",
+      "name": "BCS1250K-C-HUD — Kehua power conversion system",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs1250k-c-hud",
+      "recordPath": "equipment/kehua-article-bcs1250k-c-hud.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs1250k-c-hud.json"
+    },
+    {
+      "id": "kehua-article-bcs1500k-b-hud",
+      "name": "BCS1500K-B-HUD — Kehua power conversion system",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs1500k-b-hud",
+      "recordPath": "equipment/kehua-article-bcs1500k-b-hud.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs1500k-b-hud.json"
+    },
+    {
+      "id": "kehua-article-bcs1725k-b-hud",
+      "name": "BCS1725K-B-HUD — BCS1250K~1725K-B-HUD",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs1725k-b-hud",
+      "recordPath": "equipment/kehua-article-bcs1725k-b-hud.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs1725k-b-hud.json"
+    },
+    {
+      "id": "kehua-article-bcs200k-b-hm-x2",
+      "name": "BCS200K-B-HM X2 — BCS100K~200K-B-HM X2",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs200k-b-hm-x2",
+      "recordPath": "equipment/kehua-article-bcs200k-b-hm-x2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs200k-b-hm-x2.json"
+    },
+    {
+      "id": "kehua-article-bcs250k-a",
+      "name": "BCS250K-A — BCS100K-500K-A",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs250k-a",
+      "recordPath": "equipment/kehua-article-bcs250k-a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs250k-a.json"
+    },
+    {
+      "id": "kehua-article-bcs500k-a",
+      "name": "BCS500K-A — BCS100K-500K-A",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs500k-a",
+      "recordPath": "equipment/kehua-article-bcs500k-a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs500k-a.json"
+    },
+    {
+      "id": "kehua-article-bcs2500k-b-hud-t",
+      "name": "BCS2500K-B-HUD/T — Kehua energy storage power conversion and transformer system",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs2500k-b-hud-t",
+      "recordPath": "equipment/kehua-article-bcs2500k-b-hud-t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs2500k-b-hud-t.json"
+    },
+    {
+      "id": "kehua-article-bcs3000k-b-hud-t",
+      "name": "BCS3000K-B-HUD/T — Kehua energy storage power conversion and transformer system",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs3000k-b-hud-t",
+      "recordPath": "equipment/kehua-article-bcs3000k-b-hud-t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs3000k-b-hud-t.json"
+    },
+    {
+      "id": "kehua-article-bcs3450k-b-hud-t",
+      "name": "BCS3450K-B-HUD/T — BCS2500K~3450K-B-HUD/T Series",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-bcs3450k-b-hud-t",
+      "recordPath": "equipment/kehua-article-bcs3450k-b-hud-t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-bcs3450k-b-hud-t.json"
     }
   ]
 }

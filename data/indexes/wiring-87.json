@@ -828,6 +828,820 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-hyw010h",
       "recordPath": "equipment/hager-article-hyw010h.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-hyw010h.json"
+    },
+    {
+      "id": "danfoss-article-130b5774",
+      "name": "130B5774 — Accessory bag, FCD302",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5774",
+      "recordPath": "equipment/danfoss-article-130b5774.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5774.json"
+    },
+    {
+      "id": "rittal-article-9344-610",
+      "name": "9344.610 — Box terminal for NH fuse-switch disconnectors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-610",
+      "recordPath": "equipment/rittal-article-9344-610.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-610.json"
+    },
+    {
+      "id": "rittal-article-9344-620",
+      "name": "9344.620 — Box terminal for NH fuse-switch disconnectors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-620",
+      "recordPath": "equipment/rittal-article-9344-620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-620.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cat-csja-1c",
+      "name": "CAT-CSJA-1C — Inline Splice: Cold Shrink, 15-35 kV",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cat-csja-1c",
+      "recordPath": "equipment/raychem-te-connectivity-article-cat-csja-1c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cat-csja-1c.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-203161-064",
+      "name": "203161-064 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-203161-064",
+      "recordPath": "equipment/raychem-te-connectivity-article-203161-064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-203161-064.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-500041-013",
+      "name": "500041-013 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-500041-013",
+      "recordPath": "equipment/raychem-te-connectivity-article-500041-013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-500041-013.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cj0370-068",
+      "name": "CJ0370-068 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cj0370-068",
+      "recordPath": "equipment/raychem-te-connectivity-article-cj0370-068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cj0370-068.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cl0716-068",
+      "name": "CL0716-068 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cl0716-068",
+      "recordPath": "equipment/raychem-te-connectivity-article-cl0716-068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cl0716-068.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-d20550-064",
+      "name": "D20550-064 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-d20550-064",
+      "recordPath": "equipment/raychem-te-connectivity-article-d20550-064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-d20550-064.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-d40053-013",
+      "name": "D40053-013 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-d40053-013",
+      "recordPath": "equipment/raychem-te-connectivity-article-d40053-013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-d40053-013.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-e19515-013",
+      "name": "E19515-013 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-e19515-013",
+      "recordPath": "equipment/raychem-te-connectivity-article-e19515-013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-e19515-013.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-e19515-062",
+      "name": "E19515-062 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-e19515-062",
+      "recordPath": "equipment/raychem-te-connectivity-article-e19515-062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-e19515-062.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-e56922-064",
+      "name": "E56922-064 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-e56922-064",
+      "recordPath": "equipment/raychem-te-connectivity-article-e56922-064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-e56922-064.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-f20318-069",
+      "name": "F20318-069 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-f20318-069",
+      "recordPath": "equipment/raychem-te-connectivity-article-f20318-069.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-f20318-069.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-f94826-014",
+      "name": "F94826-014 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-f94826-014",
+      "recordPath": "equipment/raychem-te-connectivity-article-f94826-014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-f94826-014.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-435964-005",
+      "name": "435964-005 — Raychem (TE Connectivity) power cable joint",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-435964-005",
+      "recordPath": "equipment/raychem-te-connectivity-article-435964-005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-435964-005.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-742283-000",
+      "name": "742283-000 — Raychem (TE Connectivity) power cable joint",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-742283-000",
+      "recordPath": "equipment/raychem-te-connectivity-article-742283-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-742283-000.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-526474-000",
+      "name": "526474-000 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-526474-000",
+      "recordPath": "equipment/raychem-te-connectivity-article-526474-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-526474-000.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-a50421-000",
+      "name": "A50421-000 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-a50421-000",
+      "recordPath": "equipment/raychem-te-connectivity-article-a50421-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-a50421-000.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cb1373-000",
+      "name": "CB1373-000 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cb1373-000",
+      "recordPath": "equipment/raychem-te-connectivity-article-cb1373-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cb1373-000.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cb2528-000",
+      "name": "CB2528-000 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cb2528-000",
+      "recordPath": "equipment/raychem-te-connectivity-article-cb2528-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cb2528-000.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-d05683-000",
+      "name": "D05683-000 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-d05683-000",
+      "recordPath": "equipment/raychem-te-connectivity-article-d05683-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-d05683-000.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cat-hvs-1c",
+      "name": "CAT-HVS-1C — Heat Shrink Shielded Cable Splice Kit",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cat-hvs-1c",
+      "recordPath": "equipment/raychem-te-connectivity-article-cat-hvs-1c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cat-hvs-1c.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cat-hvs-c-s-1520s",
+      "name": "CAT-HVS-C-S-1520S — Heat Shrink Splices: In-Line with Rayfit Sleeve",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cat-hvs-c-s-1520s",
+      "recordPath": "equipment/raychem-te-connectivity-article-cat-hvs-c-s-1520s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cat-hvs-c-s-1520s.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cat-hvs-c-sj",
+      "name": "CAT-HVS-C-SJ — Heat Shrink Splice - HVS-C-SJ In-Line",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cat-hvs-c-sj",
+      "recordPath": "equipment/raychem-te-connectivity-article-cat-hvs-c-sj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cat-hvs-c-sj.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cat-hvs-t-hvsr-t",
+      "name": "CAT-HVS-T-HVSR-T — Heat Shrink Splices: Trifurcating and Transition Kits",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cat-hvs-t-hvsr-t",
+      "recordPath": "equipment/raychem-te-connectivity-article-cat-hvs-t-hvsr-t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cat-hvs-t-hvsr-t.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-hvs-t-1580",
+      "name": "HVS-T-1580 Heat Shrink Splices",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-hvs-t-1580",
+      "recordPath": "equipment/raychem-te-connectivity-article-hvs-t-1580.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-hvs-t-1580.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cat-csj-sr",
+      "name": "CAT-CSJ-SR — In Line Cold Shrinkable Joints, 15-35 kV",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cat-csj-sr",
+      "recordPath": "equipment/raychem-te-connectivity-article-cat-csj-sr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cat-csj-sr.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cat-csja-jcn",
+      "name": "CAT-CSJA-JCN — Inline Joint: Cold Shrink for JCN Cables 15-35 kV",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cat-csja-jcn",
+      "recordPath": "equipment/raychem-te-connectivity-article-cat-csja-jcn.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cat-csja-jcn.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-e06317-000",
+      "name": "E06317-000 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-e06317-000",
+      "recordPath": "equipment/raychem-te-connectivity-article-e06317-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-e06317-000.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-ed0873-000",
+      "name": "ED0873-000 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-ed0873-000",
+      "recordPath": "equipment/raychem-te-connectivity-article-ed0873-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-ed0873-000.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-f59451-000",
+      "name": "F59451-000 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-f59451-000",
+      "recordPath": "equipment/raychem-te-connectivity-article-f59451-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-f59451-000.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-041653-011",
+      "name": "041653-011 — Raychem (TE Connectivity) power cable joint",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-041653-011",
+      "recordPath": "equipment/raychem-te-connectivity-article-041653-011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-041653-011.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-348713-011",
+      "name": "348713-011 — Raychem (TE Connectivity) power cable joint",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-348713-011",
+      "recordPath": "equipment/raychem-te-connectivity-article-348713-011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-348713-011.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cat-rpit",
+      "name": "CAT-RPIT — Raychem Plug-In Terminations",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cat-rpit",
+      "recordPath": "equipment/raychem-te-connectivity-article-cat-rpit.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cat-rpit.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-406887-005",
+      "name": "406887-005 — Raychem (TE Connectivity) power cable joint",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-406887-005",
+      "recordPath": "equipment/raychem-te-connectivity-article-406887-005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-406887-005.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-e19515-015",
+      "name": "E19515-015 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-e19515-015",
+      "recordPath": "equipment/raychem-te-connectivity-article-e19515-015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-e19515-015.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-e19515-063",
+      "name": "E19515-063 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-e19515-063",
+      "recordPath": "equipment/raychem-te-connectivity-article-e19515-063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-e19515-063.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-e19515-064",
+      "name": "E19515-064 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-e19515-064",
+      "recordPath": "equipment/raychem-te-connectivity-article-e19515-064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-e19515-064.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cf6297-014",
+      "name": "CF6297-014 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cf6297-014",
+      "recordPath": "equipment/raychem-te-connectivity-article-cf6297-014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cf6297-014.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-d24234-073",
+      "name": "D24234-073 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-d24234-073",
+      "recordPath": "equipment/raychem-te-connectivity-article-d24234-073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-d24234-073.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-631339-015",
+      "name": "631339-015 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-631339-015",
+      "recordPath": "equipment/raychem-te-connectivity-article-631339-015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-631339-015.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-c66930-062",
+      "name": "C66930-062 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-c66930-062",
+      "recordPath": "equipment/raychem-te-connectivity-article-c66930-062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-c66930-062.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-c66930-063",
+      "name": "C66930-063 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-c66930-063",
+      "recordPath": "equipment/raychem-te-connectivity-article-c66930-063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-c66930-063.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-d20550-073",
+      "name": "D20550-073 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-d20550-073",
+      "recordPath": "equipment/raychem-te-connectivity-article-d20550-073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-d20550-073.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-f20318-062",
+      "name": "F20318-062 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-f20318-062",
+      "recordPath": "equipment/raychem-te-connectivity-article-f20318-062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-f20318-062.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-c17479-062",
+      "name": "C17479-062 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-c17479-062",
+      "recordPath": "equipment/raychem-te-connectivity-article-c17479-062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-c17479-062.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-c17479-073",
+      "name": "C17479-073 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-c17479-073",
+      "recordPath": "equipment/raychem-te-connectivity-article-c17479-073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-c17479-073.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-e35819-062",
+      "name": "E35819-062 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-e35819-062",
+      "recordPath": "equipment/raychem-te-connectivity-article-e35819-062.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-e35819-062.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-f77770-013",
+      "name": "F77770-013 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-f77770-013",
+      "recordPath": "equipment/raychem-te-connectivity-article-f77770-013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-f77770-013.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-f94826-013",
+      "name": "F94826-013 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-f94826-013",
+      "recordPath": "equipment/raychem-te-connectivity-article-f94826-013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-f94826-013.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-f94826-074",
+      "name": "F94826-074 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-f94826-074",
+      "recordPath": "equipment/raychem-te-connectivity-article-f94826-074.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-f94826-074.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-a42358-073",
+      "name": "A42358-073 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-a42358-073",
+      "recordPath": "equipment/raychem-te-connectivity-article-a42358-073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-a42358-073.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-c00469-064",
+      "name": "C00469-064 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-c00469-064",
+      "recordPath": "equipment/raychem-te-connectivity-article-c00469-064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-c00469-064.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cf8085-011",
+      "name": "CF8085-011 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cf8085-011",
+      "recordPath": "equipment/raychem-te-connectivity-article-cf8085-011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cf8085-011.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-d76203-064",
+      "name": "D76203-064 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-d76203-064",
+      "recordPath": "equipment/raychem-te-connectivity-article-d76203-064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-d76203-064.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-e35450-073",
+      "name": "E35450-073 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-e35450-073",
+      "recordPath": "equipment/raychem-te-connectivity-article-e35450-073.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-e35450-073.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-f26134-011",
+      "name": "F26134-011 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-f26134-011",
+      "recordPath": "equipment/raychem-te-connectivity-article-f26134-011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-f26134-011.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-cm0727-000",
+      "name": "CM0727-000 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-cm0727-000",
+      "recordPath": "equipment/raychem-te-connectivity-article-cm0727-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-cm0727-000.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-2259766-1",
+      "name": "2259766-1 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-2259766-1",
+      "recordPath": "equipment/raychem-te-connectivity-article-2259766-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-2259766-1.json"
+    },
+    {
+      "id": "raychem-te-connectivity-article-2259767-1",
+      "name": "2259767-1 — Raychem (TE Connectivity) power cable termination",
+      "manufacturer": "Raychem (TE Connectivity)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/raychem-te-connectivity-article-2259767-1",
+      "recordPath": "equipment/raychem-te-connectivity-article-2259767-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/raychem-te-connectivity-article-2259767-1.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432479",
+      "name": "LV432479 — Set of 3 connectors - 1 cable - 35..300 mm²",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432479",
+      "recordPath": "equipment/schneider-electric-article-lv432479.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432479.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432480",
+      "name": "LV432480 — Aluminium bare cable connectors, ComPacT NSX, for 1 cable 35mm² to 300mm², 630A, set of 4 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432480",
+      "recordPath": "equipment/schneider-electric-article-lv432480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432480.json"
+    },
+    {
+      "id": "bender-article-b91067901",
+      "name": "B91067901 — A set of screw terminals",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067901",
+      "recordPath": "equipment/bender-article-b91067901.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067901.json"
+    },
+    {
+      "id": "bender-article-b91067902",
+      "name": "B91067902 — A set of push-wire terminals",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067902",
+      "recordPath": "equipment/bender-article-b91067902.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067902.json"
+    },
+    {
+      "id": "bender-article-b98110090",
+      "name": "B98110090 — CTXS-100",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98110090",
+      "recordPath": "equipment/bender-article-b98110090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98110090.json"
+    },
+    {
+      "id": "bender-article-b98110091",
+      "name": "B98110091 — CTXS-250",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98110091",
+      "recordPath": "equipment/bender-article-b98110091.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98110091.json"
+    },
+    {
+      "id": "bender-article-b98110092",
+      "name": "B98110092 — CTXS-500",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98110092",
+      "recordPath": "equipment/bender-article-b98110092.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98110092.json"
+    },
+    {
+      "id": "bender-article-b98110093",
+      "name": "B98110093 — CTXS-1000",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98110093",
+      "recordPath": "equipment/bender-article-b98110093.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98110093.json"
+    },
+    {
+      "id": "circutor-article-m8401c",
+      "name": "M8401C. — V-Wire x4",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8401c",
+      "recordPath": "equipment/circutor-article-m8401c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8401c.json"
+    },
+    {
+      "id": "circutor-article-m8401d",
+      "name": "M8401D. — V-Wire x5",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8401d",
+      "recordPath": "equipment/circutor-article-m8401d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8401d.json"
+    },
+    {
+      "id": "circutor-article-m8441f",
+      "name": "M8441F. — MYeBOX-PSN",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8441f",
+      "recordPath": "equipment/circutor-article-m8441f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8441f.json"
+    },
+    {
+      "id": "circutor-article-m89909",
+      "name": "M89909 — VCC-1",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m89909",
+      "recordPath": "equipment/circutor-article-m89909.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m89909.json"
+    },
+    {
+      "id": "circutor-article-m8990h",
+      "name": "M8990H. — MAG-ADAP",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8990h",
+      "recordPath": "equipment/circutor-article-m8990h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8990h.json"
     }
   ]
 }

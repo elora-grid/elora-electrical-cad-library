@@ -1125,6 +1125,154 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-181b0761",
       "recordPath": "equipment/danfoss-article-181b0761.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-181b0761.json"
+    },
+    {
+      "id": "danfoss-article-181b0244",
+      "name": "181B0244 — USB/RS485 cable",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-181b0244",
+      "recordPath": "equipment/danfoss-article-181b0244.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-181b0244.json"
+    },
+    {
+      "id": "danfoss-article-130b1156",
+      "name": "130B1156 — USB extension Cable, 650mm",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1156",
+      "recordPath": "equipment/danfoss-article-130b1156.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1156.json"
+    },
+    {
+      "id": "weg-article-ssw900-ceth-w",
+      "name": "SSW900-CETH-W — WEG Ethernet communication module",
+      "manufacturer": "WEG",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/weg-article-ssw900-ceth-w",
+      "recordPath": "equipment/weg-article-ssw900-ceth-w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weg-article-ssw900-ceth-w.json"
+    },
+    {
+      "id": "danfoss-article-176f1742",
+      "name": "176F1742 — Top-entry Sub D9 Connector Kit for VLT® FC Series Drives",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f1742",
+      "recordPath": "equipment/danfoss-article-176f1742.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f1742.json"
+    },
+    {
+      "id": "legrand-article-028170",
+      "name": "028170 — Option permettant de rendre le DMX³1600 communicant pour la supervision",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028170",
+      "recordPath": "equipment/legrand-article-028170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028170.json"
+    },
+    {
+      "id": "bender-article-b95061065",
+      "name": "B95061065 — COMTRAXX COM465IP",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b95061065",
+      "recordPath": "equipment/bender-article-b95061065.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b95061065.json"
+    },
+    {
+      "id": "circutor-article-m56e05",
+      "name": "M56E05. — M-CVM-AB-Modbus-TCP (bridge)",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56e05",
+      "recordPath": "equipment/circutor-article-m56e05.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56e05.json"
+    },
+    {
+      "id": "circutor-article-m56e06",
+      "name": "M56E06. — M-CVM-B-DATALOGGER",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56e06",
+      "recordPath": "equipment/circutor-article-m56e06.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56e06.json"
+    },
+    {
+      "id": "circutor-article-m56e07",
+      "name": "M56E07. — M-CVM-AB-MBUS",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56e07",
+      "recordPath": "equipment/circutor-article-m56e07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56e07.json"
+    },
+    {
+      "id": "circutor-article-m56e0a",
+      "name": "M56E0A. — M-CVM-AB-Modbus-TCP (switch)",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56e0a",
+      "recordPath": "equipment/circutor-article-m56e0a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56e0a.json"
+    },
+    {
+      "id": "circutor-article-r1lvar",
+      "name": "R1LVAR — SmartLink-VAR",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r1lvar",
+      "recordPath": "equipment/circutor-article-r1lvar.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r1lvar.json"
+    },
+    {
+      "id": "westermo-article-ibex-rt-280",
+      "name": "Ibex-RT-280 — Westermo wireless LAN access point",
+      "manufacturer": "Westermo",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/westermo-article-ibex-rt-280",
+      "recordPath": "equipment/westermo-article-ibex-rt-280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/westermo-article-ibex-rt-280.json"
+    },
+    {
+      "id": "westermo-article-lynx-3518-e-f2g2-5-f2g-t14g-lv",
+      "name": "Lynx-3518-E-F2G2.5-F2G-T14G-LV — Westermo managed Ethernet switch and router",
+      "manufacturer": "Westermo",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/westermo-article-lynx-3518-e-f2g2-5-f2g-t14g-lv",
+      "recordPath": "equipment/westermo-article-lynx-3518-e-f2g2-5-f2g-t14g-lv.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/westermo-article-lynx-3518-e-f2g2-5-f2g-t14g-lv.json"
     }
   ]
 }

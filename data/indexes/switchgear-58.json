@@ -1676,6 +1676,872 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-jn001bp",
       "recordPath": "equipment/hager-article-jn001bp.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-jn001bp.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsbpar10k30h",
+      "name": "GVSBPAR10K30H — Galaxy VS Parallel Maintenance Bypass Panel for 2 UPSs, 10-30kW 400V Wallmount",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsbpar10k30h",
+      "recordPath": "equipment/schneider-electric-article-gvsbpar10k30h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsbpar10k30h.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsbpar40k50h",
+      "name": "GVSBPAR40K50H — Parallel Maintenance Bypass Panel for 2 UPSs, 40-50kW 400V wallmount, for Galaxy VS and Easy UPS 3S",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsbpar40k50h",
+      "recordPath": "equipment/schneider-electric-article-gvsbpar40k50h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsbpar40k50h.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsbpar60k120h",
+      "name": "GVSBPAR60K120H — Vzporedna obvodna plošča za vzdrževanje za 2 UPS-a, 60–120 kW, 400 V, stenska montaža, za Galaxy VS in Easy UPS 3S/3M/3M Pro",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsbpar60k120h",
+      "recordPath": "equipment/schneider-electric-article-gvsbpar60k120h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsbpar60k120h.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsbpsu10k20h",
+      "name": "GVSBPSU10K20H — Maintenance Bypass Panel, single unit, 10-20kW 400V wallmount, for Galaxy VS and Easy UPS 3S",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsbpsu10k20h",
+      "recordPath": "equipment/schneider-electric-article-gvsbpsu10k20h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsbpsu10k20h.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsbpsu60g-wp",
+      "name": "GVSBPSU60G-WP — Galaxy VS Maintenance Bypass Panel, single unit, 10-30kW 208V, 20-60kW 480V wallmount",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsbpsu60g-wp",
+      "recordPath": "equipment/schneider-electric-article-gvsbpsu60g-wp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsbpsu60g-wp.json"
+    },
+    {
+      "id": "legrand-article-4-222-16",
+      "name": "4 222 16 — Interrupteur à déclenchement libre DPX³-I630 - 3P - 400A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-222-16",
+      "recordPath": "equipment/legrand-article-4-222-16.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-222-16.json"
+    },
+    {
+      "id": "legrand-article-4-222-17",
+      "name": "4 222 17 — Interrupteur à déclenchement libre DPX³-I630 - 3P - 630A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-222-17",
+      "recordPath": "equipment/legrand-article-4-222-17.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-222-17.json"
+    },
+    {
+      "id": "legrand-article-4-222-18",
+      "name": "4 222 18 — Interrupteur à déclenchement libre DPX³-I630 - 4P - 400A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-222-18",
+      "recordPath": "equipment/legrand-article-4-222-18.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-222-18.json"
+    },
+    {
+      "id": "legrand-article-4-222-19",
+      "name": "4 222 19 — Interrupteur à déclenchement libre DPX³-I630 - 4P - 630A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-222-19",
+      "recordPath": "equipment/legrand-article-4-222-19.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-222-19.json"
+    },
+    {
+      "id": "legrand-article-420199",
+      "name": "420199 — Interrupteur à déclenchement libre DPX³-I160 - 4P - 160A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420199",
+      "recordPath": "equipment/legrand-article-420199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420199.json"
+    },
+    {
+      "id": "legrand-article-420198",
+      "name": "420198 — Interrupteur à déclenchement libre DPX³-I160 - 3P - 160A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420198",
+      "recordPath": "equipment/legrand-article-420198.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420198.json"
+    },
+    {
+      "id": "legrand-article-420299",
+      "name": "420299 — Interrupteur à déclenchement libre DPX³-I250 - 3P - 250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420299",
+      "recordPath": "equipment/legrand-article-420299.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420299.json"
+    },
+    {
+      "id": "legrand-article-420300",
+      "name": "420300 — Interrupteur à déclenchement libre DPX³-I250 - 4P - 250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420300",
+      "recordPath": "equipment/legrand-article-420300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420300.json"
+    },
+    {
+      "id": "rittal-article-sv-3431-000",
+      "name": "SV 3431.000 — NH fuse-switch-disconnectors, size 000 for mounting plate assembly",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-3431-000",
+      "recordPath": "equipment/rittal-article-sv-3431-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-3431-000.json"
+    },
+    {
+      "id": "rittal-article-3071-000",
+      "name": "3071.000 — Micro-switch for NH fuse-switch disconnectors/NH slimline fuse-switch disconnectors (185 mm)",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3071-000",
+      "recordPath": "equipment/rittal-article-3071-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3071-000.json"
+    },
+    {
+      "id": "rittal-article-3431-000",
+      "name": "3431.000 — NH fuse-switch-disconnectors, size 000 for mounting plate assembly",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3431-000",
+      "recordPath": "equipment/rittal-article-3431-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3431-000.json"
+    },
+    {
+      "id": "rittal-article-3431-020",
+      "name": "3431.020 — NH fuse-switch-disconnectors, size 000",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3431-020",
+      "recordPath": "equipment/rittal-article-3431-020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3431-020.json"
+    },
+    {
+      "id": "rittal-article-3431-030",
+      "name": "3431.030 — NH fuse-switch-disconnectors, size 000",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3431-030",
+      "recordPath": "equipment/rittal-article-3431-030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3431-030.json"
+    },
+    {
+      "id": "rittal-article-9343-000",
+      "name": "9343.000 — NH fuse-switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9343-000",
+      "recordPath": "equipment/rittal-article-9343-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9343-000.json"
+    },
+    {
+      "id": "rittal-article-9343-010",
+      "name": "9343.010 — NH fuse-switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9343-010",
+      "recordPath": "equipment/rittal-article-9343-010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9343-010.json"
+    },
+    {
+      "id": "rittal-article-9343-020",
+      "name": "9343.020 — NH Fuse-Switch Disconnectors With electronic fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9343-020",
+      "recordPath": "equipment/rittal-article-9343-020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9343-020.json"
+    },
+    {
+      "id": "rittal-article-9343-030",
+      "name": "9343.030 — NH Fuse-Switch Disconnectors With electronic fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9343-030",
+      "recordPath": "equipment/rittal-article-9343-030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9343-030.json"
+    },
+    {
+      "id": "rittal-article-9343-040",
+      "name": "9343.040 — NH Fuse-Switch Disconnectors with electromechanical fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9343-040",
+      "recordPath": "equipment/rittal-article-9343-040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9343-040.json"
+    },
+    {
+      "id": "rittal-article-9343-050",
+      "name": "9343.050 — NH fuse-switch disconnector with electromechanical fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9343-050",
+      "recordPath": "equipment/rittal-article-9343-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9343-050.json"
+    },
+    {
+      "id": "rittal-article-9343-100",
+      "name": "9343.100 — NH Fuse-Switch Disconnectors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9343-100",
+      "recordPath": "equipment/rittal-article-9343-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9343-100.json"
+    },
+    {
+      "id": "rittal-article-9343-110",
+      "name": "9343.110 — NH Fuse-Switch Disconnectors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9343-110",
+      "recordPath": "equipment/rittal-article-9343-110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9343-110.json"
+    },
+    {
+      "id": "rittal-article-9343-120",
+      "name": "9343.120 — NH fuse-switch disconnector with electronic fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9343-120",
+      "recordPath": "equipment/rittal-article-9343-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9343-120.json"
+    },
+    {
+      "id": "rittal-article-9343-130",
+      "name": "9343.130 — NH fuse-switch disconnector with electronic fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9343-130",
+      "recordPath": "equipment/rittal-article-9343-130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9343-130.json"
+    },
+    {
+      "id": "rittal-article-9343-140",
+      "name": "9343.140 — NH fuse-switch disconnector with electromechanical fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9343-140",
+      "recordPath": "equipment/rittal-article-9343-140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9343-140.json"
+    },
+    {
+      "id": "rittal-article-9344-030",
+      "name": "9344.030 — NH fuse-switch disconnector with electronic fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-030",
+      "recordPath": "equipment/rittal-article-9344-030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-030.json"
+    },
+    {
+      "id": "rittal-article-9344-040",
+      "name": "9344.040 — NH fuse-switch disconnector with electromechanical fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-040",
+      "recordPath": "equipment/rittal-article-9344-040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-040.json"
+    },
+    {
+      "id": "rittal-article-9344-050",
+      "name": "9344.050 — NH fuse-switch disconnector with electromechanical fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-050",
+      "recordPath": "equipment/rittal-article-9344-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-050.json"
+    },
+    {
+      "id": "rittal-article-9344-100",
+      "name": "9344.100 — NH fuse-switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-100",
+      "recordPath": "equipment/rittal-article-9344-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-100.json"
+    },
+    {
+      "id": "rittal-article-9344-110",
+      "name": "9344.110 — NH fuse-switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-110",
+      "recordPath": "equipment/rittal-article-9344-110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-110.json"
+    },
+    {
+      "id": "rittal-article-9344-130",
+      "name": "9344.130 — NH fuse-switch disconnector with electronic fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-130",
+      "recordPath": "equipment/rittal-article-9344-130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-130.json"
+    },
+    {
+      "id": "rittal-article-9344-150",
+      "name": "9344.150 — NH fuse-switch disconnector with electromechanical fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-150",
+      "recordPath": "equipment/rittal-article-9344-150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-150.json"
+    },
+    {
+      "id": "rittal-article-9344-210",
+      "name": "9344.210 — NH fuse-switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-210",
+      "recordPath": "equipment/rittal-article-9344-210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-210.json"
+    },
+    {
+      "id": "rittal-article-9344-230",
+      "name": "9344.230 — NH fuse-switch disconnector with electronic fuse monitoring",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-230",
+      "recordPath": "equipment/rittal-article-9344-230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-230.json"
+    },
+    {
+      "id": "rittal-article-9344-510",
+      "name": "9344.510 — Micro-switch for NH fuse-switch disconnectors/NH slimline fuse-switch disconnectors (185 mm)",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-510",
+      "recordPath": "equipment/rittal-article-9344-510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-510.json"
+    },
+    {
+      "id": "rittal-article-9344-520",
+      "name": "9344.520 — Anschlussraum-Abdeckung für NH-Sicherungslasttrenner",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-520",
+      "recordPath": "equipment/rittal-article-9344-520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-520.json"
+    },
+    {
+      "id": "rittal-article-9344-530",
+      "name": "9344.530 — Connection Compartment Cover for NH fuse-switch disconnectors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-530",
+      "recordPath": "equipment/rittal-article-9344-530.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-530.json"
+    },
+    {
+      "id": "rittal-article-9344-540",
+      "name": "9344.540 — Connection Compartment Cover for NH fuse-switch disconnectors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-540",
+      "recordPath": "equipment/rittal-article-9344-540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-540.json"
+    },
+    {
+      "id": "rittal-article-9344-680",
+      "name": "9344.680 — Arcing chamber for NH fuse-switch disconnectors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9344-680",
+      "recordPath": "equipment/rittal-article-9344-680.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9344-680.json"
+    },
+    {
+      "id": "rittal-article-rx-9362005",
+      "name": "RX 9362005 — RiLineX NH fuse switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9362005",
+      "recordPath": "equipment/rittal-article-rx-9362005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9362005.json"
+    },
+    {
+      "id": "rittal-article-rx-9362030",
+      "name": "RX 9362030 — RiLineX NH fuse switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9362030",
+      "recordPath": "equipment/rittal-article-rx-9362030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9362030.json"
+    },
+    {
+      "id": "rittal-article-rx-9362315",
+      "name": "RX 9362315 — RiLineX NH fuse switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9362315",
+      "recordPath": "equipment/rittal-article-rx-9362315.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9362315.json"
+    },
+    {
+      "id": "rittal-article-rx-9363000",
+      "name": "RX 9363000 — RiLineX NH fuse switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9363000",
+      "recordPath": "equipment/rittal-article-rx-9363000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9363000.json"
+    },
+    {
+      "id": "rittal-article-rx-9363005",
+      "name": "RX 9363005 — RiLineX NH fuse switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9363005",
+      "recordPath": "equipment/rittal-article-rx-9363005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9363005.json"
+    },
+    {
+      "id": "rittal-article-rx-9363030",
+      "name": "RX 9363030 — RiLineX NH fuse-switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9363030",
+      "recordPath": "equipment/rittal-article-rx-9363030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9363030.json"
+    },
+    {
+      "id": "rittal-article-rx-9363115",
+      "name": "RX 9363115 — RiLineX NH fuse-switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9363115",
+      "recordPath": "equipment/rittal-article-rx-9363115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9363115.json"
+    },
+    {
+      "id": "rittal-article-rx-9363310",
+      "name": "RX 9363310 — RiLineX NH fuse-switch disconnector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9363310",
+      "recordPath": "equipment/rittal-article-rx-9363310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9363310.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429345",
+      "name": "LV429345 — standard early break contact, ComPact NSX100 to NSX250, rotary handle position CAO, 1 changeover contact type",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429345",
+      "recordPath": "equipment/schneider-electric-article-lv429345.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429345.json"
+    },
+    {
+      "id": "schneider-electric-article-c403400s",
+      "name": "C403400S — Switch disconnector ComPacT NSX400NA, 3 poles, 400A, AC22A, AC23A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c403400s",
+      "recordPath": "equipment/schneider-electric-article-c403400s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c403400s.json"
+    },
+    {
+      "id": "schneider-electric-article-c404400s",
+      "name": "C404400S — Switch disconnector ComPacT NSX400NA, 4 poles, 400A, AC22A, AC23A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c404400s",
+      "recordPath": "equipment/schneider-electric-article-c404400s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c404400s.json"
+    },
+    {
+      "id": "schneider-electric-article-c633630s",
+      "name": "C633630S — Switch disconnector, ComPacT NSX630NA, 3 poles, fixed, thermal current Ith 630A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c633630s",
+      "recordPath": "equipment/schneider-electric-article-c633630s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c633630s.json"
+    },
+    {
+      "id": "schneider-electric-article-c634630s",
+      "name": "C634630S — Switch disconnector ComPacT NSX630NA, 4 poles, 630A, AC22A, AC23A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c634630s",
+      "recordPath": "equipment/schneider-electric-article-c634630s.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c634630s.json"
+    },
+    {
+      "id": "schneider-electric-article-pll34000s12",
+      "name": "PLL34000S12 — Automatic switch, PowerPacT P, 1200A, 3 pole, 480VAC, 100kA, lugs, magnetic",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-pll34000s12",
+      "recordPath": "equipment/schneider-electric-article-pll34000s12.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-pll34000s12.json"
+    },
+    {
+      "id": "schneider-electric-article-pjl36000s80",
+      "name": "PJL36000S80 — Automatic switch, PowerPacT P, 800A, 3 pole, 600VAC, 25kA, lugs, magnetic",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-pjl36000s80",
+      "recordPath": "equipment/schneider-electric-article-pjl36000s80.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-pjl36000s80.json"
+    },
+    {
+      "id": "circutor-article-r28183zh00000",
+      "name": "R28183ZH00000 — CMC-85a",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r28183zh00000",
+      "recordPath": "equipment/circutor-article-r28183zh00000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r28183zh00000.json"
+    },
+    {
+      "id": "circutor-article-r28186zh00000",
+      "name": "R28186ZH00000 — CMC-12b",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r28186zh00000",
+      "recordPath": "equipment/circutor-article-r28186zh00000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r28186zh00000.json"
+    },
+    {
+      "id": "circutor-article-r28187zh00000",
+      "name": "R28187ZH00000 — CMC-18b",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r28187zh00000",
+      "recordPath": "equipment/circutor-article-r28187zh00000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r28187zh00000.json"
+    },
+    {
+      "id": "circutor-article-r28188zh00000",
+      "name": "R28188ZH00000 — CMC-32a",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r28188zh00000",
+      "recordPath": "equipment/circutor-article-r28188zh00000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r28188zh00000.json"
+    },
+    {
+      "id": "circutor-article-r2818dzh00000",
+      "name": "R2818DZH00000 — CMC-150a",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r2818dzh00000",
+      "recordPath": "equipment/circutor-article-r2818dzh00000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r2818dzh00000.json"
+    },
+    {
+      "id": "circutor-article-r281a4",
+      "name": "R281A4. — CMC 20 B",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r281a4",
+      "recordPath": "equipment/circutor-article-r281a4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r281a4.json"
+    },
+    {
+      "id": "circutor-article-r281a5",
+      "name": "R281A5. — CMC 7.5 B",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r281a5",
+      "recordPath": "equipment/circutor-article-r281a5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r281a5.json"
+    },
+    {
+      "id": "generac-industrial-article-301-1200-1600a-se-rated",
+      "name": "301-1200-1600a-se-rated — Transfer Switch, Automatic | 301 | 1200-1600Amp | Service Entrance Rated, Open and Delayed Transition",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-301-1200-1600a-se-rated",
+      "recordPath": "equipment/generac-industrial-article-301-1200-1600a-se-rated.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-301-1200-1600a-se-rated.json"
+    },
+    {
+      "id": "generac-industrial-article-301-1200-1600a-se-rated-closed-transition",
+      "name": "301-1200-1600a-se-rated-closed-transition — Transfer Switch, Automatic | 301 | 1200-1600Amp | Service Entrance Rated, Closed Transition",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-301-1200-1600a-se-rated-closed-transition",
+      "recordPath": "equipment/generac-industrial-article-301-1200-1600a-se-rated-closed-transition.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-301-1200-1600a-se-rated-closed-transition.json"
+    },
+    {
+      "id": "generac-industrial-article-301-600a",
+      "name": "301-600a — Transfer Switch, Automatic | 301 | 600Amp | Service Entrance Rated",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-301-600a",
+      "recordPath": "equipment/generac-industrial-article-301-600a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-301-600a.json"
+    },
+    {
+      "id": "generac-industrial-article-301-800-1000a-se-rated",
+      "name": "301-800-1000a-se-rated — Transfer Switch, Automatic |301 | 800-1000Amp | Service Entrance Rated",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-301-800-1000a-se-rated",
+      "recordPath": "equipment/generac-industrial-article-301-800-1000a-se-rated.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-301-800-1000a-se-rated.json"
+    },
+    {
+      "id": "generac-industrial-article-611-100-400a",
+      "name": "611-100-400a — Transfer Switch, Automatic | 611 | 100-400Amp | Non-Service Entrance Rated",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-611-100-400a",
+      "recordPath": "equipment/generac-industrial-article-611-100-400a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-611-100-400a.json"
+    },
+    {
+      "id": "generac-industrial-article-611-1200-1600a",
+      "name": "611-1200-1600a — Transfer Switch, Automatic | 611 | 1200-1600Amp | Non-Service Entrance Rated",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-611-1200-1600a",
+      "recordPath": "equipment/generac-industrial-article-611-1200-1600a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-611-1200-1600a.json"
+    },
+    {
+      "id": "generac-industrial-article-611-1200-1600a-non-se",
+      "name": "611-1200-1600a Non SE — Transfer Switch, Automatic | 611 | 1200-1600Amp | Non-Service Entrance Rated",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-611-1200-1600a-non-se",
+      "recordPath": "equipment/generac-industrial-article-611-1200-1600a-non-se.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-611-1200-1600a-non-se.json"
+    },
+    {
+      "id": "generac-industrial-article-611-600a",
+      "name": "611-600a — Transfer Switch, Automatic | 611 | 600Amp | Non-Service Entrance Rated",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-611-600a",
+      "recordPath": "equipment/generac-industrial-article-611-600a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-611-600a.json"
+    },
+    {
+      "id": "generac-industrial-article-611-800-1000a",
+      "name": "Transfer Switch, Automatic | 611 | 800-1000A | Non-Service Entrance Rated",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-611-800-1000a",
+      "recordPath": "equipment/generac-industrial-article-611-800-1000a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-611-800-1000a.json"
+    },
+    {
+      "id": "generac-industrial-article-611-800-1000a-non-se-rated",
+      "name": "611-800-1000a-non-se-rated — Transfer Switch, Automatic | 611 | 800-1000Amp | Non-Service Entrance Rated",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-611-800-1000a-non-se-rated",
+      "recordPath": "equipment/generac-industrial-article-611-800-1000a-non-se-rated.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-611-800-1000a-non-se-rated.json"
+    },
+    {
+      "id": "generac-industrial-article-671-1000a-non-se-rated",
+      "name": "671-1000a-non-se-rated — Transfer Switch, Automatic | 671 | 1000Amp | Non-Service Entrance Rated",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-671-1000a-non-se-rated",
+      "recordPath": "equipment/generac-industrial-article-671-1000a-non-se-rated.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-671-1000a-non-se-rated.json"
+    },
+    {
+      "id": "generac-industrial-article-671-1000a-non-se-rated-closed-transition",
+      "name": "671-1000a-non-se-rated-closed-transition — Transfer Switch, Automatic | 671 | 1000Amp | Non-Service Entrance Rated",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-671-1000a-non-se-rated-closed-transition",
+      "recordPath": "equipment/generac-industrial-article-671-1000a-non-se-rated-closed-transition.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-671-1000a-non-se-rated-closed-transition.json"
+    },
+    {
+      "id": "generac-industrial-article-301-800-1000a",
+      "name": "301-800-1000a — Transfer Switch, Automatic | 301 | 800-1000Amp | Service Entrance Rated",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-301-800-1000a",
+      "recordPath": "equipment/generac-industrial-article-301-800-1000a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-301-800-1000a.json"
     }
   ]
 }

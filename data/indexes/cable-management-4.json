@@ -622,6 +622,50 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-204-29",
       "recordPath": "equipment/legrand-article-0-204-29.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-204-29.json"
+    },
+    {
+      "id": "rittal-article-2573-000",
+      "name": "2573.000 — Self-adhesive foam cable clamp strip",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-2573-000",
+      "recordPath": "equipment/rittal-article-2573-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-2573-000.json"
+    },
+    {
+      "id": "rittal-article-ts-7825367",
+      "name": "TS 7825367 — Gland plate modules for cable entry for TS, TS IT, VX SE",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-ts-7825367",
+      "recordPath": "equipment/rittal-article-ts-7825367.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-ts-7825367.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a9112",
+      "name": "VW3A9112 — UL type 21 conduit kit, frame size 7A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a9112",
+      "recordPath": "equipment/schneider-electric-article-vw3a9112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a9112.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a9113",
+      "name": "VW3A9113 — IP 31-Umrüstsatz, für Frequenzumrichter ohne Bremsmodul",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a9113",
+      "recordPath": "equipment/schneider-electric-article-vw3a9113.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a9113.json"
     }
   ]
 }

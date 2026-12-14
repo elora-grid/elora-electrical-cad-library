@@ -1044,6 +1044,182 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/honeywell-article-hon5020reg",
       "recordPath": "equipment/honeywell-article-hon5020reg.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/honeywell-article-hon5020reg.json"
+    },
+    {
+      "id": "woodward-article-8440-2078",
+      "name": "8440-2078 — easYgen-3400-5/P2",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2078",
+      "recordPath": "equipment/woodward-article-8440-2078.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2078.json"
+    },
+    {
+      "id": "woodward-article-8440-2079",
+      "name": "8440-2079 — easYgen-3400-1/P2",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2079",
+      "recordPath": "equipment/woodward-article-8440-2079.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2079.json"
+    },
+    {
+      "id": "woodward-article-8440-2081",
+      "name": "8440-2081 — easYgen-3100XT",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2081",
+      "recordPath": "equipment/woodward-article-8440-2081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2081.json"
+    },
+    {
+      "id": "woodward-article-8440-2082",
+      "name": "8440-2082 — easYgen-3200XT",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2082",
+      "recordPath": "equipment/woodward-article-8440-2082.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2082.json"
+    },
+    {
+      "id": "woodward-article-8440-2083",
+      "name": "8440-2083 — easYgen-3200XT-LT",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2083",
+      "recordPath": "equipment/woodward-article-8440-2083.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2083.json"
+    },
+    {
+      "id": "woodward-article-8440-2084",
+      "name": "8440-2084 — easYgen-3400XT-P1",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2084",
+      "recordPath": "equipment/woodward-article-8440-2084.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2084.json"
+    },
+    {
+      "id": "woodward-article-8440-2085",
+      "name": "8440-2085 — easYgen-3500XT-P1",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2085",
+      "recordPath": "equipment/woodward-article-8440-2085.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2085.json"
+    },
+    {
+      "id": "woodward-article-8440-2086",
+      "name": "8440-2086 — easYgen-3500XT-P1-LT",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2086",
+      "recordPath": "equipment/woodward-article-8440-2086.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2086.json"
+    },
+    {
+      "id": "woodward-article-8440-2087",
+      "name": "8440-2087 — easYgen-3400XT-P2",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2087",
+      "recordPath": "equipment/woodward-article-8440-2087.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2087.json"
+    },
+    {
+      "id": "woodward-article-8440-2088",
+      "name": "8440-2088 — easYgen-3500XT-P2",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2088",
+      "recordPath": "equipment/woodward-article-8440-2088.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2088.json"
+    },
+    {
+      "id": "woodward-article-8440-2089",
+      "name": "8440-2089 — easYgen-3500XT-P2",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2089",
+      "recordPath": "equipment/woodward-article-8440-2089.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2089.json"
+    },
+    {
+      "id": "woodward-article-8440-2095",
+      "name": "8440-2095 — easYgen-3500 Rental",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2095",
+      "recordPath": "equipment/woodward-article-8440-2095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2095.json"
+    },
+    {
+      "id": "woodward-article-8440-2162",
+      "name": "8440-2162 — easYgen-3400 Rental",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2162",
+      "recordPath": "equipment/woodward-article-8440-2162.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2162.json"
+    },
+    {
+      "id": "woodward-article-8440-2163",
+      "name": "8440-2163 — easYgen-3400-5 Rental",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2163",
+      "recordPath": "equipment/woodward-article-8440-2163.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2163.json"
+    },
+    {
+      "id": "woodward-article-8440-2191",
+      "name": "8440-2191 — easYgen-3500-1 Rental",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2191",
+      "recordPath": "equipment/woodward-article-8440-2191.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2191.json"
+    },
+    {
+      "id": "woodward-article-8440-2192",
+      "name": "8440-2192 — easYgen-3500-5 Rental",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2192",
+      "recordPath": "equipment/woodward-article-8440-2192.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2192.json"
     }
   ]
 }

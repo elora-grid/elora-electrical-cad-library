@@ -58,3 +58,7 @@
 - [Schneider Electric: GVSOPT018 — Galaxy VS cable kit and conduit box for 59in tall maintenance bypass cabinet](schneider-electric-article-gvsopt018.md)
 - [Schneider Electric: VW3A4432 — plate for EMC mounting, Altivar Machine ATV340, for variable speed drive size 3](schneider-electric-article-vw3a4432.md)
 - [Legrand: 0 204 29 — Kit gaine à câbles interne pour armoire XL³800 hauteur 1950mm](legrand-article-0-204-29.md)
+- [Rittal: 2573.000 — Self-adhesive foam cable clamp strip](rittal-article-2573-000.md)
+- [Rittal: TS 7825367 — Gland plate modules for cable entry for TS, TS IT, VX SE](rittal-article-ts-7825367.md)
+- [Schneider Electric: VW3A9112 — UL type 21 conduit kit, frame size 7A](schneider-electric-article-vw3a9112.md)
+- [Schneider Electric: VW3A9113 — IP 31-Umrüstsatz, für Frequenzumrichter ohne Bremsmodul](schneider-electric-article-vw3a9113.md)

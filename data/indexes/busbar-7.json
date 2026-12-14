@@ -1,0 +1,2757 @@
+{
+  "schemaVersion": 1,
+  "category": "busbar",
+  "page": 7,
+  "entries": [
+    {
+      "id": "legrand-article-037357",
+      "name": "037357 — Jeu de barres en aluminium 1250/1450A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037357",
+      "recordPath": "equipment/legrand-article-037357.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037357.json"
+    },
+    {
+      "id": "legrand-article-037358",
+      "name": "037358 — Jeu de barres en aluminium 1600/1750A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037358",
+      "recordPath": "equipment/legrand-article-037358.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037358.json"
+    },
+    {
+      "id": "legrand-article-037440",
+      "name": "037440 — Barre cuivre plate rigide à trous lisses section 50x5mm - 700A ou 630A admissibles - longueur 1750mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037440",
+      "recordPath": "equipment/legrand-article-037440.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037440.json"
+    },
+    {
+      "id": "legrand-article-037446",
+      "name": "037446 — Barre cuivre plate rigide à trous lisses section 100x5mm - 1250A ou 1050A admissibles - longueur 1750mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037446",
+      "recordPath": "equipment/legrand-article-037446.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037446.json"
+    },
+    {
+      "id": "rittal-article-sv-9342270",
+      "name": "SV 9342270 — Connection Adapters",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9342270",
+      "recordPath": "equipment/rittal-article-sv-9342270.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9342270.json"
+    },
+    {
+      "id": "rittal-article-sv-9608000",
+      "name": "SV 9608000 — Cover section",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9608000",
+      "recordPath": "equipment/rittal-article-sv-9608000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9608000.json"
+    },
+    {
+      "id": "rittal-article-sv-9612000",
+      "name": "SV 9612000 — Mini-PLS connection adapter",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9612000",
+      "recordPath": "equipment/rittal-article-sv-9612000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9612000.json"
+    },
+    {
+      "id": "rittal-article-9360-000",
+      "name": "9360.000 — RiLineX baying set for board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360-000",
+      "recordPath": "equipment/rittal-article-9360-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360-000.json"
+    },
+    {
+      "id": "rittal-article-9365-020",
+      "name": "9365.020 — RiLineX cover strips for complete board and basic module",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9365-020",
+      "recordPath": "equipment/rittal-article-9365-020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9365-020.json"
+    },
+    {
+      "id": "rittal-article-rx-9360004",
+      "name": "RX 9360004 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9360004",
+      "recordPath": "equipment/rittal-article-rx-9360004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9360004.json"
+    },
+    {
+      "id": "rittal-article-rx-9360008",
+      "name": "RX 9360008 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9360008",
+      "recordPath": "equipment/rittal-article-rx-9360008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9360008.json"
+    },
+    {
+      "id": "rittal-article-rx-9360028",
+      "name": "RX 9360028 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9360028",
+      "recordPath": "equipment/rittal-article-rx-9360028.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9360028.json"
+    },
+    {
+      "id": "rittal-article-rx-9360068",
+      "name": "RX 9360068 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9360068",
+      "recordPath": "equipment/rittal-article-rx-9360068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9360068.json"
+    },
+    {
+      "id": "rittal-article-rx-9360084",
+      "name": "RX 9360084 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9360084",
+      "recordPath": "equipment/rittal-article-rx-9360084.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9360084.json"
+    },
+    {
+      "id": "rittal-article-rx-9360088",
+      "name": "RX 9360088 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9360088",
+      "recordPath": "equipment/rittal-article-rx-9360088.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9360088.json"
+    },
+    {
+      "id": "rittal-article-3092-000",
+      "name": "3092.000 — Busbar cover section",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3092-000",
+      "recordPath": "equipment/rittal-article-3092-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3092-000.json"
+    },
+    {
+      "id": "rittal-article-3516-000",
+      "name": "3516.000 — PLS special busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3516-000",
+      "recordPath": "equipment/rittal-article-3516-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3516-000.json"
+    },
+    {
+      "id": "rittal-article-3524-000",
+      "name": "3524.000 — PLS special busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3524-000",
+      "recordPath": "equipment/rittal-article-3524-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3524-000.json"
+    },
+    {
+      "id": "rittal-article-3525-000",
+      "name": "3525.000 — PLS special busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3525-000",
+      "recordPath": "equipment/rittal-article-3525-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3525-000.json"
+    },
+    {
+      "id": "rittal-article-3525-010",
+      "name": "3525.010 — PLS special busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3525-010",
+      "recordPath": "equipment/rittal-article-3525-010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3525-010.json"
+    },
+    {
+      "id": "rittal-article-3526-000",
+      "name": "3526.000 — PLS special busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3526-000",
+      "recordPath": "equipment/rittal-article-3526-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3526-000.json"
+    },
+    {
+      "id": "rittal-article-3527-000",
+      "name": "3527.000 — PLS special busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3527-000",
+      "recordPath": "equipment/rittal-article-3527-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3527-000.json"
+    },
+    {
+      "id": "rittal-article-3528-000",
+      "name": "3528.000 — PLS special busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3528-000",
+      "recordPath": "equipment/rittal-article-3528-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3528-000.json"
+    },
+    {
+      "id": "rittal-article-3528-010",
+      "name": "3528.010 — PLS special busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3528-010",
+      "recordPath": "equipment/rittal-article-3528-010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3528-010.json"
+    },
+    {
+      "id": "rittal-article-3529-000",
+      "name": "3529.000 — PLS special busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3529-000",
+      "recordPath": "equipment/rittal-article-3529-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3529-000.json"
+    },
+    {
+      "id": "rittal-article-3504-000",
+      "name": "3504.000 — PLS busbar connectors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3504-000",
+      "recordPath": "equipment/rittal-article-3504-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3504-000.json"
+    },
+    {
+      "id": "rittal-article-3580-100",
+      "name": "3580.100 — E-Cu Busbars",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3580-100",
+      "recordPath": "equipment/rittal-article-3580-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3580-100.json"
+    },
+    {
+      "id": "rittal-article-3581-000",
+      "name": "3581.000 — Busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3581-000",
+      "recordPath": "equipment/rittal-article-3581-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3581-000.json"
+    },
+    {
+      "id": "rittal-article-3581-100",
+      "name": "3581.100 — Busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3581-100",
+      "recordPath": "equipment/rittal-article-3581-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3581-100.json"
+    },
+    {
+      "id": "rittal-article-3583-000",
+      "name": "3583.000 — Busbars E-Cu",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3583-000",
+      "recordPath": "equipment/rittal-article-3583-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3583-000.json"
+    },
+    {
+      "id": "rittal-article-9320-020",
+      "name": "9320.020 — Busbar connector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9320-020",
+      "recordPath": "equipment/rittal-article-9320-020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9320-020.json"
+    },
+    {
+      "id": "rittal-article-9320-030",
+      "name": "9320.030 — Busbar connector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9320-030",
+      "recordPath": "equipment/rittal-article-9320-030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9320-030.json"
+    },
+    {
+      "id": "rittal-article-9320-060",
+      "name": "9320.060 — PLS expansion connectors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9320-060",
+      "recordPath": "equipment/rittal-article-9320-060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9320-060.json"
+    },
+    {
+      "id": "rittal-article-9320-070",
+      "name": "9320.070 — PLS expansion connectors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9320-070",
+      "recordPath": "equipment/rittal-article-9320-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9320-070.json"
+    },
+    {
+      "id": "rittal-article-9320-120",
+      "name": "9320.120 — Support Rail 35 x 15 mm for Mini-PLS/CB component adapters",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9320-120",
+      "recordPath": "equipment/rittal-article-9320-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9320-120.json"
+    },
+    {
+      "id": "rittal-article-9340-000",
+      "name": "9340.000 — Busbar Supports For Flat Copper Busbars",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-000",
+      "recordPath": "equipment/rittal-article-9340-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-000.json"
+    },
+    {
+      "id": "rittal-article-9340-004",
+      "name": "9340.004 — Busbar Supports For Flat Copper Busbars",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-004",
+      "recordPath": "equipment/rittal-article-9340-004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-004.json"
+    },
+    {
+      "id": "rittal-article-9340-010",
+      "name": "9340.010 — Busbar support for flat copper busbars",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-010",
+      "recordPath": "equipment/rittal-article-9340-010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-010.json"
+    },
+    {
+      "id": "rittal-article-9340-050",
+      "name": "9340.050 — Busbar Supports For Flat Copper Busbars",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-050",
+      "recordPath": "equipment/rittal-article-9340-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-050.json"
+    },
+    {
+      "id": "rittal-article-9340-070",
+      "name": "9340.070 — End cover",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-070",
+      "recordPath": "equipment/rittal-article-9340-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-070.json"
+    },
+    {
+      "id": "rittal-article-9340-074",
+      "name": "9340.074 — End cover",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-074",
+      "recordPath": "equipment/rittal-article-9340-074.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-074.json"
+    },
+    {
+      "id": "rittal-article-9340-090",
+      "name": "9340.090 — Spacer for RiLine busbar supports (flat busbar system)",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-090",
+      "recordPath": "equipment/rittal-article-9340-090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-090.json"
+    },
+    {
+      "id": "rittal-article-9340-100",
+      "name": "9340.100 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-100",
+      "recordPath": "equipment/rittal-article-9340-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-100.json"
+    },
+    {
+      "id": "rittal-article-9340-110",
+      "name": "9340.110 — Bodenwanne für RiLine Sammelschienensysteme",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-110",
+      "recordPath": "equipment/rittal-article-9340-110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-110.json"
+    },
+    {
+      "id": "rittal-article-9340-120",
+      "name": "9340.120 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-120",
+      "recordPath": "equipment/rittal-article-9340-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-120.json"
+    },
+    {
+      "id": "rittal-article-9340-134",
+      "name": "9340.134 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-134",
+      "recordPath": "equipment/rittal-article-9340-134.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-134.json"
+    },
+    {
+      "id": "rittal-article-9340-140",
+      "name": "9340.140 — Base tray infill for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-140",
+      "recordPath": "equipment/rittal-article-9340-140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-140.json"
+    },
+    {
+      "id": "rittal-article-9340-200",
+      "name": "9340.200 — Cover section for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-200",
+      "recordPath": "equipment/rittal-article-9340-200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-200.json"
+    },
+    {
+      "id": "rittal-article-9340-210",
+      "name": "9340.210 — Cover section for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-210",
+      "recordPath": "equipment/rittal-article-9340-210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-210.json"
+    },
+    {
+      "id": "rittal-article-9340-214",
+      "name": "9340.214 — Cover section for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-214",
+      "recordPath": "equipment/rittal-article-9340-214.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-214.json"
+    },
+    {
+      "id": "rittal-article-9340-220",
+      "name": "9340.220 — Support panel for cover section",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-220",
+      "recordPath": "equipment/rittal-article-9340-220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-220.json"
+    },
+    {
+      "id": "rittal-article-9340-224",
+      "name": "9340.224 — Support panel for cover section",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-224",
+      "recordPath": "equipment/rittal-article-9340-224.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-224.json"
+    },
+    {
+      "id": "rittal-article-9340-230",
+      "name": "9340.230 — Cross member for RiLine busbar connections",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-230",
+      "recordPath": "equipment/rittal-article-9340-230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-230.json"
+    },
+    {
+      "id": "rittal-article-9340-260",
+      "name": "9340.260 — OM supports without contact system",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-260",
+      "recordPath": "equipment/rittal-article-9340-260.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-260.json"
+    },
+    {
+      "id": "rittal-article-9340-270",
+      "name": "9340.270 — OM supports without contact system",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-270",
+      "recordPath": "equipment/rittal-article-9340-270.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-270.json"
+    },
+    {
+      "id": "rittal-article-9340-280",
+      "name": "9340.280 — Connection pin for OM adapter/support",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-280",
+      "recordPath": "equipment/rittal-article-9340-280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-280.json"
+    },
+    {
+      "id": "rittal-article-9340-290",
+      "name": "9340.290 — Insert strip for OM adaptors/supports",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-290",
+      "recordPath": "equipment/rittal-article-9340-290.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-290.json"
+    },
+    {
+      "id": "rittal-article-9340-310",
+      "name": "9340.310 — OM adaptors with connection cables",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-310",
+      "recordPath": "equipment/rittal-article-9340-310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-310.json"
+    },
+    {
+      "id": "rittal-article-9340-340",
+      "name": "9340.340 — OM adaptors with connection cables",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-340",
+      "recordPath": "equipment/rittal-article-9340-340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-340.json"
+    },
+    {
+      "id": "rittal-article-9340-350",
+      "name": "9340.350 — OM adaptors with connection cables",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-350",
+      "recordPath": "equipment/rittal-article-9340-350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-350.json"
+    },
+    {
+      "id": "rittal-article-9340-380",
+      "name": "9340.380 — OM adaptors with connection cables",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-380",
+      "recordPath": "equipment/rittal-article-9340-380.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-380.json"
+    },
+    {
+      "id": "rittal-article-9340-390",
+      "name": "9340.390 — OM adaptors with connection cables",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-390",
+      "recordPath": "equipment/rittal-article-9340-390.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-390.json"
+    },
+    {
+      "id": "rittal-article-9340-410",
+      "name": "9340.410 — OM adaptors with connection cables",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-410",
+      "recordPath": "equipment/rittal-article-9340-410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-410.json"
+    },
+    {
+      "id": "rittal-article-9340-430",
+      "name": "9340.430 — OM adaptors with connection cables",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-430",
+      "recordPath": "equipment/rittal-article-9340-430.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-430.json"
+    },
+    {
+      "id": "rittal-article-9340-450",
+      "name": "9340.450 — OM adaptors with connection cables",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-450",
+      "recordPath": "equipment/rittal-article-9340-450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-450.json"
+    },
+    {
+      "id": "rittal-article-9340-460",
+      "name": "9340.460 — OM adaptors with connection cables",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-460",
+      "recordPath": "equipment/rittal-article-9340-460.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-460.json"
+    },
+    {
+      "id": "rittal-article-9340-470",
+      "name": "9340.470 — OM adaptors with connection cables",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-470",
+      "recordPath": "equipment/rittal-article-9340-470.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-470.json"
+    },
+    {
+      "id": "rittal-article-9340-510",
+      "name": "9340.510 — OM adaptors with spring terminals",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-510",
+      "recordPath": "equipment/rittal-article-9340-510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-510.json"
+    },
+    {
+      "id": "rittal-article-9340-520",
+      "name": "9340.520 — OM adaptors with spring terminals",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-520",
+      "recordPath": "equipment/rittal-article-9340-520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-520.json"
+    },
+    {
+      "id": "rittal-article-9340-530",
+      "name": "9340.530 — OM adaptors with spring terminals",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-530",
+      "recordPath": "equipment/rittal-article-9340-530.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-530.json"
+    },
+    {
+      "id": "rittal-article-9340-550",
+      "name": "9340.550 — OM adaptors with spring terminals",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-550",
+      "recordPath": "equipment/rittal-article-9340-550.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-550.json"
+    },
+    {
+      "id": "rittal-article-9340-560",
+      "name": "9340.560 — OM adaptors with spring terminals",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-560",
+      "recordPath": "equipment/rittal-article-9340-560.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-560.json"
+    },
+    {
+      "id": "rittal-article-9340-610",
+      "name": "9340.610 — OM adaptors with spring terminals",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-610",
+      "recordPath": "equipment/rittal-article-9340-610.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-610.json"
+    },
+    {
+      "id": "rittal-article-9341-000",
+      "name": "9341.000 — PLS Busbar Supports",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9341-000",
+      "recordPath": "equipment/rittal-article-9341-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9341-000.json"
+    },
+    {
+      "id": "rittal-article-9341-050",
+      "name": "9341.050 — PLS Busbar Supports",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9341-050",
+      "recordPath": "equipment/rittal-article-9341-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9341-050.json"
+    },
+    {
+      "id": "rittal-article-9341-070",
+      "name": "9341.070 — End cover",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9341-070",
+      "recordPath": "equipment/rittal-article-9341-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9341-070.json"
+    },
+    {
+      "id": "rittal-article-9341-100",
+      "name": "9341.100 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9341-100",
+      "recordPath": "equipment/rittal-article-9341-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9341-100.json"
+    },
+    {
+      "id": "rittal-article-9341-110",
+      "name": "9341.110 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9341-110",
+      "recordPath": "equipment/rittal-article-9341-110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9341-110.json"
+    },
+    {
+      "id": "rittal-article-9341-120",
+      "name": "9341.120 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9341-120",
+      "recordPath": "equipment/rittal-article-9341-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9341-120.json"
+    },
+    {
+      "id": "rittal-article-9341-130",
+      "name": "9341.130 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9341-130",
+      "recordPath": "equipment/rittal-article-9341-130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9341-130.json"
+    },
+    {
+      "id": "rittal-article-9341-140",
+      "name": "9341.140 — Base tray infill for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9341-140",
+      "recordPath": "equipment/rittal-article-9341-140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9341-140.json"
+    },
+    {
+      "id": "rittal-article-9341-170",
+      "name": "9341.170 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9341-170",
+      "recordPath": "equipment/rittal-article-9341-170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9341-170.json"
+    },
+    {
+      "id": "rittal-article-9342-000",
+      "name": "9342.000 — Busbar support PLS",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-000",
+      "recordPath": "equipment/rittal-article-9342-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-000.json"
+    },
+    {
+      "id": "rittal-article-9342-004",
+      "name": "9342.004 — Busbar support PLS",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-004",
+      "recordPath": "equipment/rittal-article-9342-004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-004.json"
+    },
+    {
+      "id": "rittal-article-9342-050",
+      "name": "9342.050 — Busbar support PLS",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-050",
+      "recordPath": "equipment/rittal-article-9342-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-050.json"
+    },
+    {
+      "id": "rittal-article-9342-070",
+      "name": "9342.070 — End cover",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-070",
+      "recordPath": "equipment/rittal-article-9342-070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-070.json"
+    },
+    {
+      "id": "rittal-article-9342-110",
+      "name": "9342.110 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-110",
+      "recordPath": "equipment/rittal-article-9342-110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-110.json"
+    },
+    {
+      "id": "rittal-article-9342-130",
+      "name": "9342.130 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-130",
+      "recordPath": "equipment/rittal-article-9342-130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-130.json"
+    },
+    {
+      "id": "rittal-article-9342-134",
+      "name": "9342.134 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-134",
+      "recordPath": "equipment/rittal-article-9342-134.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-134.json"
+    },
+    {
+      "id": "rittal-article-9342-140",
+      "name": "9342.140 — Base tray infill for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-140",
+      "recordPath": "equipment/rittal-article-9342-140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-140.json"
+    },
+    {
+      "id": "rittal-article-9342-170",
+      "name": "9342.170 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-170",
+      "recordPath": "equipment/rittal-article-9342-170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-170.json"
+    },
+    {
+      "id": "rittal-article-9342-200",
+      "name": "9342.200 — Connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-200",
+      "recordPath": "equipment/rittal-article-9342-200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-200.json"
+    },
+    {
+      "id": "rittal-article-9342-210",
+      "name": "9342.210 — Connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-210",
+      "recordPath": "equipment/rittal-article-9342-210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-210.json"
+    },
+    {
+      "id": "rittal-article-9342-220",
+      "name": "9342.220 — Connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-220",
+      "recordPath": "equipment/rittal-article-9342-220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-220.json"
+    },
+    {
+      "id": "rittal-article-9342-224",
+      "name": "9342.224 — Connection Adapters",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-224",
+      "recordPath": "equipment/rittal-article-9342-224.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-224.json"
+    },
+    {
+      "id": "rittal-article-9342-240",
+      "name": "9342.240 — Connection Adapters",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-240",
+      "recordPath": "equipment/rittal-article-9342-240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-240.json"
+    },
+    {
+      "id": "rittal-article-9342-250",
+      "name": "9342.250 — Connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-250",
+      "recordPath": "equipment/rittal-article-9342-250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-250.json"
+    },
+    {
+      "id": "rittal-article-9342-254",
+      "name": "9342.254 — Connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-254",
+      "recordPath": "equipment/rittal-article-9342-254.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-254.json"
+    },
+    {
+      "id": "rittal-article-9342-270",
+      "name": "9342.270 — Connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-270",
+      "recordPath": "equipment/rittal-article-9342-270.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-270.json"
+    },
+    {
+      "id": "rittal-article-9342-280",
+      "name": "9342.280 — Connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-280",
+      "recordPath": "equipment/rittal-article-9342-280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-280.json"
+    },
+    {
+      "id": "rittal-article-9342-300",
+      "name": "9342.300 — Connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-300",
+      "recordPath": "equipment/rittal-article-9342-300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-300.json"
+    },
+    {
+      "id": "rittal-article-9342-310",
+      "name": "9342.310 — Connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-310",
+      "recordPath": "equipment/rittal-article-9342-310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-310.json"
+    },
+    {
+      "id": "rittal-article-9342-314",
+      "name": "9342.314 — Connection adaptor expansion set for 4-pole configuration",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-314",
+      "recordPath": "equipment/rittal-article-9342-314.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-314.json"
+    },
+    {
+      "id": "rittal-article-9342-320",
+      "name": "9342.320 — Connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-320",
+      "recordPath": "equipment/rittal-article-9342-320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-320.json"
+    },
+    {
+      "id": "rittal-article-9342-324",
+      "name": "9342.324 — Connection adaptor expansion set for 4-pole configuration",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-324",
+      "recordPath": "equipment/rittal-article-9342-324.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-324.json"
+    },
+    {
+      "id": "rittal-article-9342-400",
+      "name": "9342.400 — Circuit-breaker component adaptor 3-pole",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-400",
+      "recordPath": "equipment/rittal-article-9342-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-400.json"
+    },
+    {
+      "id": "rittal-article-9342-410",
+      "name": "9342.410 — Circuit-breaker component adaptor 3-pole",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-410",
+      "recordPath": "equipment/rittal-article-9342-410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-410.json"
+    },
+    {
+      "id": "rittal-article-9342-500",
+      "name": "9342.500 — Circuit-breaker component adaptor 3-pole",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-500",
+      "recordPath": "equipment/rittal-article-9342-500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-500.json"
+    },
+    {
+      "id": "rittal-article-9342-504",
+      "name": "9342.504 — Circuit-breaker component adaptor 4-pole",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-504",
+      "recordPath": "equipment/rittal-article-9342-504.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-504.json"
+    },
+    {
+      "id": "rittal-article-9342-510",
+      "name": "9342.510 — Circuit-Breaker Component Adaptors 3-pole",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-510",
+      "recordPath": "equipment/rittal-article-9342-510.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-510.json"
+    },
+    {
+      "id": "rittal-article-9342-514",
+      "name": "9342.514 — Circuit-Breaker Component Adaptors 4-pole",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-514",
+      "recordPath": "equipment/rittal-article-9342-514.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-514.json"
+    },
+    {
+      "id": "rittal-article-9342-540",
+      "name": "9342.540 — Circuit-breaker component adaptor 3-pole",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-540",
+      "recordPath": "equipment/rittal-article-9342-540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-540.json"
+    },
+    {
+      "id": "rittal-article-9342-550",
+      "name": "9342.550 — Circuit-breaker component adaptor 3-pole",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-550",
+      "recordPath": "equipment/rittal-article-9342-550.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-550.json"
+    },
+    {
+      "id": "rittal-article-9342-560",
+      "name": "9342.560 — Sliding block for circuit-breaker component adaptors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-560",
+      "recordPath": "equipment/rittal-article-9342-560.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-560.json"
+    },
+    {
+      "id": "rittal-article-9342-610",
+      "name": "9342.610 — Circuit-breaker component adaptor 3-pole",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-610",
+      "recordPath": "equipment/rittal-article-9342-610.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-610.json"
+    },
+    {
+      "id": "rittal-article-9340-630",
+      "name": "9340.630 — OM adaptors with spring terminals",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-630",
+      "recordPath": "equipment/rittal-article-9340-630.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-630.json"
+    },
+    {
+      "id": "rittal-article-9342-720",
+      "name": "9342.720 — Insert strip for circuit-breaker component adaptors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-720",
+      "recordPath": "equipment/rittal-article-9342-720.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-720.json"
+    },
+    {
+      "id": "rittal-article-9342-800",
+      "name": "9342.800 — PinBlock for support frames",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-800",
+      "recordPath": "equipment/rittal-article-9342-800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-800.json"
+    },
+    {
+      "id": "rittal-article-9342-820",
+      "name": "9342.820 — PinBlock Plus for starters with increased contactor attachment",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-820",
+      "recordPath": "equipment/rittal-article-9342-820.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-820.json"
+    },
+    {
+      "id": "rittal-article-9342-860",
+      "name": "9342.860 — Support rail 35 x 10 mm for OM adaptors/supports",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-860",
+      "recordPath": "equipment/rittal-article-9342-860.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-860.json"
+    },
+    {
+      "id": "rittal-article-9342-870",
+      "name": "9342.870 — Support rail 35 x 10 mm for OM adaptors/supports",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-870",
+      "recordPath": "equipment/rittal-article-9342-870.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-870.json"
+    },
+    {
+      "id": "rittal-article-9342-930",
+      "name": "9342.930 — Support rail 35 x 10 mm for OM adaptors/supports",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-930",
+      "recordPath": "equipment/rittal-article-9342-930.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-930.json"
+    },
+    {
+      "id": "rittal-article-9350-010",
+      "name": "9350.010 — Busbar cover section",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9350-010",
+      "recordPath": "equipment/rittal-article-9350-010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9350-010.json"
+    },
+    {
+      "id": "rittal-article-9350-060",
+      "name": "9350.060 — Busbar cover section",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9350-060",
+      "recordPath": "equipment/rittal-article-9350-060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9350-060.json"
+    },
+    {
+      "id": "rittal-article-9340-660",
+      "name": "9340.660 — OM adaptors with spring terminals",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9340-660",
+      "recordPath": "equipment/rittal-article-9340-660.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9340-660.json"
+    },
+    {
+      "id": "rittal-article-9350-075",
+      "name": "9350.075 — Busbar connector",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9350-075",
+      "recordPath": "equipment/rittal-article-9350-075.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9350-075.json"
+    },
+    {
+      "id": "rittal-article-9360000",
+      "name": "9360000 — RiLineX baying set for board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360000",
+      "recordPath": "equipment/rittal-article-9360000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360000.json"
+    },
+    {
+      "id": "rittal-article-9360004",
+      "name": "9360004 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360004",
+      "recordPath": "equipment/rittal-article-9360004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360004.json"
+    },
+    {
+      "id": "rittal-article-9360101",
+      "name": "9360101 — RiLineX end module set for basic module",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360101",
+      "recordPath": "equipment/rittal-article-9360101.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360101.json"
+    },
+    {
+      "id": "rittal-article-9360102",
+      "name": "9360102 — RiLineX end module set for basic module",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360102",
+      "recordPath": "equipment/rittal-article-9360102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360102.json"
+    },
+    {
+      "id": "rittal-article-9360103",
+      "name": "9360103 — RiLineX baying set for basic module",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360103",
+      "recordPath": "equipment/rittal-article-9360103.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360103.json"
+    },
+    {
+      "id": "rittal-article-9360104",
+      "name": "9360104 — RiLineX Anreih-Set für Basismodul",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360104",
+      "recordPath": "equipment/rittal-article-9360104.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360104.json"
+    },
+    {
+      "id": "rittal-article-9342-100",
+      "name": "9342.100 — Base tray for RiLine busbar systems",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-100",
+      "recordPath": "equipment/rittal-article-9342-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-100.json"
+    },
+    {
+      "id": "rittal-article-9342-640",
+      "name": "9342.640 — Sliding block for circuit-breaker component adaptors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9342-640",
+      "recordPath": "equipment/rittal-article-9342-640.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9342-640.json"
+    },
+    {
+      "id": "rittal-article-9360008",
+      "name": "9360008 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360008",
+      "recordPath": "equipment/rittal-article-9360008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360008.json"
+    },
+    {
+      "id": "rittal-article-9360024",
+      "name": "9360024 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360024",
+      "recordPath": "equipment/rittal-article-9360024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360024.json"
+    },
+    {
+      "id": "rittal-article-9360028",
+      "name": "9360028 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360028",
+      "recordPath": "equipment/rittal-article-9360028.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360028.json"
+    },
+    {
+      "id": "rittal-article-9360064",
+      "name": "9360064 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360064",
+      "recordPath": "equipment/rittal-article-9360064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360064.json"
+    },
+    {
+      "id": "rittal-article-9360068",
+      "name": "9360068 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360068",
+      "recordPath": "equipment/rittal-article-9360068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360068.json"
+    },
+    {
+      "id": "rittal-article-9360084",
+      "name": "9360084 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360084",
+      "recordPath": "equipment/rittal-article-9360084.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360084.json"
+    },
+    {
+      "id": "rittal-article-9360088",
+      "name": "9360088 — RiLineX board",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360088",
+      "recordPath": "equipment/rittal-article-9360088.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360088.json"
+    },
+    {
+      "id": "rittal-article-9360500",
+      "name": "9360500 — RiLineX CB component adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360500",
+      "recordPath": "equipment/rittal-article-9360500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360500.json"
+    },
+    {
+      "id": "rittal-article-9360503",
+      "name": "9360503 — RiLineX CB component adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360503",
+      "recordPath": "equipment/rittal-article-9360503.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360503.json"
+    },
+    {
+      "id": "rittal-article-9360512",
+      "name": "9360512 — RiLineX CB component adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360512",
+      "recordPath": "equipment/rittal-article-9360512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360512.json"
+    },
+    {
+      "id": "rittal-article-9360513",
+      "name": "9360513 — RiLineX CB component adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360513",
+      "recordPath": "equipment/rittal-article-9360513.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360513.json"
+    },
+    {
+      "id": "rittal-article-rx-9360525",
+      "name": "RX 9360525 — RiLineX CB device adapter",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9360525",
+      "recordPath": "equipment/rittal-article-rx-9360525.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9360525.json"
+    },
+    {
+      "id": "rittal-article-rx-9360535",
+      "name": "RX 9360535 — RiLineX CB component adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-rx-9360535",
+      "recordPath": "equipment/rittal-article-rx-9360535.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-rx-9360535.json"
+    },
+    {
+      "id": "rittal-article-9360210",
+      "name": "9360210 — RiLineX connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360210",
+      "recordPath": "equipment/rittal-article-9360210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360210.json"
+    },
+    {
+      "id": "rittal-article-9360220",
+      "name": "9360220 — RiLineX connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360220",
+      "recordPath": "equipment/rittal-article-9360220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360220.json"
+    },
+    {
+      "id": "rittal-article-9360230",
+      "name": "9360230 — RiLineX connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360230",
+      "recordPath": "equipment/rittal-article-9360230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360230.json"
+    },
+    {
+      "id": "rittal-article-9360240",
+      "name": "9360240 — RiLineX connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360240",
+      "recordPath": "equipment/rittal-article-9360240.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360240.json"
+    },
+    {
+      "id": "rittal-article-9361300",
+      "name": "9361300 — RiLineX connection adaptor",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9361300",
+      "recordPath": "equipment/rittal-article-9361300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9361300.json"
+    },
+    {
+      "id": "rittal-article-9360-102",
+      "name": "9360.102 — RiLineX end module set for basic module",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360-102",
+      "recordPath": "equipment/rittal-article-9360-102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360-102.json"
+    },
+    {
+      "id": "rittal-article-9360-103",
+      "name": "9360.103 — RiLineX baying set for basic module",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360-103",
+      "recordPath": "equipment/rittal-article-9360-103.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360-103.json"
+    },
+    {
+      "id": "rittal-article-9360-104",
+      "name": "9360.104 — RiLineX baying set for basic module",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9360-104",
+      "recordPath": "equipment/rittal-article-9360-104.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9360-104.json"
+    },
+    {
+      "id": "rittal-article-9365-013",
+      "name": "9365.013 — RiLineX baying connector for busbars",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9365-013",
+      "recordPath": "equipment/rittal-article-9365-013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9365-013.json"
+    },
+    {
+      "id": "rittal-article-9365-531",
+      "name": "9365.531 — RiLineX connection space cover for NH fuse-switch disconnectors",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9365-531",
+      "recordPath": "equipment/rittal-article-9365-531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9365-531.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000er36",
+      "name": "KTA2000ER36 — Inmatningsgaffel, Canalis KTA, 2000 A, N6",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000er36",
+      "recordPath": "equipment/schneider-electric-article-kta2000er36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000er36.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000lc4a",
+      "name": "KTA2000LC4A — Edgewise elbow, Canalis KTA, aluminium, 2000A, 3L+N+PE, 2 fixed branches",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000lc4a",
+      "recordPath": "equipment/schneider-electric-article-kta2000lc4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000lc4a.json"
+    },
+    {
+      "id": "schneider-electric-article-kta3200lc4a",
+      "name": "KTA3200LC4A — Edgewise elbow, Canalis KTA, aluminium, 3200A, 3L+N+PE, 2 fixed branches",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta3200lc4a",
+      "recordPath": "equipment/schneider-electric-article-kta3200lc4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta3200lc4a.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa100ed45020",
+      "name": "KSA100ED45020 — Straight distribution length 5 m 100 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa100ed45020",
+      "recordPath": "equipment/schneider-electric-article-ksa100ed45020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa100ed45020.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa630ed43010",
+      "name": "KSA630ED43010 — Straight distribution length 3 m 630 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa630ed43010",
+      "recordPath": "equipment/schneider-electric-article-ksa630ed43010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa630ed43010.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa800ed4306",
+      "name": "KSA800ED4306 — Straight distribution length 3 m 800 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa800ed4306",
+      "recordPath": "equipment/schneider-electric-article-ksa800ed4306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa800ed4306.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa800et430",
+      "name": "KSA800ET430 — Horizontal transport length, Canalis KSA800, aluminium, 800A, fixed length 3m, 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa800et430",
+      "recordPath": "equipment/schneider-electric-article-ksa800et430.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa800et430.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa400dle40",
+      "name": "KSA400DLE40 — ELBOW 400 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa400dle40",
+      "recordPath": "equipment/schneider-electric-article-ksa400dle40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa400dle40.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa400dle401",
+      "name": "KSA400DLE401 — Elbow, Canalis KSA400, aluminium, 400A, fixed dimensions (A/B 250mm), to go upward, 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa400dle401",
+      "recordPath": "equipment/schneider-electric-article-ksa400dle401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa400dle401.json"
+    },
+    {
+      "id": "schneider-electric-article-ktb0630cb4",
+      "name": "KTB0630CB4 — Bolted tap-off unit, Canalis KT, with ComPacT NSX400/NSX630 circuit breaker, 400A/630A, 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ktb0630cb4",
+      "recordPath": "equipment/schneider-electric-article-ktb0630cb4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ktb0630cb4.json"
+    },
+    {
+      "id": "schneider-electric-article-ktb0630dc4",
+      "name": "KTB0630DC4 — Tap off unit, Canalis KT, with ComPacT NSX630 circuit breaker, 630A, 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ktb0630dc4",
+      "recordPath": "equipment/schneider-electric-article-ktb0630dc4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ktb0630dc4.json"
+    },
+    {
+      "id": "schneider-electric-article-ktb0630hf3",
+      "name": "KTB0630HF3 — Bolted tap-off unit, Canalis KT, with switch disconnector for DIN fuse size T3, 630A, 3L+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ktb0630hf3",
+      "recordPath": "equipment/schneider-electric-article-ktb0630hf3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ktb0630hf3.json"
+    },
+    {
+      "id": "schneider-electric-article-ktb1000cb3",
+      "name": "KTB1000CB3 — Bolted tap-off unit, Canalis KT, with ComPact NS800/NS1000 circuit breaker, 800A/1000A, 3L+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ktb1000cb3",
+      "recordPath": "equipment/schneider-electric-article-ktb1000cb3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ktb1000cb3.json"
+    },
+    {
+      "id": "schneider-electric-article-kta4000et43d",
+      "name": "KTA4000ET43D — Straight transport length, Canalis KTA, aluminium, 4000A, 3L+N+PE, made to measure length 2.5-3m, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta4000et43d",
+      "recordPath": "equipment/schneider-electric-article-kta4000et43d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta4000et43d.json"
+    },
+    {
+      "id": "schneider-electric-article-kta4000er33",
+      "name": "KTA4000ER33 — Flat elbow feed unit, Canalis KTA, aluminium, 4000A, 3L+PE, made to measure dimensions, neutral N3, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta4000er33",
+      "recordPath": "equipment/schneider-electric-article-kta4000er33.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta4000er33.json"
+    },
+    {
+      "id": "schneider-electric-article-kta4000er34",
+      "name": "KTA4000ER34 — Flat elbow feed unit, Canalis KTA, aluminium, 4000A, 3L+PE, made to measure dimensions, neutral N4, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta4000er34",
+      "recordPath": "equipment/schneider-electric-article-kta4000er34.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta4000er34.json"
+    },
+    {
+      "id": "schneider-electric-article-kta4000er41",
+      "name": "KTA4000ER41 — KT 4X4000AL FEED UNIT ER N1",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta4000er41",
+      "recordPath": "equipment/schneider-electric-article-kta4000er41.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta4000er41.json"
+    },
+    {
+      "id": "schneider-electric-article-kta4000ed3403",
+      "name": "KTA4000ED3403 — Straight distribution length, Canalis KTA, aluminium, 4000A, 3L+PE, fixed length 4m, 3 outlets, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta4000ed3403",
+      "recordPath": "equipment/schneider-electric-article-kta4000ed3403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta4000ed3403.json"
+    },
+    {
+      "id": "schneider-electric-article-kta4000ed4203",
+      "name": "KTA4000ED4203 — Straight distribution length, Canalis KTA, aluminium, 4000A, 3L+N+PE, fixed length 2m, 3 outlets, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta4000ed4203",
+      "recordPath": "equipment/schneider-electric-article-kta4000ed4203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta4000ed4203.json"
+    },
+    {
+      "id": "schneider-electric-article-kta4000ed7201",
+      "name": "KTA4000ED7201 — Straight distribution length, Canalis KTA, aluminium, 4000A, 3L+N+PER (Cu), high Icw, fixed length 2m, 1 outlet, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta4000ed7201",
+      "recordPath": "equipment/schneider-electric-article-kta4000ed7201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta4000ed7201.json"
+    },
+    {
+      "id": "schneider-electric-article-kta4000ed740",
+      "name": "KTA4000ED740 — Canalis KTA -dol. za vtič. en. pr. zašč. - 4000 A - 3L + N + PER - 4 m standard",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta4000ed740",
+      "recordPath": "equipment/schneider-electric-article-kta4000ed740.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta4000ed740.json"
+    },
+    {
+      "id": "schneider-electric-article-kta4000et740",
+      "name": "KTA4000ET740 — Straight transport length, Canalis KTA, aluminium, 4000A, 3L+N+PER (Cu), high Icw, fixed length 4m, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta4000et740",
+      "recordPath": "equipment/schneider-electric-article-kta4000et740.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta4000et740.json"
+    },
+    {
+      "id": "schneider-electric-article-kta5000et440",
+      "name": "KTA5000ET440 — Straight transport length, Canalis KTA, aluminium, 5000A, 3L+N+PE, fixed length 4m, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta5000et440",
+      "recordPath": "equipment/schneider-electric-article-kta5000et440.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta5000et440.json"
+    },
+    {
+      "id": "schneider-electric-article-kta5000et53e",
+      "name": "KTA5000ET53E — Straight transport length, Canalis KTA, aluminium, 5000A, 3L+N+PER (Al), made to measure length 3-3.5m, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta5000et53e",
+      "recordPath": "equipment/schneider-electric-article-kta5000et53e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta5000et53e.json"
+    },
+    {
+      "id": "schneider-electric-article-kta1000ed3203",
+      "name": "KTA1000ED3203 — CANALIS KT 3X1000AL PLUG-IN LENGTH 2M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta1000ed3203",
+      "recordPath": "equipment/schneider-electric-article-kta1000ed3203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta1000ed3203.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500ed4203",
+      "name": "KTA2500ED4203 — CANALIS KT 4X2500AL PLUG-IN LENGTH 2M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500ed4203",
+      "recordPath": "equipment/schneider-electric-article-kta2500ed4203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500ed4203.json"
+    },
+    {
+      "id": "schneider-electric-article-kta1600ed420",
+      "name": "KTA1600ED420 — Canalis - Al length for plug-in tap-off unit - 1600A - 3L+N+PE - 2m standard",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta1600ed420",
+      "recordPath": "equipment/schneider-electric-article-kta1600ed420.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta1600ed420.json"
+    },
+    {
+      "id": "schneider-electric-article-kta1600ed5403",
+      "name": "KTA1600ED5403 — CANALIS KT 5X1600AL PLUG-IN LENGTH 4M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta1600ed5403",
+      "recordPath": "equipment/schneider-electric-article-kta1600ed5403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta1600ed5403.json"
+    },
+    {
+      "id": "schneider-electric-article-kta1600et520",
+      "name": "KTA1600ET520 — KTA, Gerades Element, 2m, Transport, ET, 1600A, 3L+N+PER",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta1600et520",
+      "recordPath": "equipment/schneider-electric-article-kta1600et520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta1600et520.json"
+    },
+    {
+      "id": "schneider-electric-article-ktc1350ed540",
+      "name": "KTC1350ED540 — Canalis - Cu length for plug-in tap-off unit - 1350A - 3L+N+PER - 4m standard",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ktc1350ed540",
+      "recordPath": "equipment/schneider-electric-article-ktc1350ed540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ktc1350ed540.json"
+    },
+    {
+      "id": "schneider-electric-article-kta3200et320",
+      "name": "KTA3200ET320 — KT 3X3200AL FEEDER LENGTH 2M",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta3200et320",
+      "recordPath": "equipment/schneider-electric-article-kta3200et320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta3200et320.json"
+    },
+    {
+      "id": "schneider-electric-article-kta3200et540",
+      "name": "KTA3200ET540 — Straight transport length, Canalis KTA, aluminium, 3200A, 3L+N+PER (Al), fixed length 4m, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta3200et540",
+      "recordPath": "equipment/schneider-electric-article-kta3200et540.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta3200et540.json"
+    },
+    {
+      "id": "schneider-electric-article-kta1000lp5a2",
+      "name": "KTA1000LP5A2 — KT 5X1000AL FLAT ELBOW N2",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta1000lp5a2",
+      "recordPath": "equipment/schneider-electric-article-kta1000lp5a2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta1000lp5a2.json"
+    },
+    {
+      "id": "schneider-electric-article-kta0800lc7d",
+      "name": "KTA0800LC7D — Edgewise elbow, Canalis KTA, aluminium, 800A, 3L+N+PER (Cu), high Icw, 1 made to measure long branch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta0800lc7d",
+      "recordPath": "equipment/schneider-electric-article-kta0800lc7d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta0800lc7d.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb400dc5",
+      "name": "KSB400DC5 — TAP OFF UNIT 400A COMPACT NS",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb400dc5",
+      "recordPath": "equipment/schneider-electric-article-ksb400dc5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb400dc5.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb250dc5",
+      "name": "KSB250DC5 — Tap off unit, Canalis KS 100A to 1000A, for ComPacT NSX250 with extended rotary handle, 250A, 3L+PEN, IP55, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb250dc5",
+      "recordPath": "equipment/schneider-electric-article-ksb250dc5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb250dc5.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000lc3a",
+      "name": "KTA2000LC3A — Edgewise elbow, Canalis KTA, aluminium, 2000A, 3L+PE, 2 fixed branches",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000lc3a",
+      "recordPath": "equipment/schneider-electric-article-kta2000lc3a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000lc3a.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000lc4b",
+      "name": "KTA2000LC4B — KT 4X2000AL EDGEWISE ELBOW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000lc4b",
+      "recordPath": "equipment/schneider-electric-article-kta2000lc4b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000lc4b.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000lc4d",
+      "name": "KTA2000LC4D — Edgewise elbow, Canalis KTA, aluminium, 2000A, 3L+N+PE, 1 made to measure long branch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000lc4d",
+      "recordPath": "equipment/schneider-electric-article-kta2000lc4d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000lc4d.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000lc5a",
+      "name": "KTA2000LC5A — Edgewise elbow, Canalis KTA, aluminium, 2000A, 3L+N+PER (Al), 2 fixed branches",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000lc5a",
+      "recordPath": "equipment/schneider-electric-article-kta2000lc5a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000lc5a.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000lc5b",
+      "name": "KTA2000LC5B — Codo periférico, Canalis KTA, aluminio, 2000A, 3L+N+PER (Al), 1 fabricado para medir rama corta",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000lc5b",
+      "recordPath": "equipment/schneider-electric-article-kta2000lc5b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000lc5b.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000lc5d",
+      "name": "KTA2000LC5D — Edgewise elbow, Canalis KTA, aluminium, 2000A, 3L+N+PER (Al), 1 made to measure long branch",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000lc5d",
+      "recordPath": "equipment/schneider-electric-article-kta2000lc5d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000lc5d.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000er33",
+      "name": "KTA2000ER33 — Flat elbow feed unit, Canalis KTA, aluminium, 2000A, 3L+PE, made to measure dimensions, neutral N3, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000er33",
+      "recordPath": "equipment/schneider-electric-article-kta2000er33.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000er33.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000er34",
+      "name": "KTA2000ER34 — Flat elbow feed unit, Canalis KTA, aluminium, 2000A, 3L+PE, made to measure dimensions, neutral N4, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000er34",
+      "recordPath": "equipment/schneider-electric-article-kta2000er34.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000er34.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000er35",
+      "name": "KTA2000ER35 — Edgewise elbow feed unit, Canalis KTA, aluminium, 2000A, 3L+PE, made to measure dimensions, neutral N5, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000er35",
+      "recordPath": "equipment/schneider-electric-article-kta2000er35.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000er35.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000er43",
+      "name": "KTA2000ER43 — Flat elbow feed unit, Canalis KTA, aluminium, 2000A, 3L+N+PE, made to measure dimensions, neutral N3, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000er43",
+      "recordPath": "equipment/schneider-electric-article-kta2000er43.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000er43.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000er44",
+      "name": "KTA2000ER44 — Flat elbow feed unit, Canalis KTA, aluminium, 2000A, 3L+N+PE, made to measure dimensions, neutral N4, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000er44",
+      "recordPath": "equipment/schneider-electric-article-kta2000er44.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000er44.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000er45",
+      "name": "KTA2000ER45 — Edgewise elbow feed unit, Canalis KTA, aluminium, 2000A, 3L+N+PE, made to measure dimensions, neutral N5, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000er45",
+      "recordPath": "equipment/schneider-electric-article-kta2000er45.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000er45.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500lc4a",
+      "name": "KTA2500LC4A — KT 4X2500AL EDGEWISE ELBOW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500lc4a",
+      "recordPath": "equipment/schneider-electric-article-kta2500lc4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500lc4a.json"
+    },
+    {
+      "id": "schneider-electric-article-khb0250se4",
+      "name": "KHB0250SE4 — Steckbare Abzweigvorrichtung, Canalis KH, mit Lasttrennschalter für DIN-Sicherung Größe 1, 250A, 3L+N+PE, weiß RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-khb0250se4",
+      "recordPath": "equipment/schneider-electric-article-khb0250se4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-khb0250se4.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa100ed45010",
+      "name": "KSA100ED45010 — Horizontal distribution length, Canalis KSA100, aluminium, 100A, fixed length 5m, 10 outlets, 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa100ed45010",
+      "recordPath": "equipment/schneider-electric-article-ksa100ed45010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa100ed45010.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa250ed45020",
+      "name": "KSA250ED45020 — Horizontal distribution length, Canalis KSA250, aluminium, 250A, fixed length 5m, 20 outlets, 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa250ed45020",
+      "recordPath": "equipment/schneider-electric-article-ksa250ed45020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa250ed45020.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000lp4a1",
+      "name": "KTA2000LP4A1 — Flat elbow, Canalis KTA, aluminium, 2000A, 3L+N+PE, N1, 2 fixed branches, right angle",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000lp4a1",
+      "recordPath": "equipment/schneider-electric-article-kta2000lp4a1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000lp4a1.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000lp4a2",
+      "name": "KTA2000LP4A2 — Flat elbow, Canalis KTA, aluminium, 2000A, 3L+N+PE, N2, 2 fixed branches, right angle",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000lp4a2",
+      "recordPath": "equipment/schneider-electric-article-kta2000lp4a2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000lp4a2.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2000lp5c1",
+      "name": "KTA2000LP5C1 — Flat elbow, Canalis KTA, aluminium, 2000A, 3L+N+PER (Al), N1, 2 fixed branches, made to measure angle",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2000lp5c1",
+      "recordPath": "equipment/schneider-electric-article-kta2000lp5c1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2000lp5c1.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500lp4b1",
+      "name": "KTA2500LP4B1 — Flat elbow, Canalis KTA, aluminium, 2500A, 3L+N+PE, N1, 1 made to measure short branch, right angle",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500lp4b1",
+      "recordPath": "equipment/schneider-electric-article-kta2500lp4b1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500lp4b1.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500lp5e1",
+      "name": "KTA2500LP5E1 — Flat elbow, Canalis KTA, aluminium, 2500A, 3L+N+PER (Al), N1, 2 made to measure branches, right angle",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500lp5e1",
+      "recordPath": "equipment/schneider-electric-article-kta2500lp5e1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500lp5e1.json"
+    },
+    {
+      "id": "schneider-electric-article-kta3200lp4a1",
+      "name": "KTA3200LP4A1 — Flat elbow, Canalis KTA, aluminium, 3200A, 3L+N+PE, N1, 2 fixed branches, right angle",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta3200lp4a1",
+      "recordPath": "equipment/schneider-electric-article-kta3200lp4a1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta3200lp4a1.json"
+    },
+    {
+      "id": "schneider-electric-article-kta3200lp4b1",
+      "name": "KTA3200LP4B1 — Flat elbow, Canalis KTA, aluminium, 3200A, 3L+N+PE, N1, 1 made to measure short branch, right angle",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta3200lp4b1",
+      "recordPath": "equipment/schneider-electric-article-kta3200lp4b1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta3200lp4b1.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er35",
+      "name": "KTA2500ER35 — Edgewise elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+PE, made to measure dimensions, neutral N5, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er35",
+      "recordPath": "equipment/schneider-electric-article-kta2500er35.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er35.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er36",
+      "name": "KTA2500ER36 — Canalis–N6 uljni transformator alu.jed.za nap.+razv.ploča–2500 A–3L+PE–po mjeri",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er36",
+      "recordPath": "equipment/schneider-electric-article-kta2500er36.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er36.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er43",
+      "name": "KTA2500ER43 — Flat elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PE, made to measure dimensions, neutral N3, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er43",
+      "recordPath": "equipment/schneider-electric-article-kta2500er43.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er43.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er44",
+      "name": "KTA2500ER44 — Flat elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PE, made to measure dimensions, neutral N4, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er44",
+      "recordPath": "equipment/schneider-electric-article-kta2500er44.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er44.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er53",
+      "name": "KTA2500ER53 — Flat elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PER, made to measure dimensions, neutral N3, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er53",
+      "recordPath": "equipment/schneider-electric-article-kta2500er53.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er53.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er54",
+      "name": "KTA2500ER54 — Flat elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PER, made to measure dimensions, neutral N4, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er54",
+      "recordPath": "equipment/schneider-electric-article-kta2500er54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er54.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er55",
+      "name": "KTA2500ER55 — Edgewise elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PER, made to measure dimensions, neutral N5, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er55",
+      "recordPath": "equipment/schneider-electric-article-kta2500er55.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er55.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er56",
+      "name": "KTA2500ER56 — Edgewise elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PER, made to measure dimensions, neutral N6, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er56",
+      "recordPath": "equipment/schneider-electric-article-kta2500er56.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er56.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er63",
+      "name": "KTA2500ER63 — Flat elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PE, high Icw, made to measure dimensions, neutral N3, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er63",
+      "recordPath": "equipment/schneider-electric-article-kta2500er63.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er63.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er64",
+      "name": "KTA2500ER64 — Flat elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PE, high Icw, made to measure dimensions, neutral N4, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er64",
+      "recordPath": "equipment/schneider-electric-article-kta2500er64.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er64.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er65",
+      "name": "KTA2500ER65 — Edgewise elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PE, high Icw, made to measure, neutral N5, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er65",
+      "recordPath": "equipment/schneider-electric-article-kta2500er65.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er65.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er66",
+      "name": "KTA2500ER66 — Edgewise elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PE, high Icw, made to measure, neutral N6, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er66",
+      "recordPath": "equipment/schneider-electric-article-kta2500er66.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er66.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er73",
+      "name": "KTA2500ER73 — Flat elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PER, high Icw, made to measure dimensions, neutral N3, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er73",
+      "recordPath": "equipment/schneider-electric-article-kta2500er73.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er73.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er74",
+      "name": "KTA2500ER74 — Flat elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PER, high Icw, made to measure dimensions, neutral N4, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er74",
+      "recordPath": "equipment/schneider-electric-article-kta2500er74.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er74.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er75",
+      "name": "KTA2500ER75 — Edgewise elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PER, high Icw, made to measure, neutral N5, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er75",
+      "recordPath": "equipment/schneider-electric-article-kta2500er75.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er75.json"
+    },
+    {
+      "id": "schneider-electric-article-kta2500er76",
+      "name": "KTA2500ER76 — Edgewise elbow feed unit, Canalis KTA, aluminium, 2500A, 3L+N+PER, high Icw, made to measure, neutral N6, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta2500er76",
+      "recordPath": "equipment/schneider-electric-article-kta2500er76.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta2500er76.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa1000ed4154",
+      "name": "KSA1000ED4154 — STRAIGHT DISTRIBUTION LENGTH 1M50 1000 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa1000ed4154",
+      "recordPath": "equipment/schneider-electric-article-ksa1000ed4154.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa1000ed4154.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa1000ed45010",
+      "name": "KSA1000ED45010 — STRAIGHT DISTRIBUTION LENGTH 5M 1000 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa1000ed45010",
+      "recordPath": "equipment/schneider-electric-article-ksa1000ed45010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa1000ed45010.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa630ed35010",
+      "name": "KSA630ED35010 — Horizontal distribution length, Canalis KSA630, aluminium, 630A, fixed length 5m, 10 outlets, 3L+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa630ed35010",
+      "recordPath": "equipment/schneider-electric-article-ksa630ed35010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa630ed35010.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa630ed4154",
+      "name": "KSA630ED4154 — STRAIGHT DISTRIBUTION LENGTH 1M50 630 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa630ed4154",
+      "recordPath": "equipment/schneider-electric-article-ksa630ed4154.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa630ed4154.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa630ed4206",
+      "name": "KSA630ED4206 — KSA gerades Element, 630A, 2m, 6Abgänge",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa630ed4206",
+      "recordPath": "equipment/schneider-electric-article-ksa630ed4206.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa630ed4206.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa630ed45018",
+      "name": "KSA630ED45018 — Horizontal distribution length, Canalis KSA630, aluminium, 630A, fixed length 5m, 18 outlets, 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa630ed45018",
+      "recordPath": "equipment/schneider-electric-article-ksa630ed45018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa630ed45018.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa630et4af",
+      "name": "KSA630ET4AF — FIRE BARRIER LENGTH 630 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa630et4af",
+      "recordPath": "equipment/schneider-electric-article-ksa630et4af.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa630et4af.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa800ed3306",
+      "name": "KSA800ED3306 — Horizontal distribution length, Canalis KSA800, aluminium, 800A, fixed length 3m, 6 outlets, 3L+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa800ed3306",
+      "recordPath": "equipment/schneider-electric-article-ksa800ed3306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa800ed3306.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa800ed43010",
+      "name": "KSA800ED43010 — STRAIGHT DISTRIBUTION LENGTH 3M 800 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa800ed43010",
+      "recordPath": "equipment/schneider-electric-article-ksa800ed43010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa800ed43010.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa800ed45010",
+      "name": "KSA800ED45010 — Tramo Recto 5M 800A 10 Derivac.",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa800ed45010",
+      "recordPath": "equipment/schneider-electric-article-ksa800ed45010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa800ed45010.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa800ed45018",
+      "name": "KSA800ED45018 — KSA gerades Element, 800A, 5m, 18Abgänge",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa800ed45018",
+      "recordPath": "equipment/schneider-electric-article-ksa800ed45018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa800ed45018.json"
+    },
+    {
+      "id": "schneider-electric-article-kta0800eb320",
+      "name": "KTA0800EB320 — Schneider Electric busbar trunking straight length",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta0800eb320",
+      "recordPath": "equipment/schneider-electric-article-kta0800eb320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta0800eb320.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb250dc4tre",
+      "name": "KSB250DC4TRE — Canalis KSB - coffret de dérivation 250A pour Compact NSX TRE - 3L+N+PE",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb250dc4tre",
+      "recordPath": "equipment/schneider-electric-article-ksb250dc4tre.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb250dc4tre.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb250hd502",
+      "name": "KSB250HD502 — CANALIS - TAP-OFF UNIT WITH FUSE SWITCH DISCONNECTOR - NH00 - 250A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb250hd502",
+      "recordPath": "equipment/schneider-electric-article-ksb250hd502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb250hd502.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa1000et43a",
+      "name": "KSA1000ET43A — Horizontal transport length, Canalis KSA1000, aluminium, 800/1000A, made to measure length 0.5-1.9m, 3L+N+PE, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa1000et43a",
+      "recordPath": "equipment/schneider-electric-article-ksa1000et43a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa1000et43a.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa1000et450",
+      "name": "KSA1000ET450 — Horizontal transport length, Canalis KSA1000, aluminium, 1000A, fixed length 5m, 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa1000et450",
+      "recordPath": "equipment/schneider-electric-article-ksa1000et450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa1000et450.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb630se5",
+      "name": "KSB630SE5 — Tap off unit, Canalis KS 500A to 1000A, with fuse holder, 630A, blade size 3 fuses not supplied, 3L+PEN, IP55, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb630se5",
+      "recordPath": "equipment/schneider-electric-article-ksb630se5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb630se5.json"
+    },
+    {
+      "id": "schneider-electric-article-ksc160ed4306",
+      "name": "KSC160ED4306 — Canalis - straight length - copper - 160 A - 3 m - 6 tap-off outlets",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksc160ed4306",
+      "recordPath": "equipment/schneider-electric-article-ksc160ed4306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksc160ed4306.json"
+    }
+  ]
+}

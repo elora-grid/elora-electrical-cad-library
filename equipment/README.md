@@ -2,7 +2,7 @@
 
 Browse [Elora's CAD library](https://eloragrid.ai/tools/cad-library) or search [the JSON catalogue](../data/catalogue.json.gz).
 
-## Switchboards & switchgear (14398 entries)
+## Switchboards & switchgear (14476 entries)
 
 - [Entries 1–250](index-switchgear-1.md)
 - [Entries 251–500](index-switchgear-2.md)
@@ -61,9 +61,9 @@ Browse [Elora's CAD library](https://eloragrid.ai/tools/cad-library) or search [
 - [Entries 13501–13750](index-switchgear-55.md)
 - [Entries 13751–14000](index-switchgear-56.md)
 - [Entries 14001–14250](index-switchgear-57.md)
-- [Entries 14251–14398](index-switchgear-58.md)
+- [Entries 14251–14476](index-switchgear-58.md)
 
-## Breakers & accessories (19454 entries)
+## Breakers & accessories (19665 entries)
 
 - [Entries 1–250](index-breakers-1.md)
 - [Entries 251–500](index-breakers-2.md)
@@ -142,9 +142,10 @@ Browse [Elora's CAD library](https://eloragrid.ai/tools/cad-library) or search [
 - [Entries 18501–18750](index-breakers-75.md)
 - [Entries 18751–19000](index-breakers-76.md)
 - [Entries 19001–19250](index-breakers-77.md)
-- [Entries 19251–19454](index-breakers-78.md)
+- [Entries 19251–19500](index-breakers-78.md)
+- [Entries 19501–19665](index-breakers-79.md)
 
-## Enclosures & hardware (8646 entries)
+## Enclosures & hardware (9076 entries)
 
 - [Entries 1–250](index-enclosures-1.md)
 - [Entries 251–500](index-enclosures-2.md)
@@ -180,18 +181,22 @@ Browse [Elora's CAD library](https://eloragrid.ai/tools/cad-library) or search [
 - [Entries 7751–8000](index-enclosures-32.md)
 - [Entries 8001–8250](index-enclosures-33.md)
 - [Entries 8251–8500](index-enclosures-34.md)
-- [Entries 8501–8646](index-enclosures-35.md)
+- [Entries 8501–8750](index-enclosures-35.md)
+- [Entries 8751–9000](index-enclosures-36.md)
+- [Entries 9001–9076](index-enclosures-37.md)
 
-## Busbar & distribution (1492 entries)
+## Busbar & distribution (1781 entries)
 
 - [Entries 1–250](index-busbar-1.md)
 - [Entries 251–500](index-busbar-2.md)
 - [Entries 501–750](index-busbar-3.md)
 - [Entries 751–1000](index-busbar-4.md)
 - [Entries 1001–1250](index-busbar-5.md)
-- [Entries 1251–1492](index-busbar-6.md)
+- [Entries 1251–1500](index-busbar-6.md)
+- [Entries 1501–1750](index-busbar-7.md)
+- [Entries 1751–1781](index-busbar-8.md)
 
-## Protection & metering (3998 entries)
+## Protection & metering (4201 entries)
 
 - [Entries 1–250](index-protection-1.md)
 - [Entries 251–500](index-protection-2.md)
@@ -208,9 +213,10 @@ Browse [Elora's CAD library](https://eloragrid.ai/tools/cad-library) or search [
 - [Entries 3001–3250](index-protection-13.md)
 - [Entries 3251–3500](index-protection-14.md)
 - [Entries 3501–3750](index-protection-15.md)
-- [Entries 3751–3998](index-protection-16.md)
+- [Entries 3751–4000](index-protection-16.md)
+- [Entries 4001–4201](index-protection-17.md)
 
-## Automation & controls (12769 entries)
+## Automation & controls (12964 entries)
 
 - [Entries 1–250](index-automation-1.md)
 - [Entries 251–500](index-automation-2.md)
@@ -263,9 +269,9 @@ Browse [Elora's CAD library](https://eloragrid.ai/tools/cad-library) or search [
 - [Entries 12001–12250](index-automation-49.md)
 - [Entries 12251–12500](index-automation-50.md)
 - [Entries 12501–12750](index-automation-51.md)
-- [Entries 12751–12769](index-automation-52.md)
+- [Entries 12751–12964](index-automation-52.md)
 
-## Wiring & terminals (21575 entries)
+## Wiring & terminals (21649 entries)
 
 - [Entries 1–250](index-wiring-1.md)
 - [Entries 251–500](index-wiring-2.md)
@@ -353,9 +359,9 @@ Browse [Elora's CAD library](https://eloragrid.ai/tools/cad-library) or search [
 - [Entries 20751–21000](index-wiring-84.md)
 - [Entries 21001–21250](index-wiring-85.md)
 - [Entries 21251–21500](index-wiring-86.md)
-- [Entries 21501–21575](index-wiring-87.md)
+- [Entries 21501–21649](index-wiring-87.md)
 
-## Auxiliary power & UPS (2433 entries)
+## Auxiliary power & UPS (2481 entries)
 
 - [Entries 1–250](index-power-supplies-1.md)
 - [Entries 251–500](index-power-supplies-2.md)
@@ -366,9 +372,9 @@ Browse [Elora's CAD library](https://eloragrid.ai/tools/cad-library) or search [
 - [Entries 1501–1750](index-power-supplies-7.md)
 - [Entries 1751–2000](index-power-supplies-8.md)
 - [Entries 2001–2250](index-power-supplies-9.md)
-- [Entries 2251–2433](index-power-supplies-10.md)
+- [Entries 2251–2481](index-power-supplies-10.md)
 
-## Motors & drives (2563 entries)
+## Motors & drives (2652 entries)
 
 - [Entries 1–250](index-motors-1.md)
 - [Entries 251–500](index-motors-2.md)
@@ -380,22 +386,24 @@ Browse [Elora's CAD library](https://eloragrid.ai/tools/cad-library) or search [
 - [Entries 1751–2000](index-motors-8.md)
 - [Entries 2001–2250](index-motors-9.md)
 - [Entries 2251–2500](index-motors-10.md)
-- [Entries 2501–2563](index-motors-11.md)
+- [Entries 2501–2652](index-motors-11.md)
 
-## Thermal management (157 entries)
+## Thermal management (167 entries)
 
-- [Entries 1–157](index-thermal-1.md)
+- [Entries 1–167](index-thermal-1.md)
 
-## Power quality & drives (1298 entries)
+## Power quality & drives (1847 entries)
 
 - [Entries 1–250](index-power-quality-1.md)
 - [Entries 251–500](index-power-quality-2.md)
 - [Entries 501–750](index-power-quality-3.md)
 - [Entries 751–1000](index-power-quality-4.md)
 - [Entries 1001–1250](index-power-quality-5.md)
-- [Entries 1251–1298](index-power-quality-6.md)
+- [Entries 1251–1500](index-power-quality-6.md)
+- [Entries 1501–1750](index-power-quality-7.md)
+- [Entries 1751–1847](index-power-quality-8.md)
 
-## Transformers & earthing (1618 entries)
+## Transformers & earthing (1667 entries)
 
 - [Entries 1–250](index-transformers-1.md)
 - [Entries 251–500](index-transformers-2.md)
@@ -403,37 +411,37 @@ Browse [Elora's CAD library](https://eloragrid.ai/tools/cad-library) or search [
 - [Entries 751–1000](index-transformers-4.md)
 - [Entries 1001–1250](index-transformers-5.md)
 - [Entries 1251–1500](index-transformers-6.md)
-- [Entries 1501–1618](index-transformers-7.md)
+- [Entries 1501–1667](index-transformers-7.md)
 
-## Generators & alternators (89 entries)
+## Generators & alternators (178 entries)
 
-- [Entries 1–89](index-generation-1.md)
+- [Entries 1–178](index-generation-1.md)
 
-## Generator auxiliaries (92 entries)
+## Generator auxiliaries (108 entries)
 
-- [Entries 1–92](index-generator-auxiliaries-1.md)
+- [Entries 1–108](index-generator-auxiliaries-1.md)
 
-## Battery storage & PCS (95 entries)
+## Battery storage & PCS (110 entries)
 
-- [Entries 1–95](index-storage-1.md)
+- [Entries 1–110](index-storage-1.md)
 
 ## Solar & inverters (173 entries)
 
 - [Entries 1–173](index-solar-1.md)
 
-## Communications (848 entries)
+## Communications (861 entries)
 
 - [Entries 1–250](index-communications-1.md)
 - [Entries 251–500](index-communications-2.md)
 - [Entries 501–750](index-communications-3.md)
-- [Entries 751–848](index-communications-4.md)
+- [Entries 751–861](index-communications-4.md)
 
-## Cable management (806 entries)
+## Cable management (810 entries)
 
 - [Entries 1–250](index-cable-management-1.md)
 - [Entries 251–500](index-cable-management-2.md)
 - [Entries 501–750](index-cable-management-3.md)
-- [Entries 751–806](index-cable-management-4.md)
+- [Entries 751–810](index-cable-management-4.md)
 
 ## Switchroom services (203 entries)
 

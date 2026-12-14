@@ -1796,6 +1796,116 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f3634",
       "recordPath": "equipment/danfoss-article-176f3634.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f3634.json"
+    },
+    {
+      "id": "danfoss-article-134b9414",
+      "name": "134B9414 — Antifreeze Thermostat FS20, 0/+15C",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134b9414",
+      "recordPath": "equipment/danfoss-article-134b9414.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134b9414.json"
+    },
+    {
+      "id": "rittal-article-5050-701",
+      "name": "5050.701 — Adaptor frame for roof-mounted fans",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-5050-701",
+      "recordPath": "equipment/rittal-article-5050-701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-5050-701.json"
+    },
+    {
+      "id": "rittal-article-7980-000",
+      "name": "7980.000 — Fan expansion kit",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-7980-000",
+      "recordPath": "equipment/rittal-article-7980-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-7980-000.json"
+    },
+    {
+      "id": "rittal-article-dk-7966035",
+      "name": "DK 7966035 — Fan tray",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7966035",
+      "recordPath": "equipment/rittal-article-dk-7966035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7966035.json"
+    },
+    {
+      "id": "rittal-article-dk-7968035",
+      "name": "DK 7968035 — Fan mounting plate",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-7968035",
+      "recordPath": "equipment/rittal-article-dk-7968035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-7968035.json"
+    },
+    {
+      "id": "rittal-article-3149420",
+      "name": "3149420 — TopTherm roof-mounted fans for TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3149420",
+      "recordPath": "equipment/rittal-article-3149420.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3149420.json"
+    },
+    {
+      "id": "rittal-article-3149810",
+      "name": "3149810 — TopTherm roof-mounted fans for TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3149810",
+      "recordPath": "equipment/rittal-article-3149810.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3149810.json"
+    },
+    {
+      "id": "rittal-article-3149820",
+      "name": "3149820 — TopTherm roof-mounted fans for TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3149820",
+      "recordPath": "equipment/rittal-article-3149820.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3149820.json"
+    },
+    {
+      "id": "rittal-article-7980000",
+      "name": "7980000 — Fan expansion kit",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-7980000",
+      "recordPath": "equipment/rittal-article-7980000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-7980000.json"
+    },
+    {
+      "id": "rittal-article-7986035",
+      "name": "7986035 — Fan tray",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-7986035",
+      "recordPath": "equipment/rittal-article-7986035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-7986035.json"
     }
   ]
 }

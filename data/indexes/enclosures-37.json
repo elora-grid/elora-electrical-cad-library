@@ -1,0 +1,843 @@
+{
+  "schemaVersion": 1,
+  "category": "enclosures",
+  "page": 37,
+  "entries": [
+    {
+      "id": "rittal-article-8612280",
+      "name": "8612280 — TS punched rail 18 x 38 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8612280",
+      "recordPath": "equipment/rittal-article-8612280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8612280.json"
+    },
+    {
+      "id": "rittal-article-2415-500",
+      "name": "2415.500 — Transport handle for mounting plates for VX, TS, VX SE",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-2415-500",
+      "recordPath": "equipment/rittal-article-2415-500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-2415-500.json"
+    },
+    {
+      "id": "rittal-article-4333-120",
+      "name": "4333.120 — Cross-brace for mounting plates for VX, TS, VX SE",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-4333-120",
+      "recordPath": "equipment/rittal-article-4333-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-4333-120.json"
+    },
+    {
+      "id": "rittal-article-4333-180",
+      "name": "4333.180 — Cross-brace for mounting plates for VX, TS, VX SE",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-4333-180",
+      "recordPath": "equipment/rittal-article-4333-180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-4333-180.json"
+    },
+    {
+      "id": "rittal-article-4590-700",
+      "name": "4590.700 — Mounting plate infill for VX, TS",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-4590-700",
+      "recordPath": "equipment/rittal-article-4590-700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-4590-700.json"
+    },
+    {
+      "id": "rittal-article-4592-700",
+      "name": "4592.700 — Mounting plate infill for VX, TS",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-4592-700",
+      "recordPath": "equipment/rittal-article-4592-700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-4592-700.json"
+    },
+    {
+      "id": "rittal-article-8614-100",
+      "name": "8614.100 — Hinge attachment for partial mounting plate TS, VX SE",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8614-100",
+      "recordPath": "equipment/rittal-article-8614-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8614-100.json"
+    },
+    {
+      "id": "rittal-article-8802-220",
+      "name": "8802.220 — Slide rail for mounting plate TS",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8802-220",
+      "recordPath": "equipment/rittal-article-8802-220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8802-220.json"
+    },
+    {
+      "id": "rittal-article-8802-260",
+      "name": "8802.260 — Slide rail for mounting plate TS",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8802-260",
+      "recordPath": "equipment/rittal-article-8802-260.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8802-260.json"
+    },
+    {
+      "id": "rittal-article-8802-280",
+      "name": "8802.280 — Slide rail for mounting plate TS",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8802-280",
+      "recordPath": "equipment/rittal-article-8802-280.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8802-280.json"
+    },
+    {
+      "id": "rittal-article-8601-060",
+      "name": "8601.060 — Base/plinth trim panels, side, 100 mm for base/plinth components front and rear",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8601-060",
+      "recordPath": "equipment/rittal-article-8601-060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8601-060.json"
+    },
+    {
+      "id": "rittal-article-8601-080",
+      "name": "8601.080 — Base/plinth trim panels, side, 100 mm for base/plinth components front and rear",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8601-080",
+      "recordPath": "equipment/rittal-article-8601-080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8601-080.json"
+    },
+    {
+      "id": "rittal-article-8601-600",
+      "name": "8601.600 — Base/plinth components, front and rear, 100 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8601-600",
+      "recordPath": "equipment/rittal-article-8601-600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8601-600.json"
+    },
+    {
+      "id": "rittal-article-8601-800",
+      "name": "8601.800 — Base/plinth components, front and rear, 100 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8601-800",
+      "recordPath": "equipment/rittal-article-8601-800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8601-800.json"
+    },
+    {
+      "id": "rittal-article-8602-060",
+      "name": "8602.060 — Base/plinth trim panels, side, 200 mm for base/plinth components front and rear",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8602-060",
+      "recordPath": "equipment/rittal-article-8602-060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8602-060.json"
+    },
+    {
+      "id": "rittal-article-8602-080",
+      "name": "8602.080 — Base/plinth trim panels, side, 200 mm for base/plinth components front and rear",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8602-080",
+      "recordPath": "equipment/rittal-article-8602-080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8602-080.json"
+    },
+    {
+      "id": "rittal-article-8602-600",
+      "name": "8602.600 — Base/plinth components, front and rear, 200 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8602-600",
+      "recordPath": "equipment/rittal-article-8602-600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8602-600.json"
+    },
+    {
+      "id": "rittal-article-8602-800",
+      "name": "8602.800 — Base/plinth components, front and rear, 200 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8602-800",
+      "recordPath": "equipment/rittal-article-8602-800.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8602-800.json"
+    },
+    {
+      "id": "rittal-article-8005-500",
+      "name": "8005.500 — TS 8 baying system",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8005-500",
+      "recordPath": "equipment/rittal-article-8005-500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8005-500.json"
+    },
+    {
+      "id": "rittal-article-8806500",
+      "name": "8806500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8806500",
+      "recordPath": "equipment/rittal-article-8806500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8806500.json"
+    },
+    {
+      "id": "rittal-article-8808500",
+      "name": "8808500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8808500",
+      "recordPath": "equipment/rittal-article-8808500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8808500.json"
+    },
+    {
+      "id": "rittal-article-ts-8684500",
+      "name": "TS 8684500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-ts-8684500",
+      "recordPath": "equipment/rittal-article-ts-8684500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-ts-8684500.json"
+    },
+    {
+      "id": "rittal-article-ts-8685500",
+      "name": "TS 8685500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-ts-8685500",
+      "recordPath": "equipment/rittal-article-ts-8685500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-ts-8685500.json"
+    },
+    {
+      "id": "rittal-article-ts-8686500",
+      "name": "TS 8686500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-ts-8686500",
+      "recordPath": "equipment/rittal-article-ts-8686500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-ts-8686500.json"
+    },
+    {
+      "id": "rittal-article-8880500",
+      "name": "8880500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8880500",
+      "recordPath": "equipment/rittal-article-8880500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8880500.json"
+    },
+    {
+      "id": "rittal-article-8881500",
+      "name": "8881500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8881500",
+      "recordPath": "equipment/rittal-article-8881500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8881500.json"
+    },
+    {
+      "id": "rittal-article-8888500",
+      "name": "8888500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8888500",
+      "recordPath": "equipment/rittal-article-8888500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8888500.json"
+    },
+    {
+      "id": "rittal-article-ts-8825500",
+      "name": "TS 8825500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-ts-8825500",
+      "recordPath": "equipment/rittal-article-ts-8825500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-ts-8825500.json"
+    },
+    {
+      "id": "rittal-article-ts-8826500",
+      "name": "TS 8826500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-ts-8826500",
+      "recordPath": "equipment/rittal-article-ts-8826500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-ts-8826500.json"
+    },
+    {
+      "id": "rittal-article-ts-8828500",
+      "name": "TS 8828500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-ts-8828500",
+      "recordPath": "equipment/rittal-article-ts-8828500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-ts-8828500.json"
+    },
+    {
+      "id": "rittal-article-ts-8625500",
+      "name": "TS 8625500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-ts-8625500",
+      "recordPath": "equipment/rittal-article-ts-8625500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-ts-8625500.json"
+    },
+    {
+      "id": "rittal-article-ts-8626500",
+      "name": "TS 8626500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-ts-8626500",
+      "recordPath": "equipment/rittal-article-ts-8626500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-ts-8626500.json"
+    },
+    {
+      "id": "rittal-article-ts-8628500",
+      "name": "TS 8628500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-ts-8628500",
+      "recordPath": "equipment/rittal-article-ts-8628500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-ts-8628500.json"
+    },
+    {
+      "id": "rittal-article-8018802",
+      "name": "8018802 — TS 8 Floormount Enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8018802",
+      "recordPath": "equipment/rittal-article-8018802.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8018802.json"
+    },
+    {
+      "id": "rittal-article-8226500",
+      "name": "8226500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8226500",
+      "recordPath": "equipment/rittal-article-8226500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8226500.json"
+    },
+    {
+      "id": "rittal-article-ts-8225500",
+      "name": "TS 8225500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-ts-8225500",
+      "recordPath": "equipment/rittal-article-ts-8225500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-ts-8225500.json"
+    },
+    {
+      "id": "rittal-article-5051088",
+      "name": "5051088 — Single door for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-5051088",
+      "recordPath": "equipment/rittal-article-5051088.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-5051088.json"
+    },
+    {
+      "id": "rittal-article-5051090",
+      "name": "5051090 — Single door for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-5051090",
+      "recordPath": "equipment/rittal-article-5051090.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-5051090.json"
+    },
+    {
+      "id": "rittal-article-5051091",
+      "name": "5051091 — Single door for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-5051091",
+      "recordPath": "equipment/rittal-article-5051091.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-5051091.json"
+    },
+    {
+      "id": "rittal-article-5051092",
+      "name": "5051092 — Single door for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-5051092",
+      "recordPath": "equipment/rittal-article-5051092.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-5051092.json"
+    },
+    {
+      "id": "rittal-article-5051094",
+      "name": "5051094 — Single door for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-5051094",
+      "recordPath": "equipment/rittal-article-5051094.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-5051094.json"
+    },
+    {
+      "id": "rittal-article-5051098",
+      "name": "5051098 — Single door for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-5051098",
+      "recordPath": "equipment/rittal-article-5051098.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-5051098.json"
+    },
+    {
+      "id": "rittal-article-vx-5051096",
+      "name": "VX 5051096 — Single door for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-vx-5051096",
+      "recordPath": "equipment/rittal-article-vx-5051096.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-vx-5051096.json"
+    },
+    {
+      "id": "rittal-article-8606512",
+      "name": "8606512 — TS 8 baying systems for modular front design",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8606512",
+      "recordPath": "equipment/rittal-article-8606512.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8606512.json"
+    },
+    {
+      "id": "rittal-article-dk-5301561",
+      "name": "DK 5301561 — Sheet steel door, one-piece, vented for VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-5301561",
+      "recordPath": "equipment/rittal-article-dk-5301561.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-5301561.json"
+    },
+    {
+      "id": "rittal-article-dk-5301571",
+      "name": "DK 5301571 — Sheet steel door, one-piece, vented for VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-dk-5301571",
+      "recordPath": "equipment/rittal-article-dk-5301571.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-dk-5301571.json"
+    },
+    {
+      "id": "rittal-article-sz-2305000",
+      "name": "SZ 2305000 — Monitor frame for door width 600 and 800 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sz-2305000",
+      "recordPath": "equipment/rittal-article-sz-2305000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sz-2305000.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a9212",
+      "name": "VW3A9212 — kit for UL type 1 conformity, Altivar, for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a9212",
+      "recordPath": "equipment/schneider-electric-article-vw3a9212.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a9212.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a9213",
+      "name": "VW3A9213 — kit for UL type 1 conformity, Altivar, for variable speed drive without braking unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a9213",
+      "recordPath": "equipment/schneider-electric-article-vw3a9213.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a9213.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a9704",
+      "name": "VW3A9704 — metal conduit box UL, Altivar, Nema type1, IP21, for variable speed drive, size 6",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a9704",
+      "recordPath": "equipment/schneider-electric-article-vw3a9704.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a9704.json"
+    },
+    {
+      "id": "bender-article-b91067903",
+      "name": "B91067903 — Enclosure accessories",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067903",
+      "recordPath": "equipment/bender-article-b91067903.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067903.json"
+    },
+    {
+      "id": "circutor-article-r41329",
+      "name": "R41329 — cover-EMB-2PH",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r41329",
+      "recordPath": "equipment/circutor-article-r41329.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r41329.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08285",
+      "name": "LVS08285 — Puerta Plena G IP40 Pas.Lat. 36 modulos",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08285",
+      "recordPath": "equipment/schneider-electric-article-lvs08285.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08285.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08330",
+      "name": "LVS08330 — Door, PrismaSeT G, plain type with frame, 33M, W850, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08330",
+      "recordPath": "equipment/schneider-electric-article-lvs08330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08330.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08339",
+      "name": "LVS08339 — Transparent dør for PrismaSeT G Vegg/gulvskap 33-moduler bredde 600mm-IP55-med handtak og nøkkel 405",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08339",
+      "recordPath": "equipment/schneider-electric-article-lvs08339.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08339.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs01225",
+      "name": "LVS01225 — Door, PrismaSeT P, reinforced plain door, W800, IP30, IK10, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs01225",
+      "recordPath": "equipment/schneider-electric-article-lvs01225.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs01225.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs01224",
+      "name": "LVS01224 — IP30 REINFORCED PLAIN DOOR IK10 W650",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs01224",
+      "recordPath": "equipment/schneider-electric-article-lvs01224.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs01224.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08182",
+      "name": "LVS08182 — Door, PrismaSeT G, plain type for duct, 6M, W300, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08182",
+      "recordPath": "equipment/schneider-electric-article-lvs08182.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08182.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08188",
+      "name": "LVS08188 — PLAIN DUCT DOOR W300 24M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08188",
+      "recordPath": "equipment/schneider-electric-article-lvs08188.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08188.json"
+    },
+    {
+      "id": "schneider-electric-article-08135",
+      "name": "08135 — TRANSPARENT DOOR W600 15M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-08135",
+      "recordPath": "equipment/schneider-electric-article-08135.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-08135.json"
+    },
+    {
+      "id": "schneider-electric-article-08232",
+      "name": "08232 — TRANSPARENT DOOR W600 27M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-08232",
+      "recordPath": "equipment/schneider-electric-article-08232.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-08232.json"
+    },
+    {
+      "id": "schneider-electric-article-08233",
+      "name": "08233 — TRANSPARENT DOOR W600 30M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-08233",
+      "recordPath": "equipment/schneider-electric-article-08233.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-08233.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08232",
+      "name": "LVS08232 — TRANSPARENT DOOR W600 27M PRISMA G IP30",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08232",
+      "recordPath": "equipment/schneider-electric-article-lvs08232.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08232.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08233",
+      "name": "LVS08233 — Door, PrismaSeT G, transparent type for enclosure, 30M, W600, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08233",
+      "recordPath": "equipment/schneider-electric-article-lvs08233.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08233.json"
+    },
+    {
+      "id": "schneider-electric-article-08336",
+      "name": "08336 — TRANSPARENT DOOR+FRAME W600 23M PRISMA G IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-08336",
+      "recordPath": "equipment/schneider-electric-article-08336.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-08336.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08334",
+      "name": "LVS08334 — Door, PrismaSeT G, transparent with frame, 15M, W600, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08334",
+      "recordPath": "equipment/schneider-electric-article-lvs08334.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08334.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08335",
+      "name": "LVS08335 — Door, PrismaSeT G, transparent with frame, 19M, W600, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08335",
+      "recordPath": "equipment/schneider-electric-article-lvs08335.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08335.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08336",
+      "name": "LVS08336 — Door, PrismaSeT G, transparent with frame, 23M, W600, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08336",
+      "recordPath": "equipment/schneider-electric-article-lvs08336.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08336.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08322",
+      "name": "LVS08322 — Door, PrismaSeT G, plain type with frame, 7M, W600, IP55, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08322",
+      "recordPath": "equipment/schneider-electric-article-lvs08322.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08322.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08324",
+      "name": "LVS08324 — PLAIN DOOR+FRAME W600 15M PRISMA G IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08324",
+      "recordPath": "equipment/schneider-electric-article-lvs08324.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08324.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08325",
+      "name": "LVS08325 — PLAIN DOOR+FRAME W600 19M PRISMA G IP55",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08325",
+      "recordPath": "equipment/schneider-electric-article-lvs08325.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08325.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs03221",
+      "name": "LVS03221 — Divisible blanking plate, PrismaSeT P & G, 4M, W90mm",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs03221",
+      "recordPath": "equipment/schneider-electric-article-lvs03221.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs03221.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs07938",
+      "name": "LVS07938 — Padlocking device, PrismaSeT P and G, for new rotary handle, 2 locks",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs07938",
+      "recordPath": "equipment/schneider-electric-article-lvs07938.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs07938.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs07940",
+      "name": "LVS07940 — Bloc with barrel lock, PrismaSeT P and G, with 1 keys no. 405",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs07940",
+      "recordPath": "equipment/schneider-electric-article-lvs07940.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs07940.json"
+    },
+    {
+      "id": "rittal-article-9681594",
+      "name": "9681594 — Roof plates for cable entry glands for VX, VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9681594",
+      "recordPath": "equipment/rittal-article-9681594.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9681594.json"
+    },
+    {
+      "id": "schneider-electric-article-lvs08294",
+      "name": "LVS08294 — Door, PrismaSeT G, transparent type for duct, 33M, W300, IP30, white, RAL 9003",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lvs08294",
+      "recordPath": "equipment/schneider-electric-article-lvs08294.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lvs08294.json"
+    }
+  ]
+}

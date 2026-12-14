@@ -2249,6 +2249,521 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028728",
       "recordPath": "equipment/legrand-article-028728.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028728.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsbbk100k200h",
+      "name": "GVSBBK100K200H — Galaxy VS Battery Breaker Kit 100-200kW 400V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsbbk100k200h",
+      "recordPath": "equipment/schneider-electric-article-gvsbbk100k200h.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsbbk100k200h.json"
+    },
+    {
+      "id": "legrand-article-422860",
+      "name": "422860 — DPX³630 disjoncteur de puissance avec délencheur électronique S10 et unité de mesure pouvoir de coupure 36kA 400V~ - 3P - 250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422860",
+      "recordPath": "equipment/legrand-article-422860.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422860.json"
+    },
+    {
+      "id": "legrand-article-4-228-89",
+      "name": "4 228 89 — DPX³630 disjoncteur de puissance avec déclencheur électronique S10 et unité de mesure, 70kA, 4P, 630A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-228-89",
+      "recordPath": "equipment/legrand-article-4-228-89.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-228-89.json"
+    },
+    {
+      "id": "legrand-article-4-228-59",
+      "name": "4 228 59 — DPX³630 disjoncteur de puissance avec délencheur électronique S10 pouvoir de coupure 100kA 400V~ - 4P - 630A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-228-59",
+      "recordPath": "equipment/legrand-article-4-228-59.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-228-59.json"
+    },
+    {
+      "id": "legrand-article-422896",
+      "name": "422896 — DPX³630 disjoncteur de puissance avec déclencheur électronique S10 et unité de mesure, 100kA, 4P, 320A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422896",
+      "recordPath": "equipment/legrand-article-422896.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422896.json"
+    },
+    {
+      "id": "legrand-article-422105",
+      "name": "422105 — Disjoncteur électronique S2 avec unité de mesure DPX³630, 36kA, 4P, 630A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422105",
+      "recordPath": "equipment/legrand-article-422105.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422105.json"
+    },
+    {
+      "id": "legrand-article-420160",
+      "name": "420160 — Commande rotative directe débrayable standard pour DPX³250 ou DPX³160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420160",
+      "recordPath": "equipment/legrand-article-420160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420160.json"
+    },
+    {
+      "id": "legrand-article-421004",
+      "name": "421004 — Commande rotative standard déportée pour DPX³250 ou DPX³160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-421004",
+      "recordPath": "equipment/legrand-article-421004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-421004.json"
+    },
+    {
+      "id": "legrand-article-4-222-66",
+      "name": "4 222 66 — Disjoncteur magnétothermique DPX³1600 pouvoir de coupure 50kA 400V~ - 3P - 1250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-222-66",
+      "recordPath": "equipment/legrand-article-4-222-66.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-222-66.json"
+    },
+    {
+      "id": "legrand-article-4-222-90",
+      "name": "4 222 90 — Disjoncteur magnétothermique DPX³1600 pouvoir de coupure 100kA 400V~ - 3P - 1250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-222-90",
+      "recordPath": "equipment/legrand-article-4-222-90.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-222-90.json"
+    },
+    {
+      "id": "legrand-article-420215",
+      "name": "420215 — Disjoncteur magnétothermique DPX³250 pouvoir de coupure 25kA 400V~ - 4P - 100A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420215",
+      "recordPath": "equipment/legrand-article-420215.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420215.json"
+    },
+    {
+      "id": "legrand-article-420217",
+      "name": "420217 — Disjoncteur magnétothermique DPX³250 pouvoir de coupure 25kA 400V~ - 4P - 160A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-420217",
+      "recordPath": "equipment/legrand-article-420217.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-420217.json"
+    },
+    {
+      "id": "legrand-article-422303",
+      "name": "422303 — Disjoncteur électronique S2 DPX³1600 pouvoir de coupure 36kA 400V~ - 3P - 1600A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422303",
+      "recordPath": "equipment/legrand-article-422303.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422303.json"
+    },
+    {
+      "id": "legrand-article-422543",
+      "name": "422543 — Disjoncteur électronique S1 DPX³1600 pouvoir de coupure 36kA 400V~ - 3P - 1600A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422543",
+      "recordPath": "equipment/legrand-article-422543.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422543.json"
+    },
+    {
+      "id": "legrand-article-422363",
+      "name": "422363 — Disjoncteur électronique S2 avec unité de mesure DPX³1600 pouvoir de coupure 50kA 400V~ - 3P - 1600A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422363",
+      "recordPath": "equipment/legrand-article-422363.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422363.json"
+    },
+    {
+      "id": "legrand-article-422271",
+      "name": "422271 — Disjoncteur magnétothermique DPX³1600 pouvoir de coupure 50kA 400V~ - 4P - 1250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422271",
+      "recordPath": "equipment/legrand-article-422271.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422271.json"
+    },
+    {
+      "id": "legrand-article-4-228-54",
+      "name": "4 228 54 — DPX³630 disjoncteur de puissance avec délencheur électronique S10 pouvoir de coupure 100kA 400V~ - 3P - 630A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-228-54",
+      "recordPath": "equipment/legrand-article-4-228-54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-228-54.json"
+    },
+    {
+      "id": "legrand-article-4-228-74",
+      "name": "4 228 74 — DPX³630 disjoncteur de puissance avec délencheur électronique S10 et unité de mesure pouvoir de coupure 50kA 400V~ - 3P - 630A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-228-74",
+      "recordPath": "equipment/legrand-article-4-228-74.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-228-74.json"
+    },
+    {
+      "id": "legrand-article-422843",
+      "name": "422843 — Circuit breaker DPX³ 630 3 poles, rated current of 500A and S10 electronic protection unit",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422843",
+      "recordPath": "equipment/legrand-article-422843.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422843.json"
+    },
+    {
+      "id": "legrand-article-422847",
+      "name": "422847 — DPX³630 disjoncteur de puissance avec délencheur électronique S10 pouvoir de coupure 70kA 400V~ - 4P - 400A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422847",
+      "recordPath": "equipment/legrand-article-422847.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422847.json"
+    },
+    {
+      "id": "legrand-article-422849",
+      "name": "422849 — DPX³630 disjoncteur de puissance avec délencheur électronique S10 pouvoir de coupure 70kA 400V~ - 4P - 630A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-422849",
+      "recordPath": "equipment/legrand-article-422849.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-422849.json"
+    },
+    {
+      "id": "legrand-article-421064",
+      "name": "421064 — Cadenassage pour commandes motorisées frontales pour DPX³250 ou DPX³160 en position ouverte",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-421064",
+      "recordPath": "equipment/legrand-article-421064.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-421064.json"
+    },
+    {
+      "id": "legrand-article-421068",
+      "name": "421068 — Adaptateur pour montage des DPX³160 avec commande motorisée latérale sur rail XL³ référence 020601 ou 020651",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-421068",
+      "recordPath": "equipment/legrand-article-421068.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-421068.json"
+    },
+    {
+      "id": "legrand-article-421098",
+      "name": "421098 — Déclencheur à minimum de tension retardés 800MS pour DPX³250 ou DPX³160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-421098",
+      "recordPath": "equipment/legrand-article-421098.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-421098.json"
+    },
+    {
+      "id": "legrand-article-028478",
+      "name": "028478 — Disjoncteur ouvert version débrochable DMX³4000 4P 4000A pouvoir de coupure 100kA, à équiper d'unité de protection MP2.10 ou MP4.10",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028478",
+      "recordPath": "equipment/legrand-article-028478.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028478.json"
+    },
+    {
+      "id": "legrand-article-421009",
+      "name": "421009 — Barillet avec clé étoile pour verrouillage des commandes rotatives déportées pour DPX³250 ou DPX³160 en position ouverte",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-421009",
+      "recordPath": "equipment/legrand-article-421009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-421009.json"
+    },
+    {
+      "id": "legrand-article-421049",
+      "name": "421049 — Cadenassage pour verrouillage des DPX³250 ou DPX³160 en position ouverte",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-421049",
+      "recordPath": "equipment/legrand-article-421049.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-421049.json"
+    },
+    {
+      "id": "legrand-article-4-249-64",
+      "name": "4 249 64 — Couvre-bornes pour disjoncteur DPX³ 250 - 3 pôles - 1000V - IP30",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-249-64",
+      "recordPath": "equipment/legrand-article-4-249-64.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-249-64.json"
+    },
+    {
+      "id": "legrand-article-4-249-65",
+      "name": "4 249 65 — Couvre-bornes pour disjoncteur DPX³ 250 - 4pôles - 1000V - IP30",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-249-65",
+      "recordPath": "equipment/legrand-article-4-249-65.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-249-65.json"
+    },
+    {
+      "id": "legrand-article-421005",
+      "name": "421005 — Commande rotative d'urgence déportée pour DPX³250 ou DPX³160",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-421005",
+      "recordPath": "equipment/legrand-article-421005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-421005.json"
+    },
+    {
+      "id": "legrand-article-028177",
+      "name": "028177 — Cadenas pour bouton DMX³1600",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028177",
+      "recordPath": "equipment/legrand-article-028177.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028177.json"
+    },
+    {
+      "id": "legrand-article-028184",
+      "name": "028184 — Dispositif de verrouillage de porte pour DMX³1600 avec montage à droite ou à gauche",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028184",
+      "recordPath": "equipment/legrand-article-028184.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028184.json"
+    },
+    {
+      "id": "legrand-article-028191",
+      "name": "028191 — Support à associer à un barillet à clé universel pour verrouillage en position ouvert ou débroché d'un disjoncteur ouvert DMX³1600",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028191",
+      "recordPath": "equipment/legrand-article-028191.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028191.json"
+    },
+    {
+      "id": "legrand-article-028122",
+      "name": "028122 — Motor operator DMX³ 1600 - 110 - 130 V~/=",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028122",
+      "recordPath": "equipment/legrand-article-028122.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028122.json"
+    },
+    {
+      "id": "legrand-article-028126",
+      "name": "028126 — Bobine de fermeture pour DMX³1600 - 24V~ ou 24V=",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028126",
+      "recordPath": "equipment/legrand-article-028126.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028126.json"
+    },
+    {
+      "id": "legrand-article-028131",
+      "name": "028131 — Déclencheur à émission de courant pour DMX³1600 - 24V~ ou 24V=",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028131",
+      "recordPath": "equipment/legrand-article-028131.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028131.json"
+    },
+    {
+      "id": "legrand-article-028134",
+      "name": "028134 — Déclencheur à émission de courant pour DMX³1600 - 220V~ à 250V~ ou 220V= à 250V=",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028134",
+      "recordPath": "equipment/legrand-article-028134.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028134.json"
+    },
+    {
+      "id": "legrand-article-028135",
+      "name": "028135 — Déclencheur à émission de courant pour dmx³1600 - 415v~ à 440v~ ou 415v= à 440v=",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028135",
+      "recordPath": "equipment/legrand-article-028135.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028135.json"
+    },
+    {
+      "id": "legrand-article-028175",
+      "name": "028175 — Module avec 6 contacts auxiliaires DMX³1600",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028175",
+      "recordPath": "equipment/legrand-article-028175.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028175.json"
+    },
+    {
+      "id": "legrand-article-4-234-43",
+      "name": "4 234 43 — Disjoncteur DPX³250HP électronique S10 pouvoir de coupure 70kA 3P 250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-234-43",
+      "recordPath": "equipment/legrand-article-4-234-43.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-234-43.json"
+    },
+    {
+      "id": "legrand-article-4-206-47",
+      "name": "4 206 47 — Disjoncteur électronique DPX³250 pouvoir de coupure 70kA 400V~ - 4P - 100A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-206-47",
+      "recordPath": "equipment/legrand-article-4-206-47.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-206-47.json"
+    },
+    {
+      "id": "legrand-article-4-232-53",
+      "name": "4 232 53 — Disjoncteur DPX³250HP électronique S1 pouvoir de coupure 100kA 3P 250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-4-232-53",
+      "recordPath": "equipment/legrand-article-4-232-53.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-4-232-53.json"
+    },
+    {
+      "id": "legrand-article-421061",
+      "name": "421061 — Commande motorisée frontale pour DPX³250 ou DPX³160 avec moteur 24V~ à 230V~ et 24V= à 230V=",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-421061",
+      "recordPath": "equipment/legrand-article-421061.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-421061.json"
+    },
+    {
+      "id": "schneider-electric-article-lv429872",
+      "name": "LV429872 — Circuit breaker, ComPact NSX100B, 25kA/415VAC, MicroLogic 5.2A trip unit 40A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv429872",
+      "recordPath": "equipment/schneider-electric-article-lv429872.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv429872.json"
+    },
+    {
+      "id": "schneider-electric-article-c10b3",
+      "name": "C10B3 — Circuit breaker basic frame, ComPacT NSX100B, 25kA/415VAC, 3 poles, 100A frame rating, without trip unit",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c10b3",
+      "recordPath": "equipment/schneider-electric-article-c10b3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c10b3.json"
+    },
+    {
+      "id": "schneider-electric-article-c10b4",
+      "name": "C10B4 — Effektbryter bryterbase ComPacT NSX100B 4P uten Vern 100A 25kA/415VAC - 40kA/230VAC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c10b4",
+      "recordPath": "equipment/schneider-electric-article-c10b4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c10b4.json"
     }
   ]
 }

@@ -1611,6 +1611,1150 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/hager-article-fc456",
       "recordPath": "equipment/hager-article-fc456.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/hager-article-fc456.json"
+    },
+    {
+      "id": "danfoss-article-130b1190",
+      "name": "130B1190 — IP21 conversion kit, top, B4",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1190",
+      "recordPath": "equipment/danfoss-article-130b1190.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1190.json"
+    },
+    {
+      "id": "danfoss-article-130b1192",
+      "name": "130B1192 — IP21 conversion kit, top, C3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1192",
+      "recordPath": "equipment/danfoss-article-130b1192.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1192.json"
+    },
+    {
+      "id": "danfoss-article-130b1188",
+      "name": "130B1188 — IP21 conversion kit, top, B3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1188",
+      "recordPath": "equipment/danfoss-article-130b1188.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1188.json"
+    },
+    {
+      "id": "danfoss-article-130b3242",
+      "name": "130B3242 — Back plate IP66/Type 4X, A5",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3242",
+      "recordPath": "equipment/danfoss-article-130b3242.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3242.json"
+    },
+    {
+      "id": "danfoss-article-130b3383",
+      "name": "130B3383 — Back plate IP21/Type 1, IP55/Type 12, B1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3383",
+      "recordPath": "equipment/danfoss-article-130b3383.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3383.json"
+    },
+    {
+      "id": "danfoss-article-130b3397",
+      "name": "130B3397 — Back plate IP21/Type 1, IP55/Type 12, B2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3397",
+      "recordPath": "equipment/danfoss-article-130b3397.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3397.json"
+    },
+    {
+      "id": "danfoss-article-130b3910",
+      "name": "130B3910 — Back plate IP21/Type 1, IP55/Type 12, C1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3910",
+      "recordPath": "equipment/danfoss-article-130b3910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3910.json"
+    },
+    {
+      "id": "danfoss-article-130b3911",
+      "name": "130B3911 — Back plate IP21/Type 1, IP55/Type 12, C2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b3911",
+      "recordPath": "equipment/danfoss-article-130b3911.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b3911.json"
+    },
+    {
+      "id": "legrand-article-020865",
+      "name": "020865 — Porte métal réversible plate pour armoire XL³4000 largeur 475mm et hauteur extérieure 2200mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020865",
+      "recordPath": "equipment/legrand-article-020865.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020865.json"
+    },
+    {
+      "id": "legrand-article-020901",
+      "name": "020901 — Plastron métal à vis pour Vistop 160A dans XL³4000 ou XL³800 - hauteur 200mm - 24 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020901",
+      "recordPath": "equipment/legrand-article-020901.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020901.json"
+    },
+    {
+      "id": "legrand-article-020951",
+      "name": "020951 — Plastron métal à vis pour Vistop 160A dans XL³4000 ou XL³800 - hauteur 200mm - 36 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020951",
+      "recordPath": "equipment/legrand-article-020951.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020951.json"
+    },
+    {
+      "id": "legrand-article-0-205-01",
+      "name": "0 205 01 — Toit-base pour gaine à câbles XL³4000 - profondeur 475mm et largeur 475mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-205-01",
+      "recordPath": "equipment/legrand-article-0-205-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-205-01.json"
+    },
+    {
+      "id": "legrand-article-0-205-03",
+      "name": "0 205 03 — Toit-base pour gaine à câbles XL³4000 - profondeur 975mm et largeur 475mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-205-03",
+      "recordPath": "equipment/legrand-article-0-205-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-205-03.json"
+    },
+    {
+      "id": "legrand-article-0-205-07",
+      "name": "0 205 07 — Toit-base pour armoire XL³4000 - profondeur 475mm et largeur 975mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-205-07",
+      "recordPath": "equipment/legrand-article-0-205-07.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-205-07.json"
+    },
+    {
+      "id": "legrand-article-020652",
+      "name": "020652 — Dispositif de fixation universel réglable pour coffrets et armoires XL³4000 et XL³800 - 36 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020652",
+      "recordPath": "equipment/legrand-article-020652.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020652.json"
+    },
+    {
+      "id": "legrand-article-020752",
+      "name": "020752 — Dispositif de fixation pour 1 DMX³2500 ou DMX³-I2500 ou DMX³4000 ou DMX³-I4000 fixe dans XL³4000 - largeur 36 modules",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-020752",
+      "recordPath": "equipment/legrand-article-020752.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-020752.json"
+    },
+    {
+      "id": "legrand-article-0-212-51",
+      "name": "0 212 51 — Porte métal pour coffret XL³800 largeur 660mm hauteur 1050mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-51",
+      "recordPath": "equipment/legrand-article-0-212-51.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-51.json"
+    },
+    {
+      "id": "legrand-article-0-212-52",
+      "name": "0 212 52 — Porte métal pour coffret XL³800 largeur 660mm hauteur 1250mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-52",
+      "recordPath": "equipment/legrand-article-0-212-52.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-52.json"
+    },
+    {
+      "id": "legrand-article-0-212-53",
+      "name": "0 212 53 — Porte métal pour armoire XL³800 largeur 660mm et hauteur 1550mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-53",
+      "recordPath": "equipment/legrand-article-0-212-53.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-53.json"
+    },
+    {
+      "id": "legrand-article-0-212-54",
+      "name": "0 212 54 — Porte métal pour armoire XL³800 largeur 660mm et hauteur 1950mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-54",
+      "recordPath": "equipment/legrand-article-0-212-54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-54.json"
+    },
+    {
+      "id": "legrand-article-0-212-56",
+      "name": "0 212 56 — Porte métal pour coffret XL³800 largeur 910mm hauteur 1050mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-56",
+      "recordPath": "equipment/legrand-article-0-212-56.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-56.json"
+    },
+    {
+      "id": "legrand-article-0-212-57",
+      "name": "0 212 57 — Porte métal pour coffret XL³800 largeur 910mm hauteur 1250mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-57",
+      "recordPath": "equipment/legrand-article-0-212-57.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-57.json"
+    },
+    {
+      "id": "legrand-article-0-212-58",
+      "name": "0 212 58 — Porte métal pour armoire XL³800 largeur 910mm et hauteur 1550mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-58",
+      "recordPath": "equipment/legrand-article-0-212-58.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-58.json"
+    },
+    {
+      "id": "legrand-article-0-212-59",
+      "name": "0 212 59 — Porte métal pour armoire XL³800 largeur 910mm et hauteur 1950mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-59",
+      "recordPath": "equipment/legrand-article-0-212-59.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-59.json"
+    },
+    {
+      "id": "legrand-article-0-212-63",
+      "name": "0 212 63 — Porte vitrée pour armoire XL³800 largeur 660mm et hauteur 1550mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-63",
+      "recordPath": "equipment/legrand-article-0-212-63.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-63.json"
+    },
+    {
+      "id": "legrand-article-0-212-68",
+      "name": "0 212 68 — Porte vitrée pour armoire XL³800 largeur 910mm et hauteur 1550mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-68",
+      "recordPath": "equipment/legrand-article-0-212-68.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-68.json"
+    },
+    {
+      "id": "legrand-article-0-212-73",
+      "name": "0 212 73 — Porte métal pour coffret XL³800 largeur 700mm hauteur 1595mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-73",
+      "recordPath": "equipment/legrand-article-0-212-73.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-73.json"
+    },
+    {
+      "id": "legrand-article-0-212-74",
+      "name": "0 212 74 — Porte métal pour coffret XL³800 largeur 700mm hauteur 1995mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-74",
+      "recordPath": "equipment/legrand-article-0-212-74.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-74.json"
+    },
+    {
+      "id": "legrand-article-0-212-78",
+      "name": "0 212 78 — Porte métal pour coffret XL³800 largeur 950mm hauteur 1595mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-78",
+      "recordPath": "equipment/legrand-article-0-212-78.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-78.json"
+    },
+    {
+      "id": "legrand-article-0-212-79",
+      "name": "0 212 79 — Porte métal pour coffret XL³800 largeur 950mm hauteur 1995mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-212-79",
+      "recordPath": "equipment/legrand-article-0-212-79.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-212-79.json"
+    },
+    {
+      "id": "rittal-article-8660003",
+      "name": "8660003 — Base/plinth corner pieces with base/plinth trim panels, front and rear for base/plinth system VX, sheet steel",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8660003",
+      "recordPath": "equipment/rittal-article-8660003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8660003.json"
+    },
+    {
+      "id": "rittal-article-8660023",
+      "name": "8660023 — Base/plinth corner pieces with base/plinth trim panels, front and rear for base/plinth system VX, sheet steel",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8660023",
+      "recordPath": "equipment/rittal-article-8660023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8660023.json"
+    },
+    {
+      "id": "rittal-article-8660033",
+      "name": "8660033 — Base/plinth trim panels, side for base/plinth system VX, sheet steel",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8660033",
+      "recordPath": "equipment/rittal-article-8660033.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8660033.json"
+    },
+    {
+      "id": "rittal-article-8660043",
+      "name": "8660043 — Base/plinth trim panels, side for base/plinth system VX, sheet steel",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8660043",
+      "recordPath": "equipment/rittal-article-8660043.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8660043.json"
+    },
+    {
+      "id": "rittal-article-8807010",
+      "name": "8807010 — Bayed enclosure system VX25 EMC",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8807010",
+      "recordPath": "equipment/rittal-article-8807010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8807010.json"
+    },
+    {
+      "id": "rittal-article-8807020",
+      "name": "8807020 — Bayed enclosure system VX25 EMC",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8807020",
+      "recordPath": "equipment/rittal-article-8807020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8807020.json"
+    },
+    {
+      "id": "rittal-article-8640002",
+      "name": "8640002 — Base/plinth corner piece with base/plinth trim panels, front and rear, 100 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640002",
+      "recordPath": "equipment/rittal-article-8640002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640002.json"
+    },
+    {
+      "id": "rittal-article-8640025",
+      "name": "8640025 — Base/plinth corner pieces with base/plinth trim panels, front and rear, 200 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640025",
+      "recordPath": "equipment/rittal-article-8640025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640025.json"
+    },
+    {
+      "id": "rittal-article-8640026",
+      "name": "8640026 — Base/plinth corner pieces with base/plinth trim panels, front and rear, 200 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640026",
+      "recordPath": "equipment/rittal-article-8640026.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640026.json"
+    },
+    {
+      "id": "rittal-article-8640030",
+      "name": "8640030 — Base/plinth trim panels, side, 100 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640030",
+      "recordPath": "equipment/rittal-article-8640030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640030.json"
+    },
+    {
+      "id": "rittal-article-8208000",
+      "name": "8208000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8208000",
+      "recordPath": "equipment/rittal-article-8208000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8208000.json"
+    },
+    {
+      "id": "rittal-article-8605000",
+      "name": "8605000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8605000",
+      "recordPath": "equipment/rittal-article-8605000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8605000.json"
+    },
+    {
+      "id": "rittal-article-8606000",
+      "name": "8606000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8606000",
+      "recordPath": "equipment/rittal-article-8606000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8606000.json"
+    },
+    {
+      "id": "rittal-article-8805000",
+      "name": "8805000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8805000",
+      "recordPath": "equipment/rittal-article-8805000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8805000.json"
+    },
+    {
+      "id": "rittal-article-8806000",
+      "name": "8806000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8806000",
+      "recordPath": "equipment/rittal-article-8806000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8806000.json"
+    },
+    {
+      "id": "rittal-article-8806450",
+      "name": "8806450 — Bayed enclosure system VX25 C4-H",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8806450",
+      "recordPath": "equipment/rittal-article-8806450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8806450.json"
+    },
+    {
+      "id": "rittal-article-8807000",
+      "name": "8807000 — Bayed enclosure system VX25 IP 66/NEMA 4",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8807000",
+      "recordPath": "equipment/rittal-article-8807000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8807000.json"
+    },
+    {
+      "id": "rittal-article-8808000",
+      "name": "8808000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8808000",
+      "recordPath": "equipment/rittal-article-8808000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8808000.json"
+    },
+    {
+      "id": "rittal-article-8606500",
+      "name": "8606500 — Baying systems TS 8",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8606500",
+      "recordPath": "equipment/rittal-article-8606500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8606500.json"
+    },
+    {
+      "id": "rittal-article-vx-8005000",
+      "name": "VX 8005000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-vx-8005000",
+      "recordPath": "equipment/rittal-article-vx-8005000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-vx-8005000.json"
+    },
+    {
+      "id": "rittal-article-vx-8205000",
+      "name": "VX 8205000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-vx-8205000",
+      "recordPath": "equipment/rittal-article-vx-8205000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-vx-8205000.json"
+    },
+    {
+      "id": "rittal-article-8640040",
+      "name": "8640040 — Base/plinth trim panels, side, 200 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640040",
+      "recordPath": "equipment/rittal-article-8640040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640040.json"
+    },
+    {
+      "id": "rittal-article-8640041",
+      "name": "8640041 — Base/plinth trim panels, side, 200 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640041",
+      "recordPath": "equipment/rittal-article-8640041.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640041.json"
+    },
+    {
+      "id": "rittal-article-8640043",
+      "name": "8640043 — Base/plinth trim panels, side, 200 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640043",
+      "recordPath": "equipment/rittal-article-8640043.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640043.json"
+    },
+    {
+      "id": "rittal-article-vx-8206000",
+      "name": "VX 8206000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-vx-8206000",
+      "recordPath": "equipment/rittal-article-vx-8206000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-vx-8206000.json"
+    },
+    {
+      "id": "rittal-article-8106245",
+      "name": "8106245 — Side wall, screwable, carbon steel for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8106245",
+      "recordPath": "equipment/rittal-article-8106245.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8106245.json"
+    },
+    {
+      "id": "rittal-article-8700050",
+      "name": "8700050 — Side panels, screw-fastened, stainless steel for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8700050",
+      "recordPath": "equipment/rittal-article-8700050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8700050.json"
+    },
+    {
+      "id": "rittal-article-8640000",
+      "name": "8640000 — Base/plinth corner piece with base/plinth trim panels, front and rear, 100 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640000",
+      "recordPath": "equipment/rittal-article-8640000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640000.json"
+    },
+    {
+      "id": "rittal-article-8640001",
+      "name": "8640001 — Base/plinth corner pieces with base/plinth trim panels, front and rear, 100 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640001",
+      "recordPath": "equipment/rittal-article-8640001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640001.json"
+    },
+    {
+      "id": "rittal-article-8640003",
+      "name": "8640003 — Base/plinth corner piece with base/plinth trim panels, front and rear, 100 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640003",
+      "recordPath": "equipment/rittal-article-8640003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640003.json"
+    },
+    {
+      "id": "rittal-article-8640005",
+      "name": "8640005 — Base/plinth corner piece with base/plinth trim panels, front and rear, 100 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640005",
+      "recordPath": "equipment/rittal-article-8640005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640005.json"
+    },
+    {
+      "id": "rittal-article-8640007",
+      "name": "8640007 — Base/plinth corner piece with base/plinth trim panels, front and rear, 100 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640007",
+      "recordPath": "equipment/rittal-article-8640007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640007.json"
+    },
+    {
+      "id": "rittal-article-8640009",
+      "name": "8640009 — Base/plinth corner piece with base/plinth trim panels, front and rear, 100 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640009",
+      "recordPath": "equipment/rittal-article-8640009.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640009.json"
+    },
+    {
+      "id": "rittal-article-8640024",
+      "name": "8640024 — Base/plinth corner pieces with base/plinth trim panels, front and rear, 200 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640024",
+      "recordPath": "equipment/rittal-article-8640024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640024.json"
+    },
+    {
+      "id": "rittal-article-8660026",
+      "name": "8660026 — Base/plinth corner pieces with base/plinth trim panels, front and rear for base/plinth system VX, sheet steel",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8660026",
+      "recordPath": "equipment/rittal-article-8660026.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8660026.json"
+    },
+    {
+      "id": "rittal-article-8640031",
+      "name": "8640031 — Base/plinth trim panels, side, 100 mm for base/plinth system VX, sheet steel",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640031",
+      "recordPath": "equipment/rittal-article-8640031.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640031.json"
+    },
+    {
+      "id": "rittal-article-8640032",
+      "name": "8640032 — Base/plinth trim panels, side, 100 mm for base/plinth system VX, sheet steel",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640032",
+      "recordPath": "equipment/rittal-article-8640032.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640032.json"
+    },
+    {
+      "id": "rittal-article-8640033",
+      "name": "8640033 — Base/plinth trim panels, side, 100 mm for base/plinth system VX, sheet steel",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640033",
+      "recordPath": "equipment/rittal-article-8640033.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640033.json"
+    },
+    {
+      "id": "rittal-article-8640034",
+      "name": "8640034 — Base/plinth trim panels, side, 100 mm for base/plinth system VX, sheet steel",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640034",
+      "recordPath": "equipment/rittal-article-8640034.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640034.json"
+    },
+    {
+      "id": "rittal-article-8640035",
+      "name": "8640035 — Base/plinth trim panels, side, 100 mm for base/plinth system VX, sheet steel",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640035",
+      "recordPath": "equipment/rittal-article-8640035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640035.json"
+    },
+    {
+      "id": "rittal-article-8640042",
+      "name": "8640042 — Base/plinth trim panels, side, 200 mm for base/plinth system VX, sheet steel",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640042",
+      "recordPath": "equipment/rittal-article-8640042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640042.json"
+    },
+    {
+      "id": "rittal-article-sv-9681596",
+      "name": "SV 9681596 — Roof plate for cable entry glands for VX, VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9681596",
+      "recordPath": "equipment/rittal-article-sv-9681596.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9681596.json"
+    },
+    {
+      "id": "rittal-article-sv-9681646",
+      "name": "SV 9681646 — Roof plate IP 55, solid for VX, VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9681646",
+      "recordPath": "equipment/rittal-article-sv-9681646.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9681646.json"
+    },
+    {
+      "id": "rittal-article-sv-9681648",
+      "name": "SV 9681648 — Roof plate IP 55, solid for VX, VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9681648",
+      "recordPath": "equipment/rittal-article-sv-9681648.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9681648.json"
+    },
+    {
+      "id": "rittal-article-sv-9681660",
+      "name": "SV 9681660 — Roof plate IP 55, solid for VX, VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9681660",
+      "recordPath": "equipment/rittal-article-sv-9681660.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9681660.json"
+    },
+    {
+      "id": "rittal-article-sv-9681666",
+      "name": "SV 9681666 — Roof plate IP 55, solid for VX, VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9681666",
+      "recordPath": "equipment/rittal-article-sv-9681666.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9681666.json"
+    },
+    {
+      "id": "rittal-article-sv-9681668",
+      "name": "SV 9681668 — Roof plate IP 55, solid for VX, VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9681668",
+      "recordPath": "equipment/rittal-article-sv-9681668.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9681668.json"
+    },
+    {
+      "id": "rittal-article-sv-9681680",
+      "name": "SV 9681680 — Roof plate IP 55, solid for VX, VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9681680",
+      "recordPath": "equipment/rittal-article-sv-9681680.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9681680.json"
+    },
+    {
+      "id": "rittal-article-sv-9681682",
+      "name": "SV 9681682 — Roof plate IP 55, solid for VX, VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9681682",
+      "recordPath": "equipment/rittal-article-sv-9681682.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9681682.json"
+    },
+    {
+      "id": "rittal-article-sv-9681688",
+      "name": "SV 9681688 — Roof plate IP 55, solid for VX, VX IT",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9681688",
+      "recordPath": "equipment/rittal-article-sv-9681688.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9681688.json"
+    },
+    {
+      "id": "rittal-article-sv-9683006",
+      "name": "SV 9683006 — Compartment side panel for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9683006",
+      "recordPath": "equipment/rittal-article-sv-9683006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9683006.json"
+    },
+    {
+      "id": "rittal-article-sv-9683008",
+      "name": "SV 9683008 — Compartment side panel for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9683008",
+      "recordPath": "equipment/rittal-article-sv-9683008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9683008.json"
+    },
+    {
+      "id": "rittal-article-sv-9683016",
+      "name": "SV 9683016 — Compartment side panel for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9683016",
+      "recordPath": "equipment/rittal-article-sv-9683016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9683016.json"
+    },
+    {
+      "id": "rittal-article-sv-9683018",
+      "name": "SV 9683018 — Compartment side panel for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9683018",
+      "recordPath": "equipment/rittal-article-sv-9683018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9683018.json"
+    },
+    {
+      "id": "rittal-article-sv-9683038",
+      "name": "SV 9683038 — Funktionsraum-Seitenwand für VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9683038",
+      "recordPath": "equipment/rittal-article-sv-9683038.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9683038.json"
+    },
+    {
+      "id": "rittal-article-sv-9683408",
+      "name": "SV 9683408 — SV Compartment divider, WD: 911x780 mm, for VX (WD: 1000x800 mm)",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9683408",
+      "recordPath": "equipment/rittal-article-sv-9683408.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9683408.json"
+    },
+    {
+      "id": "rittal-article-sv-9683446",
+      "name": "SV 9683446 — Compartment divider for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9683446",
+      "recordPath": "equipment/rittal-article-sv-9683446.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9683446.json"
+    },
+    {
+      "id": "rittal-article-sv-9683488",
+      "name": "SV 9683488 — Compartment divider for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-sv-9683488",
+      "recordPath": "equipment/rittal-article-sv-9683488.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-sv-9683488.json"
+    },
+    {
+      "id": "rittal-article-4591700",
+      "name": "4591700 — Mounting plate infill for VX, TS",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-4591700",
+      "recordPath": "equipment/rittal-article-4591700.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-4591700.json"
+    },
+    {
+      "id": "rittal-article-5050063",
+      "name": "5050063 — Mounting plate attachment for TS",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-5050063",
+      "recordPath": "equipment/rittal-article-5050063.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-5050063.json"
+    },
+    {
+      "id": "rittal-article-5051045",
+      "name": "5051045 — Mounting plate attachment for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-5051045",
+      "recordPath": "equipment/rittal-article-5051045.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-5051045.json"
+    },
+    {
+      "id": "rittal-article-vx-8617640",
+      "name": "VX 8617640 — Partial Mounting Plates for VX, VX SE, PC, IW",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-vx-8617640",
+      "recordPath": "equipment/rittal-article-vx-8617640.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-vx-8617640.json"
+    },
+    {
+      "id": "rittal-article-8618000",
+      "name": "8618000 — Glazed door for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8618000",
+      "recordPath": "equipment/rittal-article-8618000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8618000.json"
+    },
+    {
+      "id": "rittal-article-8618020",
+      "name": "8618020 — Glazed door for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8618020",
+      "recordPath": "equipment/rittal-article-8618020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8618020.json"
+    },
+    {
+      "id": "rittal-article-8618030",
+      "name": "8618030 — Glazed door for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8618030",
+      "recordPath": "equipment/rittal-article-8618030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8618030.json"
+    },
+    {
+      "id": "rittal-article-8618050",
+      "name": "8618050 — Glazed door for VX",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8618050",
+      "recordPath": "equipment/rittal-article-8618050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8618050.json"
+    },
+    {
+      "id": "rittal-article-8808450",
+      "name": "8808450 — Bayed enclosure system VX25 C4-H",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8808450",
+      "recordPath": "equipment/rittal-article-8808450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8808450.json"
+    },
+    {
+      "id": "rittal-article-8004000",
+      "name": "8004000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8004000",
+      "recordPath": "equipment/rittal-article-8004000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8004000.json"
+    },
+    {
+      "id": "rittal-article-8005000",
+      "name": "8005000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8005000",
+      "recordPath": "equipment/rittal-article-8005000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8005000.json"
+    },
+    {
+      "id": "rittal-article-8006000",
+      "name": "8006000 — Baying-enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8006000",
+      "recordPath": "equipment/rittal-article-8006000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8006000.json"
+    },
+    {
+      "id": "rittal-article-9680008",
+      "name": "9680008 — Modular enclosure Baying-enclosure system VX25",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-9680008",
+      "recordPath": "equipment/rittal-article-9680008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-9680008.json"
+    },
+    {
+      "id": "rittal-article-8640021",
+      "name": "8640021 — Base/plinth corner piece with base/plinth trim panels, front and rear, 200 mm",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8640021",
+      "recordPath": "equipment/rittal-article-8640021.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8640021.json"
+    },
+    {
+      "id": "rittal-article-8204000",
+      "name": "8204000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8204000",
+      "recordPath": "equipment/rittal-article-8204000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8204000.json"
+    },
+    {
+      "id": "rittal-article-8205000",
+      "name": "8205000 — Bayed enclosure system VX25 Basic enclosure",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-8205000",
+      "recordPath": "equipment/rittal-article-8205000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-8205000.json"
     }
   ]
 }

@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 1,
+  "category": "busbar",
+  "page": 8,
+  "entries": [
+    {
+      "id": "schneider-electric-article-ksc250ed4306",
+      "name": "KSC250ED4306 — CANALIS STRAIGHT DISTRIBUTION LENGTH 3M 250 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksc250ed4306",
+      "recordPath": "equipment/schneider-electric-article-ksc250ed4306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksc250ed4306.json"
+    },
+    {
+      "id": "schneider-electric-article-ksc400ed4306",
+      "name": "KSC400ED4306 — Horizontal distribution length, Canalis KSC400, copper, 400A, fixed length 3m, 6 outlets, 3L+N+PE/3L+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksc400ed4306",
+      "recordPath": "equipment/schneider-electric-article-ksc400ed4306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksc400ed4306.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb400dc4tre",
+      "name": "KSB400DC4TRE — Tap off unit, Canalis KS 500A to 1000A, for ComPacT NSX400, with 1 current transformer, 250A, 3L+N+PE, IP55, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb400dc4tre",
+      "recordPath": "equipment/schneider-electric-article-ksb400dc4tre.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb400dc4tre.json"
+    },
+    {
+      "id": "schneider-electric-article-ksc630et4a",
+      "name": "KSC630ET4A — KSC gerades Element, 630A, Maßlänge, Transport",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksc630et4a",
+      "recordPath": "equipment/schneider-electric-article-ksc630et4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksc630et4a.json"
+    },
+    {
+      "id": "schneider-electric-article-ksc800ed4081",
+      "name": "KSC800ED4081 — CANALIS RISER DISTRIBUTION LENGTH 0.8M 800A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksc800ed4081",
+      "recordPath": "equipment/schneider-electric-article-ksc800ed4081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksc800ed4081.json"
+    },
+    {
+      "id": "schneider-electric-article-ksc800et4a",
+      "name": "KSC800ET4A — CANALIS MADE TO MEASURE LENGTH 800 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksc800et4a",
+      "recordPath": "equipment/schneider-electric-article-ksc800et4a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksc800et4a.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb50fa2",
+      "name": "KSB50FA2 — end cover - KSA-50 - RAL 7032 grey lacquered sheet steel - 500 A - IP 52",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb50fa2",
+      "recordPath": "equipment/schneider-electric-article-ksb50fa2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb50fa2.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa250abt4",
+      "name": "KSA250ABT4 — Central feed unit, Canalis KSA250, aluminium, 100/160/250A, central mounting, without line protection, 3L+N+PE, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa250abt4",
+      "recordPath": "equipment/schneider-electric-article-ksa250abt4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa250abt4.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa630abd4",
+      "name": "KSA630ABD4 — End feed unit, Canalis KSA630, aluminium, 500/630A, right mounting, without line protection, 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa630abd4",
+      "recordPath": "equipment/schneider-electric-article-ksa630abd4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa630abd4.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb160sm413",
+      "name": "KSB160SM413 — Tap off unit, Canalis KS 100A to 1000A, for ComPact NG125 with rotary handle, 160A, 13x18 modules, 3L+N+PE, IP55,RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb160sm413",
+      "recordPath": "equipment/schneider-electric-article-ksb160sm413.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb160sm413.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb160sm513",
+      "name": "KSB160SM513 — Tap off unit, Canalis KS 100A to 1000A, for ComPact NG125 with rotary handle, 160A, 13x18 modules, 3L+PEN, IP55,RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb160sm513",
+      "recordPath": "equipment/schneider-electric-article-ksb160sm513.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb160sm513.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb160se5",
+      "name": "KSB160SE5 — TAP OFF UNIT 160A FUSE T00",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb160se5",
+      "recordPath": "equipment/schneider-electric-article-ksb160se5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb160se5.json"
+    },
+    {
+      "id": "schneider-electric-article-ksc630et4af",
+      "name": "KSC630ET4AF — Horizontal transport length, Canalis KSC630, copper, 630A, fire barrier, made to measure 0.5-2m, 3L+N+PE/3L+PE, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF",
+        "ZIP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksc630et4af",
+      "recordPath": "equipment/schneider-electric-article-ksc630et4af.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksc630et4af.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb100sf5",
+      "name": "KSB100SF5 — Tap off unit, Canalis KS 100A to 1000A, with fuse holder, 100A, NF 22x58mm fuses not supplied, 3L+PEN, IP55, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb100sf5",
+      "recordPath": "equipment/schneider-electric-article-ksb100sf5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb100sf5.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb32cp",
+      "name": "KSB32CP — TAP OFF UNIT 32A FOR 2 POWER SOCKETS",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb32cp",
+      "recordPath": "equipment/schneider-electric-article-ksb32cp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb32cp.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb160dc5",
+      "name": "KSB160DC5 — Unidad de derivación de 160 A para ComPact NS",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb160dc5",
+      "recordPath": "equipment/schneider-electric-article-ksb160dc5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb160dc5.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa400dlr42a",
+      "name": "KSA400DLR42A — Elbow, Canalis KSA400, aluminium, 400A, side A made to measure, turns right, 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa400dlr42a",
+      "recordPath": "equipment/schneider-electric-article-ksa400dlr42a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa400dlr42a.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa250dlf401",
+      "name": "KSA250DLF401 — CANALIS - KSA - ELBOW - GO DOWNWARD - 250A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa250dlf401",
+      "recordPath": "equipment/schneider-electric-article-ksa250dlf401.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa250dlf401.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa250dlf4cfm",
+      "name": "KSA250DLF4CFM — CANALIS ML-ELBOW 250 A CUSTOM",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa250dlf4cfm",
+      "recordPath": "equipment/schneider-electric-article-ksa250dlf4cfm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa250dlf4cfm.json"
+    },
+    {
+      "id": "schneider-electric-article-ktb1000hf4",
+      "name": "KTB1000HF4 — Bolted tap-off unit, Canalis KT, with switch disconnector for DIN fuse size T4, 1000A, 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ktb1000hf4",
+      "recordPath": "equipment/schneider-electric-article-ktb1000hf4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ktb1000hf4.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb1000zf1",
+      "name": "KSB1000ZF1 — Universal fixing brackets, Canalis KS 500A to 1000A, wall or suspended on threaded rod",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb1000zf1",
+      "recordPath": "equipment/schneider-electric-article-ksb1000zf1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb1000zf1.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb1000zfkp1",
+      "name": "KSB1000ZFKP1 — Vertical pendant kit, Canalis KS 500A to 1000A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb1000zfkp1",
+      "recordPath": "equipment/schneider-electric-article-ksb1000zfkp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb1000zfkp1.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb1000zv3",
+      "name": "KSB1000ZV3 — Floor support, Canalis KS 500A to 1000A, vertical installation, maximum load 440kg, set of 2 parts",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb1000zv3",
+      "recordPath": "equipment/schneider-electric-article-ksb1000zv3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb1000zv3.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb250zv1",
+      "name": "KSB250ZV1 — Bottom support, Canalis KS, 100A to 250A, vertical installation, maximum load 680kg",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb250zv1",
+      "recordPath": "equipment/schneider-electric-article-ksb250zv1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb250zv1.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb400zfkp1",
+      "name": "KSB400ZFKP1 — Vertical pendant kit, Canalis KS 100A to 400A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb400zfkp1",
+      "recordPath": "equipment/schneider-electric-article-ksb400zfkp1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb400zfkp1.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa400ae4",
+      "name": "KSA400AE4 — FLANGE FEED UNIT 400 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa400ae4",
+      "recordPath": "equipment/schneider-electric-article-ksa400ae4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa400ae4.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa800fa4",
+      "name": "KSA800FA4 — Canalis KSA - adaptateur pour ancien KS - 800A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa800fa4",
+      "recordPath": "equipment/schneider-electric-article-ksa800fa4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa800fa4.json"
+    },
+    {
+      "id": "schneider-electric-article-kta0800et32c",
+      "name": "KTA0800ET32C — Straight transport length, Canalis KTA, aluminium, 800A, 3L+PE, made to measure length 2-2.5m, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-kta0800et32c",
+      "recordPath": "equipment/schneider-electric-article-kta0800et32c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-kta0800et32c.json"
+    },
+    {
+      "id": "schneider-electric-article-ksa250dtc40",
+      "name": "KSA250DTC40 — Tee, Canalis KSA250, aluminium, 100/160/250A, fixed dimensions (A/B/C 165mm), 3L+N+PE, white RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksa250dtc40",
+      "recordPath": "equipment/schneider-electric-article-ksa250dtc40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksa250dtc40.json"
+    },
+    {
+      "id": "schneider-electric-article-ksc250dlf40",
+      "name": "KSC250DLF40 — CANALIS 250A ELBOW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "DWG",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksc250dlf40",
+      "recordPath": "equipment/schneider-electric-article-ksc250dlf40.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksc250dlf40.json"
+    },
+    {
+      "id": "schneider-electric-article-ksb160sg4",
+      "name": "KSB160SG4 — Tap off unit, Canalis KS 100A to 1000A, with fuse holder, 160A, BS fuses not supplied, 3L+N+PE, IP55, RAL9001",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ksb160sg4",
+      "recordPath": "equipment/schneider-electric-article-ksb160sg4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ksb160sg4.json"
+    }
+  ]
+}

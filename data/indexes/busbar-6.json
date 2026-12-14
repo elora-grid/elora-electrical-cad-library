@@ -2674,6 +2674,94 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-176f6489",
       "recordPath": "equipment/danfoss-article-176f6489.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-176f6489.json"
+    },
+    {
+      "id": "legrand-article-037310",
+      "name": "037310 — Support isolant pour Altis, XL³400 et XL³800 - 1 barre cuivre 18x4mm, 25x4mm, 25x5mm et 32x5mm par pôle jusqu'à 400A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037310",
+      "recordPath": "equipment/legrand-article-037310.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037310.json"
+    },
+    {
+      "id": "legrand-article-037312",
+      "name": "037312 — Fixed isolating support for busbar 6300 A - 3 bars 200 x 10 mm",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037312",
+      "recordPath": "equipment/legrand-article-037312.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037312.json"
+    },
+    {
+      "id": "legrand-article-037313",
+      "name": "037313 — Support volant pour jeu de barre 6300A pour XL³6300",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037313",
+      "recordPath": "equipment/legrand-article-037313.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037313.json"
+    },
+    {
+      "id": "legrand-article-037321",
+      "name": "037321 — Support isolant 1 barre par pôle pour barres cuivre plates ou en C en position décalée jusqu'à 1000A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037321",
+      "recordPath": "equipment/legrand-article-037321.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037321.json"
+    },
+    {
+      "id": "legrand-article-037322",
+      "name": "037322 — Support isolant fixe 1 ou 2 barres par pôle pour barres cuivre plates en position alignée jusqu'à 1600A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037322",
+      "recordPath": "equipment/legrand-article-037322.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037322.json"
+    },
+    {
+      "id": "legrand-article-037323",
+      "name": "037323 — Support volant complémentaire 1 ou 2 barres par pôle pour barres cuivre plates en position alignée jusqu'à 1600A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037323",
+      "recordPath": "equipment/legrand-article-037323.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037323.json"
+    },
+    {
+      "id": "legrand-article-0-373-54",
+      "name": "0 373 54 — Jeu de barres en aluminium 630/800A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-0-373-54",
+      "recordPath": "equipment/legrand-article-0-373-54.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-0-373-54.json"
+    },
+    {
+      "id": "legrand-article-037356",
+      "name": "037356 — Jeu de barres en aluminium 1000/1250A",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-037356",
+      "recordPath": "equipment/legrand-article-037356.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-037356.json"
     }
   ]
 }

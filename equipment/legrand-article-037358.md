@@ -1,0 +1,87 @@
+# Legrand — 037358 — Jeu de barres en aluminium 1600/1750A
+
+Legrand 037358 — Jeu de barres en aluminium 1600/1750A. Jeu de barres en profil C, en aluminium cuivré étamé, VX3optimisé 1600/1750A L:1780mm. Manufacturer datasheet for aluminium busbar selection and layout, identified by part number 037358.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/legrand-article-037358) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/legrand-article-037358.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/legrand-article-037358.json) · [Official manufacturer source](https://ekatalog.legrand.ch/fr_CH/jeu-de-barres-en-aluminium-1600-1750a/pr/037358/83311)
+
+- Category: Busbar & distribution
+- Entry type: product
+- Part number: 037358
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-12-14
+
+Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: 037358 — Jeu de barres en aluminium 1600/1750A
+- Manufacturer: Legrand
+- Resource type: Product
+- Part number: 037358
+- Manufacturer reference: 037358
+- Section: 824 mm²
+- Longueur: 1780 mm
+- Système jeu de barres: VX3optimisé 1600A
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 0
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-12-14
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: 037358 ([source](https://ekatalog.legrand.ch/fr_CH/jeu-de-barres-en-aluminium-1600-1750a/pr/037358/83311))
+- Section: 824 mm² ([source](https://ekatalog.legrand.ch/fr_CH/jeu-de-barres-en-aluminium-1600-1750a/pr/037358/83311))
+- Longueur: 1780 mm ([source](https://ekatalog.legrand.ch/fr_CH/jeu-de-barres-en-aluminium-1600-1750a/pr/037358/83311))
+- Système jeu de barres: VX3optimisé 1600A ([source](https://ekatalog.legrand.ch/fr_CH/jeu-de-barres-en-aluminium-1600-1750a/pr/037358/83311))
+- Available files: PDF ([source](https://ekatalog.legrand.ch/fr_CH/jeu-de-barres-en-aluminium-1600-1750a/pr/037358/83311))
+
+## What the equipment does
+
+A busbar is a common electrical connection that distributes power to several circuits. Its supports and enclosure keep the conductors in their intended positions.
+
+Legrand 037358 — Jeu de barres en aluminium 1600/1750A. Jeu de barres en profil C, en aluminium cuivré étamé, VX3optimisé 1600/1750A L:1780mm. Manufacturer datasheet for aluminium busbar selection and layout, identified by part number 037358.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- Match Legrand 037358 and the exact source filename shown above.
+- The source was checked on 2026-12-14. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for 037358 — Jeu de barres en aluminium 1600/1750A?
+
+0 inspected originals for Legrand 037358 — Jeu de barres en aluminium 1600/1750A: .
+
+### Where did these Legrand files come from?
+
+Legrand supplied the original files through https://ekatalog.legrand.ch/fr\_CH/jeu-de-barres-en-aluminium-1600-1750a/pr/037358/83311. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [Legrand official source](https://ekatalog.legrand.ch/fr_CH/jeu-de-barres-en-aluminium-1600-1750a/pr/037358/83311)
+
+## Choosing a file
+
+## Equipment references and drawing guides
+
+- [Busbar trunking](https://eloragrid.ai/objects/busbar-trunking)
+- [Rigid busbar assembly](https://eloragrid.ai/objects/ga-rigid-busbar-assembly)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/legrand-article-037358)
+
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+No individual file listed. Browse the official source or Request CAD on the equipment page.
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

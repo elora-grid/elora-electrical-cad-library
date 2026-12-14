@@ -214,6 +214,2161 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1413",
       "recordPath": "equipment/danfoss-article-130b1413.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1413.json"
+    },
+    {
+      "id": "weg-article-ssw900d0255t5e3b",
+      "name": "SSW900D0255T5E3B — WEG soft starter",
+      "manufacturer": "WEG",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/weg-article-ssw900d0255t5e3b",
+      "recordPath": "equipment/weg-article-ssw900d0255t5e3b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weg-article-ssw900d0255t5e3b.json"
+    },
+    {
+      "id": "weg-article-ssw900d0255t6e3b",
+      "name": "SSW900D0255T6E3B — WEG soft starter",
+      "manufacturer": "WEG",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/weg-article-ssw900d0255t6e3b",
+      "recordPath": "equipment/weg-article-ssw900d0255t6e3b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/weg-article-ssw900d0255t6e3b.json"
+    },
+    {
+      "id": "danfoss-article-131b0006",
+      "name": "131B0006 — VLT® AutomationDrive FC-302, 4.0 kW, IP20, A2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0006",
+      "recordPath": "equipment/danfoss-article-131b0006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0006.json"
+    },
+    {
+      "id": "danfoss-article-132b0262",
+      "name": "132B0262 — LCP Blind cover, IP20/21",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132b0262",
+      "recordPath": "equipment/danfoss-article-132b0262.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132b0262.json"
+    },
+    {
+      "id": "danfoss-article-134x3058",
+      "name": "134X3058 — VLT® Midi Drive FC- 280, 0.37 kW / 0.50 HP, Single phase 200-240 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x3058",
+      "recordPath": "equipment/danfoss-article-134x3058.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x3058.json"
+    },
+    {
+      "id": "danfoss-article-132h0135",
+      "name": "132H0135 — VLT® Refrigeration Drive FC-103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h0135",
+      "recordPath": "equipment/danfoss-article-132h0135.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h0135.json"
+    },
+    {
+      "id": "danfoss-article-132h0460",
+      "name": "132H0460 — VLT® Refrigeration Drive FC-103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h0460",
+      "recordPath": "equipment/danfoss-article-132h0460.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h0460.json"
+    },
+    {
+      "id": "danfoss-article-132h0501",
+      "name": "132H0501 — VLT® Refrigeration Drive FC-103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h0501",
+      "recordPath": "equipment/danfoss-article-132h0501.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h0501.json"
+    },
+    {
+      "id": "danfoss-article-132h0554",
+      "name": "132H0554 — VLT® Refrigeration Drive FC-103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h0554",
+      "recordPath": "equipment/danfoss-article-132h0554.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h0554.json"
+    },
+    {
+      "id": "danfoss-article-132h0717",
+      "name": "132H0717 — VLT® Refrigeration Drive FC-103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h0717",
+      "recordPath": "equipment/danfoss-article-132h0717.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h0717.json"
+    },
+    {
+      "id": "danfoss-article-132h0997",
+      "name": "132H0997 — VLT® Refrigeration Drive FC-103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h0997",
+      "recordPath": "equipment/danfoss-article-132h0997.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h0997.json"
+    },
+    {
+      "id": "danfoss-article-132h1450",
+      "name": "132H1450 — VLT® Refrigeration Drive FC-103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h1450",
+      "recordPath": "equipment/danfoss-article-132h1450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h1450.json"
+    },
+    {
+      "id": "danfoss-article-132h1520",
+      "name": "132H1520 — VLT® Refrigeration Drive FC-103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h1520",
+      "recordPath": "equipment/danfoss-article-132h1520.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h1520.json"
+    },
+    {
+      "id": "danfoss-article-132h2006",
+      "name": "132H2006 — VLT® Refrigeration Drive FC-103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h2006",
+      "recordPath": "equipment/danfoss-article-132h2006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h2006.json"
+    },
+    {
+      "id": "danfoss-article-132h2041",
+      "name": "132H2041 — VLT® Refrigeration Drive FC-103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132h2041",
+      "recordPath": "equipment/danfoss-article-132h2041.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132h2041.json"
+    },
+    {
+      "id": "danfoss-article-134h4356",
+      "name": "134H4356 — VLT® Refrigeration Drive FC-103",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134h4356",
+      "recordPath": "equipment/danfoss-article-134h4356.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134h4356.json"
+    },
+    {
+      "id": "danfoss-article-131b0001",
+      "name": "131B0001 — VLT® AutomationDrive FC-302",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b0001",
+      "recordPath": "equipment/danfoss-article-131b0001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b0001.json"
+    },
+    {
+      "id": "danfoss-article-131h3620",
+      "name": "131H3620 — VLT® AutomationDrive FC- 302, (P30K) 30 KW / 40 HP, Three phase, 380 - 500 VAC, (E20) IP20 / Chassis, B4",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131h3620",
+      "recordPath": "equipment/danfoss-article-131h3620.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131h3620.json"
+    },
+    {
+      "id": "danfoss-article-131b8382",
+      "name": "131B8382 — VLT® AutomationDrive FC- 302, (P75K) 75 KW / 100 HP, Three phase, 380 - 500 VAC, IP55 / Type12 Backplate, C2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b8382",
+      "recordPath": "equipment/danfoss-article-131b8382.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b8382.json"
+    },
+    {
+      "id": "danfoss-article-131b1523",
+      "name": "131B1523 — VLT® AutomationDrive FC- 302, (P22K) 22 KW / 30 HP, Three phase, 380 - 500 VAC, IP55 / Type 12, B2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131b1523",
+      "recordPath": "equipment/danfoss-article-131b1523.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131b1523.json"
+    },
+    {
+      "id": "danfoss-article-130b5786",
+      "name": "130B5786 — VLT(r) Resolver Input MCB 103, FCD302",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5786",
+      "recordPath": "equipment/danfoss-article-130b5786.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5786.json"
+    },
+    {
+      "id": "danfoss-article-132l1973",
+      "name": "132L1973 — VLT® Midi Drive FC- 280, 0.37 kW / 0.50 HP, Three phase 380-480 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-132l1973",
+      "recordPath": "equipment/danfoss-article-132l1973.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-132l1973.json"
+    },
+    {
+      "id": "danfoss-article-134u2978",
+      "name": "134U2978 — VLT® Midi Drive FC- 280, 0.55 kW / 0.75 HP, Three phase 380-480 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u2978",
+      "recordPath": "equipment/danfoss-article-134u2978.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u2978.json"
+    },
+    {
+      "id": "danfoss-article-134u2979",
+      "name": "134U2979 — VLT® Midi Drive FC-280",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u2979",
+      "recordPath": "equipment/danfoss-article-134u2979.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u2979.json"
+    },
+    {
+      "id": "danfoss-article-134u3007",
+      "name": "134U3007 — VLT® Midi Drive FC-280",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u3007",
+      "recordPath": "equipment/danfoss-article-134u3007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u3007.json"
+    },
+    {
+      "id": "danfoss-article-134u7713",
+      "name": "134U7713 — VLT® Midi Drive FC-280",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7713",
+      "recordPath": "equipment/danfoss-article-134u7713.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7713.json"
+    },
+    {
+      "id": "danfoss-article-134u7714",
+      "name": "134U7714 — VLT® Midi Drive FC-280",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7714",
+      "recordPath": "equipment/danfoss-article-134u7714.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7714.json"
+    },
+    {
+      "id": "danfoss-article-134u7715",
+      "name": "134U7715 — VLT® Midi Drive FC-280",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7715",
+      "recordPath": "equipment/danfoss-article-134u7715.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7715.json"
+    },
+    {
+      "id": "danfoss-article-134u7716",
+      "name": "134U7716 — VLT® Midi Drive FC-280",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7716",
+      "recordPath": "equipment/danfoss-article-134u7716.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7716.json"
+    },
+    {
+      "id": "danfoss-article-134x0710",
+      "name": "134X0710 — VLT® Midi Drive FC- 280, 0.55 kW / 0.75 HP, Three phase 380-480 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x0710",
+      "recordPath": "equipment/danfoss-article-134x0710.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x0710.json"
+    },
+    {
+      "id": "danfoss-article-134x0713",
+      "name": "134X0713 — VLT® Midi Drive FC- 280, 1.5 kW / 2.0 HP, Three phase 380-480 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x0713",
+      "recordPath": "equipment/danfoss-article-134x0713.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x0713.json"
+    },
+    {
+      "id": "danfoss-article-135n1810",
+      "name": "135N1810 — VLT® Midi Drive FC- 280, 0.75 kW / 1.0 HP, Three phase 380-480 VAC, IP20 / Chassis, K1",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135n1810",
+      "recordPath": "equipment/danfoss-article-135n1810.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135n1810.json"
+    },
+    {
+      "id": "danfoss-article-134u2983",
+      "name": "134U2983 — FC-280P3K0T4E20H1BXCXXXSXXXXAX",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u2983",
+      "recordPath": "equipment/danfoss-article-134u2983.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u2983.json"
+    },
+    {
+      "id": "danfoss-article-134u7736",
+      "name": "134U7736 — VLT® Midi Drive FC- 280, 7.5 kW / 10 HP, Three phase 380-480 VAC, IP20 / Chassis, K3",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7736",
+      "recordPath": "equipment/danfoss-article-134u7736.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7736.json"
+    },
+    {
+      "id": "danfoss-article-134u7750",
+      "name": "134U7750 — VLT® Midi Drive FC- 280, 4.0 kW / 5.0 HP, Three phase 380-480 VAC, IP20 / Chassis, K2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7750",
+      "recordPath": "equipment/danfoss-article-134u7750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7750.json"
+    },
+    {
+      "id": "danfoss-article-134u7774",
+      "name": "134U7774 — VLT® Midi Drive FC- 280, 3.0 kW / 4.0 HP, Three phase 380-480 VAC, IP20 / Chassis, K2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134u7774",
+      "recordPath": "equipment/danfoss-article-134u7774.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134u7774.json"
+    },
+    {
+      "id": "danfoss-article-134x0701",
+      "name": "134X0701 — VLT® Midi Drive FC- 280, 3.0 kW / 4.0 HP, Three phase 380-480 VAC, IP20 / Chassis, K2",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x0701",
+      "recordPath": "equipment/danfoss-article-134x0701.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x0701.json"
+    },
+    {
+      "id": "danfoss-article-134x0717",
+      "name": "134X0717 — FC-280P5K5T4E20H2BXCXXXSXXXXAN",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134x0717",
+      "recordPath": "equipment/danfoss-article-134x0717.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134x0717.json"
+    },
+    {
+      "id": "danfoss-article-136l2218",
+      "name": "136L2218 — FC-280P5K5T4E20H2BXCXXXSXXXXA8",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136l2218",
+      "recordPath": "equipment/danfoss-article-136l2218.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136l2218.json"
+    },
+    {
+      "id": "danfoss-article-136x1937",
+      "name": "136X1937 — FC-280P1K5T4E20E2BXCXXXSXXXXAN",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-136x1937",
+      "recordPath": "equipment/danfoss-article-136x1937.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-136x1937.json"
+    },
+    {
+      "id": "danfoss-article-135u3095",
+      "name": "135U3095 — Vacon 020, 6, 380 – 480 Vac",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-135u3095",
+      "recordPath": "equipment/danfoss-article-135u3095.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-135u3095.json"
+    },
+    {
+      "id": "danfoss-article-130b0183",
+      "name": "130B0183 — Adapter Plate, 395x90mm",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b0183",
+      "recordPath": "equipment/danfoss-article-130b0183.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b0183.json"
+    },
+    {
+      "id": "danfoss-article-130b0184",
+      "name": "130B0184 — Adapter Plate, 395x130mm",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b0184",
+      "recordPath": "equipment/danfoss-article-130b0184.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b0184.json"
+    },
+    {
+      "id": "danfoss-article-130b1143",
+      "name": "130B1143 — VLT® Analog I/O Option MCB 109, unctd",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1143",
+      "recordPath": "equipment/danfoss-article-130b1143.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1143.json"
+    },
+    {
+      "id": "danfoss-article-130b1218",
+      "name": "130B1218 — VLT® Ext. Cascade Contr. MCO 101, ctd",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1218",
+      "recordPath": "equipment/danfoss-article-130b1218.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1218.json"
+    },
+    {
+      "id": "danfoss-article-130b1243",
+      "name": "130B1243 — VLT® Analog I/O Option MCB 109, coated",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1243",
+      "recordPath": "equipment/danfoss-article-130b1243.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1243.json"
+    },
+    {
+      "id": "danfoss-article-130b1264",
+      "name": "130B1264 — VLT® Extended Relay Card MCB 113, ctd",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1264",
+      "recordPath": "equipment/danfoss-article-130b1264.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1264.json"
+    },
+    {
+      "id": "danfoss-article-134b0460",
+      "name": "134B0460 — LCP 103 Wireless Communication Panel",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134b0460",
+      "recordPath": "equipment/danfoss-article-134b0460.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134b0460.json"
+    },
+    {
+      "id": "danfoss-article-134b9407",
+      "name": "134B9407 — Airflow Sensor KFTF Temp & Humidity",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134b9407",
+      "recordPath": "equipment/danfoss-article-134b9407.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134b9407.json"
+    },
+    {
+      "id": "danfoss-article-134b9410",
+      "name": "134B9410 — Wall Sensor ATM2 Temperature",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134b9410",
+      "recordPath": "equipment/danfoss-article-134b9410.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134b9410.json"
+    },
+    {
+      "id": "danfoss-article-134b9411",
+      "name": "134B9411 — Wall Sensor AFTF Temp & Humidity",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134b9411",
+      "recordPath": "equipment/danfoss-article-134b9411.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134b9411.json"
+    },
+    {
+      "id": "danfoss-article-134b9413",
+      "name": "134B9413 — Airflow Sensor KLQ CO2 & Air Quality",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-134b9413",
+      "recordPath": "equipment/danfoss-article-134b9413.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-134b9413.json"
+    },
+    {
+      "id": "danfoss-article-131u7135",
+      "name": "131U7135 — VLT® Decentral Drive FCD 302",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131u7135",
+      "recordPath": "equipment/danfoss-article-131u7135.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131u7135.json"
+    },
+    {
+      "id": "danfoss-article-131u7288",
+      "name": "131U7288 — VLT® Decentral Drive FCD 302",
+      "manufacturer": "Danfoss",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-131u7288",
+      "recordPath": "equipment/danfoss-article-131u7288.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-131u7288.json"
+    },
+    {
+      "id": "legrand-article-028199",
+      "name": "028199 — Module de sortie programmable pour DMX³1600",
+      "manufacturer": "Legrand",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-028199",
+      "recordPath": "equipment/legrand-article-028199.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-028199.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930d90n4c",
+      "name": "ATV930D90N4C — variable speed drive, Altivar Process ATV900, ATV930, 90kW, 400 to 480V, without braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930d90n4c",
+      "recordPath": "equipment/schneider-electric-article-atv930d90n4c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930d90n4c.json"
+    },
+    {
+      "id": "schneider-electric-article-atv930d90n4",
+      "name": "ATV930D90N4 — Variable Speed Drive, Altivar Process ATV900, ATV930, 90kW, 400 to 480V, with braking unit, IP21",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv930d90n4",
+      "recordPath": "equipment/schneider-electric-article-atv930d90n4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv930d90n4.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7102",
+      "name": "VW3A7102 — resistance braking unit - 400 kW - 400 V - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7102",
+      "recordPath": "equipment/schneider-electric-article-vw3a7102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7102.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a7103",
+      "name": "VW3A7103 — resistance braking unit - 300 kW - 690 V - for variable speed drive",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a7103",
+      "recordPath": "equipment/schneider-electric-article-vw3a7103.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a7103.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a47801",
+      "name": "VW3A47801 — Altivar Easy 610, Altivar Process ATV600, Altivar Process ATV900, EMC plate, 0.75 kW...5.5 kW",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a47801",
+      "recordPath": "equipment/schneider-electric-article-vw3a47801.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a47801.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c20t4x1",
+      "name": "ATV680C20T4X1 — Variable speed drive, Altivar Process ATV600, Compact System ATV680, 220/180 kW, 480 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c20t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c20t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c20t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c25t4x1",
+      "name": "ATV680C25T4X1 — Variable speed drive, Altivar Process ATV600, Compact System ATV680, 280/220 kW, 480 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c25t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c25t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c25t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c31t4x1",
+      "name": "ATV680C31T4X1 — Variable speed drive, Altivar Process ATV600, Compact System ATV680, 355/280 kW, 480 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c31t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c31t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c31t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c35t4x1",
+      "name": "ATV680C35T4X1 — Variable speed drive, Altivar Process ATV600, ATV680 Low Harmonic System, 400/315kW, 480V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c35t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c35t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c35t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c40t4x1",
+      "name": "ATV680C40T4X1 — Variable speed drive, Altivar Process ATV600, ATV680 Low Harmonic System, 450/355kW, 480V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c40t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c40t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c40t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c45t4x1",
+      "name": "ATV680C45T4X1 — Variable speed drive, Altivar Process ATV600, Compact System ATV680, 500/400 kW, 480 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c45t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c45t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c45t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c50t4x1",
+      "name": "ATV680C50T4X1 — Variable speed drive, Altivar Process ATV600, Compact System ATV680, 560/450 kW, 480 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c50t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c50t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c50t4x1.json"
+    },
+    {
+      "id": "schneider-electric-article-atv680c56t4x1",
+      "name": "ATV680C56T4X1 — Variable speed drive, Altivar Process ATV600, Compact System ATV680, 630/500 kW, 480 V, IP23",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-atv680c56t4x1",
+      "recordPath": "equipment/schneider-electric-article-atv680c56t4x1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-atv680c56t4x1.json"
+    },
+    {
+      "id": "bender-article-b95012057",
+      "name": "B95012057 — IOM441-S",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b95012057",
+      "recordPath": "equipment/bender-article-b95012057.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b95012057.json"
+    },
+    {
+      "id": "bender-article-b95012057w",
+      "name": "B95012057W — IOM441W-S",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b95012057w",
+      "recordPath": "equipment/bender-article-b95012057w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b95012057w.json"
+    },
+    {
+      "id": "bender-article-b986841",
+      "name": "B986841 — 9620-1421",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b986841",
+      "recordPath": "equipment/bender-article-b986841.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b986841.json"
+    },
+    {
+      "id": "circutor-article-m56e01",
+      "name": "M56E01. — M-CVM-AB-8I-8OTR",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56e01",
+      "recordPath": "equipment/circutor-article-m56e01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56e01.json"
+    },
+    {
+      "id": "circutor-article-m56e02",
+      "name": "M56E02. — M-CVM-AB-8I-8OR",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56e02",
+      "recordPath": "equipment/circutor-article-m56e02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56e02.json"
+    },
+    {
+      "id": "circutor-article-m56e03",
+      "name": "M56E03. — M-CVM-AB-4AI-8AO",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56e03",
+      "recordPath": "equipment/circutor-article-m56e03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56e03.json"
+    },
+    {
+      "id": "circutor-article-r4z111",
+      "name": "R4Z111 — CPCb-230/400",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4z111",
+      "recordPath": "equipment/circutor-article-r4z111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4z111.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820-15k-580",
+      "name": "FREQROL FR-D820-15K-580",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820-15k-580",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820-15k-580.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820-15k-580.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820-2-2k-100",
+      "name": "FREQROL FR-D820-2.2K-100",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820-2-2k-100",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820-2-2k-100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820-2-2k-100.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820-3-7k-165",
+      "name": "FREQROL FR-D820-3.7K-165",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820-3-7k-165",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820-3-7k-165.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820-3-7k-165.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820-5-5k-238",
+      "name": "FREQROL FR-D820-5.5K-238",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820-5-5k-238",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820-5-5k-238.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820-5-5k-238.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820-7-5k-318",
+      "name": "FREQROL FR-D820-7.5K-318",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820-7-5k-318",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820-7-5k-318.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820-7-5k-318.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820s-0-1k-008",
+      "name": "FREQROL FR-D820S-0.1K-008",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820s-0-1k-008",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820s-0-1k-008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820s-0-1k-008.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d820s-0-2k-014",
+      "name": "FREQROL FR-D820S-0.2K-014",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d820s-0-2k-014",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d820s-0-2k-014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d820s-0-2k-014.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d840-15k-295",
+      "name": "FR-D840-15K-295 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d840-15k-295",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d840-15k-295.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d840-15k-295.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d840-2-2k-050",
+      "name": "FR-D840-2.2K-050 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d840-2-2k-050",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d840-2-2k-050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d840-2-2k-050.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d840-3-7k-081",
+      "name": "FR-D840-3.7K-081 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d840-3-7k-081",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d840-3-7k-081.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d840-3-7k-081.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d840-5-5k-120",
+      "name": "FR-D840-5.5K-120 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d840-5-5k-120",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d840-5-5k-120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d840-5-5k-120.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-d840-7-5k-163",
+      "name": "FR-D840-7.5K-163 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-d840-7-5k-163",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-d840-7-5k-163.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-d840-7-5k-163.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-37k-1",
+      "name": "FR-A820-37K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-37k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-37k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-37k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-45k-1",
+      "name": "FR-A820-45K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-45k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-45k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-45k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-55k-1",
+      "name": "FR-A820-55K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-55k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-55k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-55k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-75k-1",
+      "name": "FR-A820-75K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-75k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-75k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-75k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a820-90k-1",
+      "name": "FR-A820-90K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a820-90k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a820-90k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a820-90k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-0-4k-1",
+      "name": "FR-A840-0.4K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-0-4k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-0-4k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-0-4k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-0-75k-1",
+      "name": "FR-A840-0.75K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-0-75k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-0-75k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-0-75k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-1-5k-1",
+      "name": "FR-A840-1.5K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-1-5k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-1-5k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-1-5k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-110k-1",
+      "name": "FREQROL FR-A840-110K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-110k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-110k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-110k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-11k-1",
+      "name": "FREQROL FR-A840-11K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-11k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-11k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-11k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-132k-1",
+      "name": "FREQROL FR-A840-132K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-132k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-132k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-132k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-15k-1",
+      "name": "FREQROL FR-A840-15K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-15k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-15k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-15k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-160k-1",
+      "name": "FREQROL FR-A840-160K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-160k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-160k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-160k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-18-5k-1",
+      "name": "FREQROL FR-A840-18.5K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-18-5k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-18-5k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-18-5k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-185k-1",
+      "name": "FREQROL FR-A840-185K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-185k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-185k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-185k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-2-2k-1",
+      "name": "FREQROL FR-A840-2.2K-1",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-2-2k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-2-2k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-2-2k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-220k-1",
+      "name": "FR-A840-220K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-220k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-220k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-220k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-22k-1",
+      "name": "FR-A840-22K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-22k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-22k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-22k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-250k-1",
+      "name": "FR-A840-250K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-250k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-250k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-250k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-280k-1",
+      "name": "FR-A840-280K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-280k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-280k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-280k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-3-7k-1",
+      "name": "FR-A840-3.7K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-3-7k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-3-7k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-3-7k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-30k-1",
+      "name": "FR-A840-30K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-30k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-30k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-30k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-37k-1",
+      "name": "FR-A840-37K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-37k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-37k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-37k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-fr-a840-45k-1",
+      "name": "FR-A840-45K-1 — Mitsubishi Electric variable frequency drive",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-fr-a840-45k-1",
+      "recordPath": "equipment/mitsubishi-electric-article-fr-a840-45k-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-fr-a840-45k-1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-10a1",
+      "name": "MR-J4-10A1 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-10a1",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-10a1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-10a1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-10a1-rj",
+      "name": "MR-J4-10A1-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-10a1-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-10a1-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-10a1-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-10b1",
+      "name": "MR-J4-10B1 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-10b1",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-10b1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-10b1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-10b1-rj",
+      "name": "MR-J4-10B1-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-10b1-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-10b1-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-10b1-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-10gf-rj",
+      "name": "MR-J4-10GF-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-10gf-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-10gf-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-10gf-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-11kgf-rj",
+      "name": "MR-J4-11KGF-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-11kgf-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-11kgf-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-11kgf-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-11kgf4-rj",
+      "name": "MR-J4-11KGF4-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-11kgf4-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-11kgf4-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-11kgf4-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-15kgf-rj",
+      "name": "MR-J4-15KGF-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-15kgf-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-15kgf-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-15kgf-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-15kgf4-rj",
+      "name": "MR-J4-15KGF4-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-15kgf4-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-15kgf4-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-15kgf4-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-20a1-rj",
+      "name": "MR-J4-20A1-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-20a1-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-20a1-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-20a1-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-20b1",
+      "name": "MR-J4-20B1 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-20b1",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-20b1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-20b1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-20b1-rj",
+      "name": "MR-J4-20B1-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-20b1-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-20b1-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-20b1-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-20gf1",
+      "name": "MR-J4-20GF1 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-20gf1",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-20gf1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-20gf1.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-22kgf",
+      "name": "MR-J4-22KGF — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-22kgf",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-22kgf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-22kgf.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-22kgf4-rj",
+      "name": "MR-J4-22KGF4-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-22kgf4-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-22kgf4-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-22kgf4-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-350b-rj010",
+      "name": "MR-J4-350B-RJ010 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-350b-rj010",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-350b-rj010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-350b-rj010.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-350gf",
+      "name": "MR-J4-350GF — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-350gf",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-350gf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-350gf.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-350gf-rj",
+      "name": "MR-J4-350GF-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-350gf-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-350gf-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-350gf-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-350gf4",
+      "name": "MR-J4-350GF4 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-350gf4",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-350gf4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-350gf4.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-350gf4-rj",
+      "name": "MR-J4-350GF4-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-350gf4-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-350gf4-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-350gf4-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-40b1-rj",
+      "name": "MR-J4-40B1-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-40b1-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-40b1-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-40b1-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-500b-rj010",
+      "name": "MR-J4-500B-RJ010 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-500b-rj010",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-500b-rj010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-500b-rj010.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-60b4-rj010",
+      "name": "MR-J4-60B4-RJ010 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-60b4-rj010",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-60b4-rj010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-60b4-rj010.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-60gf",
+      "name": "MR-J4-60GF — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-60gf",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-60gf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-60gf.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-60gf-rj",
+      "name": "MR-J4-60GF-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-60gf-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-60gf-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-60gf-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-60gf4-rj",
+      "name": "MR-J4-60GF4-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-60gf4-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-60gf4-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-60gf4-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-700b-rj010",
+      "name": "MR-J4-700B-RJ010 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-700b-rj010",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-700b-rj010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-700b-rj010.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-700gf",
+      "name": "MR-J4-700GF — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-700gf",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-700gf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-700gf.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-700gf-rj",
+      "name": "MR-J4-700GF-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-700gf-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-700gf-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-700gf-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-700gf4",
+      "name": "MR-J4-700GF4 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-700gf4",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-700gf4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-700gf4.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-700gf4-rj",
+      "name": "MR-J4-700GF4-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-700gf4-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-700gf4-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-700gf4-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-70b-rj010",
+      "name": "MR-J4-70B-RJ010 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-70b-rj010",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-70b-rj010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-70b-rj010.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-70gf-rj",
+      "name": "MR-J4-70GF-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-70gf-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-70gf-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-70gf-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-100g",
+      "name": "MR-J5-100G — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-100g",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-100g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-100g.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-100g-hs",
+      "name": "MR-J5-100G-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-100g-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-100g-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-100g-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-100g-rj",
+      "name": "MR-J5-100G-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-100g-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-100g-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-100g-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-100g4",
+      "name": "MR-J5-100G4 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-100g4",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-100g4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-100g4.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-100g4-hs",
+      "name": "MR-J5-100G4-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-100g4-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-100g4-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-100g4-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-100g4-rj",
+      "name": "MR-J5-100G4-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-100g4-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-100g4-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-100g4-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-10a",
+      "name": "MR-J5-10A — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-10a",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-10a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-10a.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-10a-rj",
+      "name": "MR-J5-10A-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-10a-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-10a-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-10a-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-10b",
+      "name": "MR-J5-10B — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-10b",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-10b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-10b.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-10b-ll",
+      "name": "MR-J5-10B-LL — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-10b-ll",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-10b-ll.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-10b-ll.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-10b-rj",
+      "name": "MR-J5-10B-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-10b-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-10b-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-10b-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-10g",
+      "name": "MR-J5-10G — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-10g",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-10g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-10g.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-10g-hs",
+      "name": "MR-J5-10G-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-10g-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-10g-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-10g-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-10g-rj",
+      "name": "MR-J5-10G-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-10g-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-10g-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-10g-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-12kg",
+      "name": "MR-J5-12KG — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-12kg",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-12kg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-12kg.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-12kg-hs",
+      "name": "MR-J5-12KG-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-12kg-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-12kg-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-12kg-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-12kg4",
+      "name": "MR-J5-12KG4 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-12kg4",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-12kg4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-12kg4.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-12kg4-hs",
+      "name": "MR-J5-12KG4-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-12kg4-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-12kg4-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-12kg4-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-17kg",
+      "name": "MR-J5-17KG — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-17kg",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-17kg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-17kg.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-17kg-hs",
+      "name": "MR-J5-17KG-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-17kg-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-17kg-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-17kg-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-17kg4",
+      "name": "MR-J5-17KG4 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-17kg4",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-17kg4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-17kg4.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-17kg4-hs",
+      "name": "MR-J5-17KG4-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-17kg4-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-17kg4-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-17kg4-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-200g",
+      "name": "MR-J5-200G — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-200g",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-200g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-200g.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-200g-hs",
+      "name": "MR-J5-200G-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-200g-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-200g-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-200g-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-200g-rj",
+      "name": "MR-J5-200G-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-200g-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-200g-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-200g-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-200g4",
+      "name": "MR-J5-200G4 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-200g4",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-200g4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-200g4.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-200g4-rj",
+      "name": "MR-J5-200G4-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-200g4-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-200g4-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-200g4-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-20g-hs",
+      "name": "MR-J5-20G-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-20g-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-20g-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-20g-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-20g-rj",
+      "name": "MR-J5-20G-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-20g-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-20g-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-20g-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-25kg",
+      "name": "MR-J5-25KG — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-25kg",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-25kg.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-25kg.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-25kg-hs",
+      "name": "MR-J5-25KG-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-25kg-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-25kg-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-25kg-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-25kg4",
+      "name": "MR-J5-25KG4 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-25kg4",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-25kg4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-25kg4.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-350g",
+      "name": "MR-J5-350G — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-350g",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-350g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-350g.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-350g-rj",
+      "name": "MR-J5-350G-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-350g-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-350g-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-350g-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-350g4",
+      "name": "MR-J5-350G4 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-350g4",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-350g4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-350g4.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-350g4-hs",
+      "name": "MR-J5-350G4-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-350g4-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-350g4-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-350g4-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-350g4-rj",
+      "name": "MR-J5-350G4-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-350g4-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-350g4-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-350g4-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-40b",
+      "name": "MR-J5-40B — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-40b",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-40b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-40b.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-40b-rj",
+      "name": "MR-J5-40B-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-40b-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-40b-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-40b-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-40g",
+      "name": "MR-J5-40G — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-40g",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-40g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-40g.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-40g-hs",
+      "name": "MR-J5-40G-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-40g-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-40g-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-40g-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-40g-rj",
+      "name": "MR-J5-40G-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-40g-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-40g-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-40g-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-20b",
+      "name": "MR-J5-20B — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-20b",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-20b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-20b.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-500g-hs",
+      "name": "MR-J5-500G-HS — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-500g-hs",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-500g-hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-500g-hs.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-500g-rj",
+      "name": "MR-J5-500G-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-500g-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-500g-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-500g-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-500g4",
+      "name": "MR-J5-500G4 — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-500g4",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-500g4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-500g4.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-20a-rj",
+      "name": "MR-J5-20A-RJ — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-20a-rj",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-20a-rj.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-20a-rj.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-20g",
+      "name": "MR-J5-20G — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-20g",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-20g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-20g.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j5-500g",
+      "name": "MR-J5-500G — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "DXF",
+        "PDF",
+        "STEP"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j5-500g",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j5-500g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j5-500g.json"
+    },
+    {
+      "id": "schneider-electric-article-vw3a3423",
+      "name": "VW3A3423 — Resolver encoder interface module",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-vw3a3423",
+      "recordPath": "equipment/schneider-electric-article-vw3a3423.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-vw3a3423.json"
+    },
+    {
+      "id": "mitsubishi-electric-article-mr-j4-70gf",
+      "name": "MR-J4-70GF — Mitsubishi Electric servo amplifier",
+      "manufacturer": "Mitsubishi Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/mitsubishi-electric-article-mr-j4-70gf",
+      "recordPath": "equipment/mitsubishi-electric-article-mr-j4-70gf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/mitsubishi-electric-article-mr-j4-70gf.json"
     }
   ]
 }

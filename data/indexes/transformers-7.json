@@ -1369,6 +1369,545 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-tri2500245298ip210",
       "recordPath": "equipment/schneider-electric-article-tri2500245298ip210.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-tri2500245298ip210.json"
+    },
+    {
+      "id": "bender-article-b78080201",
+      "name": "B78080201 — WF170-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78080201",
+      "recordPath": "equipment/bender-article-b78080201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78080201.json"
+    },
+    {
+      "id": "bender-article-b78080202",
+      "name": "B78080202 — WF170-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78080202",
+      "recordPath": "equipment/bender-article-b78080202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78080202.json"
+    },
+    {
+      "id": "bender-article-b78080203",
+      "name": "B78080203 — WF250-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78080203",
+      "recordPath": "equipment/bender-article-b78080203.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78080203.json"
+    },
+    {
+      "id": "bender-article-b78080204",
+      "name": "B78080204 — WF250-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78080204",
+      "recordPath": "equipment/bender-article-b78080204.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78080204.json"
+    },
+    {
+      "id": "bender-article-b78080205",
+      "name": "B78080205 — WF500-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78080205",
+      "recordPath": "equipment/bender-article-b78080205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78080205.json"
+    },
+    {
+      "id": "bender-article-b78080206",
+      "name": "B78080206 — WF500-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78080206",
+      "recordPath": "equipment/bender-article-b78080206.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78080206.json"
+    },
+    {
+      "id": "bender-article-b78080207",
+      "name": "B78080207 — WF800-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78080207",
+      "recordPath": "equipment/bender-article-b78080207.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78080207.json"
+    },
+    {
+      "id": "bender-article-b78080208",
+      "name": "B78080208 — WF800-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78080208",
+      "recordPath": "equipment/bender-article-b78080208.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78080208.json"
+    },
+    {
+      "id": "bender-article-b78080209",
+      "name": "B78080209 — WF1200-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78080209",
+      "recordPath": "equipment/bender-article-b78080209.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78080209.json"
+    },
+    {
+      "id": "bender-article-b78080210",
+      "name": "B78080210 — WF1200-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78080210",
+      "recordPath": "equipment/bender-article-b78080210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78080210.json"
+    },
+    {
+      "id": "bender-article-b78120010",
+      "name": "B78120010 — CTUB101-CTBC20",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120010",
+      "recordPath": "equipment/bender-article-b78120010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120010.json"
+    },
+    {
+      "id": "bender-article-b78120011",
+      "name": "B78120011 — CTUB102-CTBC20",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120011",
+      "recordPath": "equipment/bender-article-b78120011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120011.json"
+    },
+    {
+      "id": "bender-article-b78120012",
+      "name": "B78120012 — CTUB101-CTBC35",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120012",
+      "recordPath": "equipment/bender-article-b78120012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120012.json"
+    },
+    {
+      "id": "bender-article-b78120021",
+      "name": "B78120021 — CTUB102-CTBC20P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120021",
+      "recordPath": "equipment/bender-article-b78120021.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120021.json"
+    },
+    {
+      "id": "bender-article-b78120022",
+      "name": "B78120022 — CTUB101-CTBC35P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120022",
+      "recordPath": "equipment/bender-article-b78120022.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120022.json"
+    },
+    {
+      "id": "bender-article-b78120023",
+      "name": "B78120023 — CTUB102-CTBC35P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120023",
+      "recordPath": "equipment/bender-article-b78120023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120023.json"
+    },
+    {
+      "id": "bender-article-b78120024",
+      "name": "B78120024 — CTUB101-CTBC60P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120024",
+      "recordPath": "equipment/bender-article-b78120024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120024.json"
+    },
+    {
+      "id": "bender-article-b78120025",
+      "name": "B78120025 — CTUB102-CTBC60P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120025",
+      "recordPath": "equipment/bender-article-b78120025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120025.json"
+    },
+    {
+      "id": "bender-article-b78120026",
+      "name": "B78120026 — CTUB101-CTBC120P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120026",
+      "recordPath": "equipment/bender-article-b78120026.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120026.json"
+    },
+    {
+      "id": "bender-article-b78120027",
+      "name": "B78120027 — CTUB102-CTBC120P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120027",
+      "recordPath": "equipment/bender-article-b78120027.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120027.json"
+    },
+    {
+      "id": "bender-article-b78120028",
+      "name": "B78120028 — CTUB101-CTBC210P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120028",
+      "recordPath": "equipment/bender-article-b78120028.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120028.json"
+    },
+    {
+      "id": "bender-article-b78120029",
+      "name": "B78120029 — CTUB102-CTBC210P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120029",
+      "recordPath": "equipment/bender-article-b78120029.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120029.json"
+    },
+    {
+      "id": "bender-article-b911738",
+      "name": "B911738 — WR70x175S",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b911738",
+      "recordPath": "equipment/bender-article-b911738.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b911738.json"
+    },
+    {
+      "id": "bender-article-b911739",
+      "name": "B911739 — WR115x305S",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b911739",
+      "recordPath": "equipment/bender-article-b911739.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b911739.json"
+    },
+    {
+      "id": "bender-article-b911740",
+      "name": "B911740 — WR150x350S",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b911740",
+      "recordPath": "equipment/bender-article-b911740.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b911740.json"
+    },
+    {
+      "id": "bender-article-b911763",
+      "name": "B911763 — WR200x500S",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b911763",
+      "recordPath": "equipment/bender-article-b911763.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b911763.json"
+    },
+    {
+      "id": "bender-article-b911790",
+      "name": "B911790 — WR70x175SP",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b911790",
+      "recordPath": "equipment/bender-article-b911790.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b911790.json"
+    },
+    {
+      "id": "bender-article-b911791",
+      "name": "B911791 — WR115x305SP",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b911791",
+      "recordPath": "equipment/bender-article-b911791.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b911791.json"
+    },
+    {
+      "id": "bender-article-b911792",
+      "name": "B911792 — WR150x350SP",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b911792",
+      "recordPath": "equipment/bender-article-b911792.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b911792.json"
+    },
+    {
+      "id": "bender-article-b911793",
+      "name": "B911793 — WR200x500SP",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b911793",
+      "recordPath": "equipment/bender-article-b911793.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b911793.json"
+    },
+    {
+      "id": "bender-article-b98080601",
+      "name": "B98080601 — WS20x30",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98080601",
+      "recordPath": "equipment/bender-article-b98080601.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98080601.json"
+    },
+    {
+      "id": "bender-article-b98080603",
+      "name": "B98080603 — WS50x80",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98080603",
+      "recordPath": "equipment/bender-article-b98080603.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98080603.json"
+    },
+    {
+      "id": "bender-article-b98080606",
+      "name": "B98080606 — WS80x120",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98080606",
+      "recordPath": "equipment/bender-article-b98080606.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98080606.json"
+    },
+    {
+      "id": "bender-article-b98110005",
+      "name": "B98110005 — LINETRAXX CTAC20",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98110005",
+      "recordPath": "equipment/bender-article-b98110005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98110005.json"
+    },
+    {
+      "id": "bender-article-b98110007",
+      "name": "B98110007 — CTAC35",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98110007",
+      "recordPath": "equipment/bender-article-b98110007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98110007.json"
+    },
+    {
+      "id": "bender-article-b98110017",
+      "name": "B98110017 — CTAC60",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98110017",
+      "recordPath": "equipment/bender-article-b98110017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98110017.json"
+    },
+    {
+      "id": "bender-article-b98110019",
+      "name": "B98110019 — CTAC120",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98110019",
+      "recordPath": "equipment/bender-article-b98110019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98110019.json"
+    },
+    {
+      "id": "bender-article-b98110020",
+      "name": "B98110020 — CTAC210",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98110020",
+      "recordPath": "equipment/bender-article-b98110020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98110020.json"
+    },
+    {
+      "id": "bender-article-b98120001",
+      "name": "B98120001 — CTBC20",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98120001",
+      "recordPath": "equipment/bender-article-b98120001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98120001.json"
+    },
+    {
+      "id": "bender-article-b98120002",
+      "name": "B98120002 — CTBC20P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98120002",
+      "recordPath": "equipment/bender-article-b98120002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98120002.json"
+    },
+    {
+      "id": "bender-article-b98120003",
+      "name": "B98120003 — CTBC35",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98120003",
+      "recordPath": "equipment/bender-article-b98120003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98120003.json"
+    },
+    {
+      "id": "bender-article-b98120004",
+      "name": "B98120004 — CTBC35P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98120004",
+      "recordPath": "equipment/bender-article-b98120004.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98120004.json"
+    },
+    {
+      "id": "bender-article-b98120005",
+      "name": "B98120005 — CTBC60",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98120005",
+      "recordPath": "equipment/bender-article-b98120005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98120005.json"
+    },
+    {
+      "id": "bender-article-b98120006",
+      "name": "B98120006 — CTBC60P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98120006",
+      "recordPath": "equipment/bender-article-b98120006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98120006.json"
+    },
+    {
+      "id": "bender-article-b98120007",
+      "name": "B98120007 — CTBC120",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98120007",
+      "recordPath": "equipment/bender-article-b98120007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98120007.json"
+    },
+    {
+      "id": "bender-article-b98120008",
+      "name": "B98120008 — CTBC210",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98120008",
+      "recordPath": "equipment/bender-article-b98120008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98120008.json"
+    },
+    {
+      "id": "bender-article-b98120020",
+      "name": "B98120020 — CTBC120P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98120020",
+      "recordPath": "equipment/bender-article-b98120020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98120020.json"
+    },
+    {
+      "id": "bender-article-b98120021",
+      "name": "B98120021 — CTBC210P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98120021",
+      "recordPath": "equipment/bender-article-b98120021.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98120021.json"
+    },
+    {
+      "id": "bender-article-b98120060",
+      "name": "B98120060 — LINETRAXX CTBS25",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98120060",
+      "recordPath": "equipment/bender-article-b98120060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98120060.json"
     }
   ]
 }

@@ -1,0 +1,87 @@
+# Schneider Electric — ATS22D62Q — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 440V, 15 to 30kW
+
+Schneider Electric ATS22D62Q — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 440V, 15 to 30kW. Manufacturer datasheet and equipment manual for soft starter selection and layout, identified by part number ATS22D62Q.
+
+[Equipment page and downloads](https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-ats22d62q) · [Live Markdown](https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22d62q.md) · [Live JSON](https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-ats22d62q.json) · [Official manufacturer source](https://www.se.com/us/en/product/ATS22D62Q/soft-starter-for-asynchronous-motor-altistart-22-control-230v-230-to-440v-15-to-30kw/)
+
+- Category: Motors & drives
+- Entry type: product
+- Part number: ATS22D62Q
+- Formats: PDF
+- Discovery markets: Global
+- Access: direct
+- Checked: 2026-12-14
+
+Datasheets and manuals are in the equipment documents sections.
+Confirm regional configuration, ratings and approvals with the manufacturer.
+Check the exact manufacturer part number and selected configuration against the original file before use.
+
+## Equipment and file summary
+
+- Equipment / resource: ATS22D62Q — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 440V, 15 to 30kW
+- Manufacturer: Schneider Electric
+- Resource type: Product
+- Part number: ATS22D62Q
+- Manufacturer reference: ATS22D62Q
+- Control voltage: 230 V
+- Voltage: 230 to 440 V
+- Power: 15 to 30 kW
+- Available files: PDF
+- Listed file formats: PDF
+- Listed files: 0
+- Available previews: Manufacturer source / drawing request
+- Recorded revisions: Confirm the revision with the manufacturer
+- Source checked: 2026-12-14
+- Download access: Website downloads require email registration once. API trial: 10 files / 512 MiB daily; registered free: up to 60 individual files/formats per 24 hours from first admission, subject to 1 GiB/UTC day and shared 10 GiB/day or lower delivery safeguards; verified existing paid plan: 10,000 files/month. Exclusive Elora conversions require a free Equipment Library account; conversions without an access review are not released. Manufacturer requirements may apply.
+
+## Source-linked technical facts
+
+- Manufacturer reference: ATS22D62Q ([source](https://www.se.com/us/en/product/ATS22D62Q/soft-starter-for-asynchronous-motor-altistart-22-control-230v-230-to-440v-15-to-30kw/))
+- Control voltage: 230 V ([source](https://www.se.com/us/en/product/ATS22D62Q/soft-starter-for-asynchronous-motor-altistart-22-control-230v-230-to-440v-15-to-30kw/))
+- Voltage: 230 to 440 V ([source](https://www.se.com/us/en/product/ATS22D62Q/soft-starter-for-asynchronous-motor-altistart-22-control-230v-230-to-440v-15-to-30kw/))
+- Power: 15 to 30 kW ([source](https://www.se.com/us/en/product/ATS22D62Q/soft-starter-for-asynchronous-motor-altistart-22-control-230v-230-to-440v-15-to-30kw/))
+- Available files: PDF ([source](https://www.se.com/us/en/product/ATS22D62Q/soft-starter-for-asynchronous-motor-altistart-22-control-230v-230-to-440v-15-to-30kw/))
+
+## What the equipment does
+
+A soft starter controls the electrical supply during motor starting to reduce the abrupt change associated with a direct start. It does not provide the same continuous speed control as a variable-speed drive.
+
+Schneider Electric ATS22D62Q — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 440V, 15 to 30kW. Manufacturer datasheet and equipment manual for soft starter selection and layout, identified by part number ATS22D62Q.
+
+- **CAD**: Computer-aided design files used to prepare drawings and models.
+- **Revision**: The recorded version of a drawing or model.
+
+- Match Schneider Electric ATS22D62Q and the exact source filename shown above.
+- The source was checked on 2026-12-14. Use Documentation & sources to check for a newer issue.
+
+### Which original files are supplied for ATS22D62Q — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 440V, 15 to 30kW?
+
+0 inspected originals for Schneider Electric ATS22D62Q — soft starter for asynchronous motor, Altistart 22, control 230V, 230 to 440V, 15 to 30kW: .
+
+### Where did these Schneider Electric files come from?
+
+Schneider Electric supplied the original files through https://www.se.com/us/en/product/ATS22D62Q/soft-starter-for-asynchronous-motor-altistart-22-control-230v-230-to-440v-15-to-30kw/. The source reference, revision, original bytes and checksum are retained with each download.
+
+- [Schneider Electric official source](https://www.se.com/us/en/product/ATS22D62Q/soft-starter-for-asynchronous-motor-altistart-22-control-230v-230-to-440v-15-to-30kw/)
+
+## Choosing a file
+
+## Equipment references and drawing guides
+
+- [Motor control centre lineup](https://eloragrid.ai/objects/ga-motor-control-centre-lineup)
+- [Withdrawable motor feeder unit](https://eloragrid.ai/objects/ga-withdrawable-motor-feeder-unit)
+- [Electrical drawing guides](https://eloragrid.ai/tools/electrical-library/guides)
+
+Related GA references provide equipment context; a related category does not establish an exact product match.
+
+## Current artifact access
+
+[Check current API access and prepared downloads](https://eloragrid.ai/api/cad/v1/items/schneider-electric-article-ats22d62q)
+
+Website downloads require email registration. Standard API/MCP files have a limited anonymous trial; read live capabilities for current allowances and agent-key registration. Exclusive conversions require a verified account and separately scoped consent. Review-required files are not ready downloads.
+
+## Files
+
+No individual file listed. Browse the official source or Request CAD on the equipment page.
+
+Global tags describe discovery, not certification. Confirm exact configuration, revision and dimensional units. Unknown redistribution rights remain unknown. The catalogue licence does not license manufacturer CAD.

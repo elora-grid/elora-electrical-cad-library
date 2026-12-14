@@ -552,6 +552,2228 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b5480",
       "recordPath": "equipment/danfoss-article-130b5480.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b5480.json"
+    },
+    {
+      "id": "circutor-article-p7330g",
+      "name": "P7330G — LRBZ 04-115",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p7330g",
+      "recordPath": "equipment/circutor-article-p7330g.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p7330g.json"
+    },
+    {
+      "id": "circutor-article-p7330j",
+      "name": "P7330J — LRBZ 04-185",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p7330j",
+      "recordPath": "equipment/circutor-article-p7330j.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p7330j.json"
+    },
+    {
+      "id": "circutor-article-p7330m",
+      "name": "P7330M — LRBZ 04-300",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p7330m",
+      "recordPath": "equipment/circutor-article-p7330m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p7330m.json"
+    },
+    {
+      "id": "circutor-article-r7mm0f",
+      "name": "R7MM0F — AFQm-3WF-030M-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r7mm0f",
+      "recordPath": "equipment/circutor-article-r7mm0f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r7mm0f.json"
+    },
+    {
+      "id": "circutor-article-r7mmaf",
+      "name": "R7MMAF — AFQm-3WF-075M-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r7mmaf",
+      "recordPath": "equipment/circutor-article-r7mmaf.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r7mmaf.json"
+    },
+    {
+      "id": "circutor-article-r7ms0f",
+      "name": "R7MS0F — AFQs-3WF-030M",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r7ms0f",
+      "recordPath": "equipment/circutor-article-r7ms0f.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r7ms0f.json"
+    },
+    {
+      "id": "circutor-article-m56311",
+      "name": "M56311 — CVM-A1500-ITF-485-ICT2",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56311",
+      "recordPath": "equipment/circutor-article-m56311.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56311.json"
+    },
+    {
+      "id": "circutor-article-m563110000a00",
+      "name": "M563110000A00 — CVM-A1500A-ITF-485-ICT2",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m563110000a00",
+      "recordPath": "equipment/circutor-article-m563110000a00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m563110000a00.json"
+    },
+    {
+      "id": "circutor-article-m563510000a00",
+      "name": "M563510000A00 — CVM-A1500A-FLEX-485-ICT2",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m563510000a00",
+      "recordPath": "equipment/circutor-article-m563510000a00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m563510000a00.json"
+    },
+    {
+      "id": "circutor-article-m57110",
+      "name": "M57110 — CVM-A1610-ITF",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m57110",
+      "recordPath": "equipment/circutor-article-m57110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m57110.json"
+    },
+    {
+      "id": "circutor-article-m57111",
+      "name": "M57111 — CVM-A1611-ITF",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m57111",
+      "recordPath": "equipment/circutor-article-m57111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m57111.json"
+    },
+    {
+      "id": "circutor-article-m57112",
+      "name": "M57112 — CVM-A1612-ITF",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m57112",
+      "recordPath": "equipment/circutor-article-m57112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m57112.json"
+    },
+    {
+      "id": "circutor-article-q22010",
+      "name": "Q22010 — QNA 600",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-q22010",
+      "recordPath": "equipment/circutor-article-q22010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-q22010.json"
+    },
+    {
+      "id": "circutor-article-m52706",
+      "name": "M52706 — CVM-C4-ITF-485-ICT2",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m52706",
+      "recordPath": "equipment/circutor-article-m52706.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m52706.json"
+    },
+    {
+      "id": "circutor-article-m55132",
+      "name": "M55132 — CVM-D421-SCV",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m55132",
+      "recordPath": "equipment/circutor-article-m55132.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m55132.json"
+    },
+    {
+      "id": "circutor-article-m55134",
+      "name": "M55134 — CVM-D441-SCV",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m55134",
+      "recordPath": "equipment/circutor-article-m55134.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m55134.json"
+    },
+    {
+      "id": "circutor-article-m55136",
+      "name": "M55136 — kit CVM-D421+2xSCV1",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m55136",
+      "recordPath": "equipment/circutor-article-m55136.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m55136.json"
+    },
+    {
+      "id": "circutor-article-m55138",
+      "name": "M55138 — kit CVM-D441+4xSCV1",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m55138",
+      "recordPath": "equipment/circutor-article-m55138.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m55138.json"
+    },
+    {
+      "id": "circutor-article-m551a2",
+      "name": "M551A2 — CVM-D420-MC",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m551a2",
+      "recordPath": "equipment/circutor-article-m551a2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m551a2.json"
+    },
+    {
+      "id": "circutor-article-m551a4",
+      "name": "M551A4 — CVM-D440-MC",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m551a4",
+      "recordPath": "equipment/circutor-article-m551a4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m551a4.json"
+    },
+    {
+      "id": "circutor-article-m56011",
+      "name": "M56011. — CVM-B100-ITF-485-ICT2",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56011",
+      "recordPath": "equipment/circutor-article-m56011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56011.json"
+    },
+    {
+      "id": "circutor-article-m56111",
+      "name": "M56111. — CVM-B150-ITF-485-ICT2",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56111",
+      "recordPath": "equipment/circutor-article-m56111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56111.json"
+    },
+    {
+      "id": "circutor-article-m56414",
+      "name": "M56414 — CVM-E3-MINI-ITF-485-IC",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56414",
+      "recordPath": "equipment/circutor-article-m56414.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56414.json"
+    },
+    {
+      "id": "circutor-article-m56424",
+      "name": "M56424 — CVM-E3-MINI-MC-485-IC",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56424",
+      "recordPath": "equipment/circutor-article-m56424.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56424.json"
+    },
+    {
+      "id": "circutor-article-m56454",
+      "name": "M56454 — CVM-E3-MINI-FLEX-485-IC",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56454",
+      "recordPath": "equipment/circutor-article-m56454.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56454.json"
+    },
+    {
+      "id": "circutor-article-m56470",
+      "name": "M56470 — CVM-E3-MINI-ITF-WiEth",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56470",
+      "recordPath": "equipment/circutor-article-m56470.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56470.json"
+    },
+    {
+      "id": "circutor-article-m56480",
+      "name": "M56480 — CVM-E3-MINI-MC-WiEth",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56480",
+      "recordPath": "equipment/circutor-article-m56480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56480.json"
+    },
+    {
+      "id": "circutor-article-m56490",
+      "name": "M56490 — CVM-E3-MINI-FLEX-WiEth",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56490",
+      "recordPath": "equipment/circutor-article-m56490.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56490.json"
+    },
+    {
+      "id": "circutor-article-m56570",
+      "name": "M56570 — CVM-D50-ITF",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56570",
+      "recordPath": "equipment/circutor-article-m56570.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56570.json"
+    },
+    {
+      "id": "circutor-article-m56580",
+      "name": "M56580 — CVM-D50-MC",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56580",
+      "recordPath": "equipment/circutor-article-m56580.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56580.json"
+    },
+    {
+      "id": "circutor-article-m56590",
+      "name": "M56590 — CVM-D50-FLEX",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56590",
+      "recordPath": "equipment/circutor-article-m56590.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56590.json"
+    },
+    {
+      "id": "circutor-article-m56638",
+      "name": "M56638. — CVM-D41 DC mA",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56638",
+      "recordPath": "equipment/circutor-article-m56638.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56638.json"
+    },
+    {
+      "id": "circutor-article-m566380040000",
+      "name": "M566380040000 — CVM-D41 DC mA",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m566380040000",
+      "recordPath": "equipment/circutor-article-m566380040000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m566380040000.json"
+    },
+    {
+      "id": "circutor-article-m56910",
+      "name": "M56910. — CVM-B50-ITF",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56910",
+      "recordPath": "equipment/circutor-article-m56910.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56910.json"
+    },
+    {
+      "id": "circutor-article-m569100020000",
+      "name": "M569100020000 — CVM-B50-ITF",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m569100020000",
+      "recordPath": "equipment/circutor-article-m569100020000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m569100020000.json"
+    },
+    {
+      "id": "circutor-article-m56920",
+      "name": "M56920. — CVM-B50-MC",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56920",
+      "recordPath": "equipment/circutor-article-m56920.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56920.json"
+    },
+    {
+      "id": "circutor-article-m569200020000",
+      "name": "M569200020000 — CVM-B50-MC",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m569200020000",
+      "recordPath": "equipment/circutor-article-m569200020000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m569200020000.json"
+    },
+    {
+      "id": "circutor-article-m56930",
+      "name": "M56930. — CVM-B50-FLEX",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m56930",
+      "recordPath": "equipment/circutor-article-m56930.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m56930.json"
+    },
+    {
+      "id": "circutor-article-m569300020000",
+      "name": "M569300020000 — CVM-B50-FLEX",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m569300020000",
+      "recordPath": "equipment/circutor-article-m569300020000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m569300020000.json"
+    },
+    {
+      "id": "circutor-article-m58100",
+      "name": "M58100. — Line-CVM-D32",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m58100",
+      "recordPath": "equipment/circutor-article-m58100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m58100.json"
+    },
+    {
+      "id": "circutor-article-m58531",
+      "name": "M58531 — CVM-C11-ITF-IN-ETH-ICT2",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m58531",
+      "recordPath": "equipment/circutor-article-m58531.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m58531.json"
+    },
+    {
+      "id": "circutor-article-m58541",
+      "name": "M58541 — CVM-C11-ITF-IN-485-ICT2",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m58541",
+      "recordPath": "equipment/circutor-article-m58541.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m58541.json"
+    },
+    {
+      "id": "circutor-article-m58561",
+      "name": "M58561 — CVM-C11-FLEX-IN-485-ICT2",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m58561",
+      "recordPath": "equipment/circutor-article-m58561.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m58561.json"
+    },
+    {
+      "id": "circutor-article-m58562",
+      "name": "M58562 — CVM-C11-FLEX+3 MFC-FLEX-80",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m58562",
+      "recordPath": "equipment/circutor-article-m58562.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m58562.json"
+    },
+    {
+      "id": "circutor-article-m58563",
+      "name": "M58563 — CVM-C11-FLEX+3 MFC-FLEX-125",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m58563",
+      "recordPath": "equipment/circutor-article-m58563.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m58563.json"
+    },
+    {
+      "id": "circutor-article-m58564",
+      "name": "M58564 — CVM-C11-FLEX+4 MFC-FLEX-80",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m58564",
+      "recordPath": "equipment/circutor-article-m58564.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m58564.json"
+    },
+    {
+      "id": "circutor-article-m58565",
+      "name": "M58565 — CVM-C11-FLEX+4 MFC-FLEX-125",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m58565",
+      "recordPath": "equipment/circutor-article-m58565.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m58565.json"
+    },
+    {
+      "id": "circutor-article-m58581",
+      "name": "M58581 — CVM-C11-MC-IN-485-ICT2",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m58581",
+      "recordPath": "equipment/circutor-article-m58581.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m58581.json"
+    },
+    {
+      "id": "circutor-article-qs130",
+      "name": "QS130 — Cir-SET 130",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-qs130",
+      "recordPath": "equipment/circutor-article-qs130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-qs130.json"
+    },
+    {
+      "id": "circutor-article-qs320",
+      "name": "QS320 — Cir-SET 320",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-qs320",
+      "recordPath": "equipment/circutor-article-qs320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-qs320.json"
+    },
+    {
+      "id": "circutor-article-qs340",
+      "name": "QS340 — Cir-SET 340",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-qs340",
+      "recordPath": "equipment/circutor-article-qs340.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-qs340.json"
+    },
+    {
+      "id": "circutor-article-qs421",
+      "name": "QS421 — Cir-SET 421",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-qs421",
+      "recordPath": "equipment/circutor-article-qs421.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-qs421.json"
+    },
+    {
+      "id": "circutor-article-qs424",
+      "name": "QS424 — Cir-SET 424",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-qs424",
+      "recordPath": "equipment/circutor-article-qs424.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-qs424.json"
+    },
+    {
+      "id": "circutor-article-m81612",
+      "name": "M81612 — KIT 1-FLEX-R80",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m81612",
+      "recordPath": "equipment/circutor-article-m81612.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m81612.json"
+    },
+    {
+      "id": "circutor-article-m81613",
+      "name": "M81613 — KIT 1-FLEX-R120",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m81613",
+      "recordPath": "equipment/circutor-article-m81613.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m81613.json"
+    },
+    {
+      "id": "circutor-article-m81911",
+      "name": "M81911 — kit 1 FLEX RMG70",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m81911",
+      "recordPath": "equipment/circutor-article-m81911.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m81911.json"
+    },
+    {
+      "id": "circutor-article-m81912",
+      "name": "M81912 — kit 1 FLEX RMG120",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m81912",
+      "recordPath": "equipment/circutor-article-m81912.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m81912.json"
+    },
+    {
+      "id": "circutor-article-m82111",
+      "name": "M82111. — MFC-FLEX-80",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m82111",
+      "recordPath": "equipment/circutor-article-m82111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m82111.json"
+    },
+    {
+      "id": "circutor-article-m82114",
+      "name": "M82114. — MFC-FLEX-125",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m82114",
+      "recordPath": "equipment/circutor-article-m82114.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m82114.json"
+    },
+    {
+      "id": "circutor-article-m84023",
+      "name": "M84023. — MYeBOX-150",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m84023",
+      "recordPath": "equipment/circutor-article-m84023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m84023.json"
+    },
+    {
+      "id": "circutor-article-m840230000a00",
+      "name": "M840230000A00 — MYeBOX-150",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m840230000a00",
+      "recordPath": "equipment/circutor-article-m840230000a00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m840230000a00.json"
+    },
+    {
+      "id": "circutor-article-m8404c",
+      "name": "M8404C. — MYeBOX-150-4 FLEX-R45",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8404c",
+      "recordPath": "equipment/circutor-article-m8404c.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8404c.json"
+    },
+    {
+      "id": "circutor-article-m8405b",
+      "name": "M8405B. — MYeBOX-1500+3 FLEX-R45",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8405b",
+      "recordPath": "equipment/circutor-article-m8405b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8405b.json"
+    },
+    {
+      "id": "circutor-article-m8405c0000a00",
+      "name": "M8405C0000A00 — MYeBOX-1500- 4 FLEX-R45",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8405c0000a00",
+      "recordPath": "equipment/circutor-article-m8405c0000a00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8405c0000a00.json"
+    },
+    {
+      "id": "circutor-article-m8405e0000a00",
+      "name": "M8405E0000A00 — MYeBOX-1500-4 FLEX-R80",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8405e0000a00",
+      "recordPath": "equipment/circutor-article-m8405e0000a00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8405e0000a00.json"
+    },
+    {
+      "id": "circutor-article-m84433",
+      "name": "M84433. — MYeBOX-1500-4G",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m84433",
+      "recordPath": "equipment/circutor-article-m84433.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m84433.json"
+    },
+    {
+      "id": "circutor-article-m8445c0000a00",
+      "name": "M8445C0000A00 — MYeBOX-1500-4G + 4 FLEX-R45",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8445c0000a00",
+      "recordPath": "equipment/circutor-article-m8445c0000a00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8445c0000a00.json"
+    },
+    {
+      "id": "circutor-article-m8445e0000a00",
+      "name": "M8445E0000A00 — MYeBOX-1500-4G + 4 FLEX-R80",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8445e0000a00",
+      "recordPath": "equipment/circutor-article-m8445e0000a00.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8445e0000a00.json"
+    },
+    {
+      "id": "circutor-article-r11211",
+      "name": "R11211 — DIR2",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r11211",
+      "recordPath": "equipment/circutor-article-r11211.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r11211.json"
+    },
+    {
+      "id": "circutor-article-r13851",
+      "name": "R13851 — computer SMART III 6",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r13851",
+      "recordPath": "equipment/circutor-article-r13851.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r13851.json"
+    },
+    {
+      "id": "circutor-article-r13862",
+      "name": "R13862 — computer SMART III 12",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r13862",
+      "recordPath": "equipment/circutor-article-r13862.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r13862.json"
+    },
+    {
+      "id": "circutor-article-r13864",
+      "name": "R13864 — computer SMART III 14",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r13864",
+      "recordPath": "equipment/circutor-article-r13864.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r13864.json"
+    },
+    {
+      "id": "circutor-article-r13882",
+      "name": "R13882 — Computer PV 12",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r13882",
+      "recordPath": "equipment/circutor-article-r13882.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r13882.json"
+    },
+    {
+      "id": "circutor-article-r13951",
+      "name": "R13951 — computer SMART III Fast 6",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r13951",
+      "recordPath": "equipment/circutor-article-r13951.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r13951.json"
+    },
+    {
+      "id": "circutor-article-r13953",
+      "name": "R13953 — computer SMART III F6-12Vdc",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r13953",
+      "recordPath": "equipment/circutor-article-r13953.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r13953.json"
+    },
+    {
+      "id": "circutor-article-r13962",
+      "name": "R13962 — computer SMART III Fast 12",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r13962",
+      "recordPath": "equipment/circutor-article-r13962.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r13962.json"
+    },
+    {
+      "id": "circutor-article-r13964",
+      "name": "R13964 — computer SMART III F12-12Vdc",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r13964",
+      "recordPath": "equipment/circutor-article-r13964.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r13964.json"
+    },
+    {
+      "id": "circutor-article-r14831",
+      "name": "R14831 — computer C6 Wi-Fi",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r14831",
+      "recordPath": "equipment/circutor-article-r14831.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r14831.json"
+    },
+    {
+      "id": "circutor-article-r148310020000",
+      "name": "R148310020000 — computer C6 Wi-Fi",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r148310020000",
+      "recordPath": "equipment/circutor-article-r148310020000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r148310020000.json"
+    },
+    {
+      "id": "circutor-article-r14842",
+      "name": "R14842 — computer C12 Wi-Fi",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r14842",
+      "recordPath": "equipment/circutor-article-r14842.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r14842.json"
+    },
+    {
+      "id": "circutor-article-r148420020000",
+      "name": "R148420020000 — computer C12 Wi-Fi",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r148420020000",
+      "recordPath": "equipment/circutor-article-r148420020000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r148420020000.json"
+    },
+    {
+      "id": "circutor-article-r3l2f0",
+      "name": "R3L2F0 — OPTIM 5 P&P-25-240-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l2f0",
+      "recordPath": "equipment/circutor-article-r3l2f0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l2f0.json"
+    },
+    {
+      "id": "circutor-article-r3l2f2",
+      "name": "R3L2F2 — OPTIM 5 P&P-56,25-240-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l2f2",
+      "recordPath": "equipment/circutor-article-r3l2f2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l2f2.json"
+    },
+    {
+      "id": "circutor-article-r3l3f3",
+      "name": "R3L3F3 — OPTIM 9 P&P-72,5-240-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l3f3",
+      "recordPath": "equipment/circutor-article-r3l3f3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l3f3.json"
+    },
+    {
+      "id": "circutor-article-r3l3f5",
+      "name": "R3L3F5 — OPTIM 9 P&P-87,5-240-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l3f5",
+      "recordPath": "equipment/circutor-article-r3l3f5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l3f5.json"
+    },
+    {
+      "id": "circutor-article-r3l3f7",
+      "name": "R3L3F7 — OPTIM 9 P&P-100-240-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l3f7",
+      "recordPath": "equipment/circutor-article-r3l3f7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l3f7.json"
+    },
+    {
+      "id": "circutor-article-r3l3f9",
+      "name": "R3L3F9 — OPTIM 9 P&P-112,5-240-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l3f9",
+      "recordPath": "equipment/circutor-article-r3l3f9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l3f9.json"
+    },
+    {
+      "id": "circutor-article-r3l4f1",
+      "name": "R3L4F1 — OPTIM 8 P&P-135-240-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l4f1",
+      "recordPath": "equipment/circutor-article-r3l4f1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l4f1.json"
+    },
+    {
+      "id": "circutor-article-r3l4f2",
+      "name": "R3L4F2 — OPTIM 8 P&P-165-240-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l4f2",
+      "recordPath": "equipment/circutor-article-r3l4f2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l4f2.json"
+    },
+    {
+      "id": "circutor-article-r3l4f4",
+      "name": "R3L4F4 — OPTIM 8 P&P-195-240-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l4f4",
+      "recordPath": "equipment/circutor-article-r3l4f4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l4f4.json"
+    },
+    {
+      "id": "circutor-article-r5x350",
+      "name": "R5X350 — OPTIM FRF-25-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r5x350",
+      "recordPath": "equipment/circutor-article-r5x350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r5x350.json"
+    },
+    {
+      "id": "circutor-article-r5x370",
+      "name": "R5X370 — OPTIM FRF-37,5-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r5x370",
+      "recordPath": "equipment/circutor-article-r5x370.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r5x370.json"
+    },
+    {
+      "id": "circutor-article-p73110",
+      "name": "P73110. — RZ-5-400",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p73110",
+      "recordPath": "equipment/circutor-article-p73110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p73110.json"
+    },
+    {
+      "id": "circutor-article-p73112",
+      "name": "P73112. — RZ-6,25-400",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p73112",
+      "recordPath": "equipment/circutor-article-p73112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p73112.json"
+    },
+    {
+      "id": "circutor-article-p731130017000",
+      "name": "P731130017000 — RZ-7,5-480-60 Hz-7%",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p731130017000",
+      "recordPath": "equipment/circutor-article-p731130017000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p731130017000.json"
+    },
+    {
+      "id": "circutor-article-p73115",
+      "name": "P73115. — RZ-10-400",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p73115",
+      "recordPath": "equipment/circutor-article-p73115.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p73115.json"
+    },
+    {
+      "id": "circutor-article-p731150017000",
+      "name": "P731150017000 — RZ-10-480-60Hz-7%",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p731150017000",
+      "recordPath": "equipment/circutor-article-p731150017000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p731150017000.json"
+    },
+    {
+      "id": "circutor-article-p73117",
+      "name": "P73117. — RZ-12,5-400",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p73117",
+      "recordPath": "equipment/circutor-article-p73117.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p73117.json"
+    },
+    {
+      "id": "circutor-article-p731170017000",
+      "name": "P731170017000 — RZ-12,5-480-60 Hz-7%",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p731170017000",
+      "recordPath": "equipment/circutor-article-p731170017000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p731170017000.json"
+    },
+    {
+      "id": "circutor-article-p73120",
+      "name": "P73120. — RZ-15-400",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p73120",
+      "recordPath": "equipment/circutor-article-p73120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p73120.json"
+    },
+    {
+      "id": "circutor-article-p731200017000",
+      "name": "P731200017000 — RZ-15-480-60 Hz-7%",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p731200017000",
+      "recordPath": "equipment/circutor-article-p731200017000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p731200017000.json"
+    },
+    {
+      "id": "circutor-article-p731250017000",
+      "name": "P731250017000 — RBZ-20-480-60Hz-7%",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-p731250017000",
+      "recordPath": "equipment/circutor-article-p731250017000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-p731250017000.json"
+    },
+    {
+      "id": "circutor-article-r2h516",
+      "name": "R2H516 — CLZ-FP-23/5-HD",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r2h516",
+      "recordPath": "equipment/circutor-article-r2h516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r2h516.json"
+    },
+    {
+      "id": "circutor-article-r2h517",
+      "name": "R2H517 — CLZ-FP-23/6,25-HD",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r2h517",
+      "recordPath": "equipment/circutor-article-r2h517.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r2h517.json"
+    },
+    {
+      "id": "circutor-article-r2h518",
+      "name": "R2H518 — CLZ-FP-23/7,5-HD",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r2h518",
+      "recordPath": "equipment/circutor-article-r2h518.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r2h518.json"
+    },
+    {
+      "id": "circutor-article-r2h51b",
+      "name": "R2H51B — CLZ-FP-23/10-HD",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r2h51b",
+      "recordPath": "equipment/circutor-article-r2h51b.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r2h51b.json"
+    },
+    {
+      "id": "circutor-article-r2h51d",
+      "name": "R2H51D — CLZ-FP-23/12,5-HD",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r2h51d",
+      "recordPath": "equipment/circutor-article-r2h51d.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r2h51d.json"
+    },
+    {
+      "id": "circutor-article-r2h51e",
+      "name": "R2H51E — CLZ-FP-23/15-HD",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r2h51e",
+      "recordPath": "equipment/circutor-article-r2h51e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r2h51e.json"
+    },
+    {
+      "id": "circutor-article-r2h541",
+      "name": "R2H541 — CLZ-FPT-44/1,25-HD",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r2h541",
+      "recordPath": "equipment/circutor-article-r2h541.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r2h541.json"
+    },
+    {
+      "id": "circutor-article-r2h542",
+      "name": "R2H542 — CLZ-FPT-44/2,5-HD",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r2h542",
+      "recordPath": "equipment/circutor-article-r2h542.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r2h542.json"
+    },
+    {
+      "id": "circutor-article-r2h543",
+      "name": "R2H543 — CLZ-FPT-44/3-HD",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r2h543",
+      "recordPath": "equipment/circutor-article-r2h543.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r2h543.json"
+    },
+    {
+      "id": "circutor-article-r2h544",
+      "name": "R2H544 — CLZ-FPT-44/3,75-HD",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r2h544",
+      "recordPath": "equipment/circutor-article-r2h544.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r2h544.json"
+    },
+    {
+      "id": "circutor-article-r732150070000",
+      "name": "R732150070000 — LC L36-90A-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r732150070000",
+      "recordPath": "equipment/circutor-article-r732150070000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r732150070000.json"
+    },
+    {
+      "id": "circutor-article-r732170070000",
+      "name": "R732170070000 — LC L36-150A-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r732170070000",
+      "recordPath": "equipment/circutor-article-r732170070000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r732170070000.json"
+    },
+    {
+      "id": "circutor-article-r732180070000",
+      "name": "R732180070000 — LC L36-180A-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r732180070000",
+      "recordPath": "equipment/circutor-article-r732180070000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r732180070000.json"
+    },
+    {
+      "id": "circutor-article-r732190070000",
+      "name": "R732190070000 — LC L36-220A-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r732190070000",
+      "recordPath": "equipment/circutor-article-r732190070000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r732190070000.json"
+    },
+    {
+      "id": "circutor-article-r732200070000",
+      "name": "R732200070000 — LC L36-260A-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r732200070000",
+      "recordPath": "equipment/circutor-article-r732200070000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r732200070000.json"
+    },
+    {
+      "id": "circutor-article-r8a0500003815",
+      "name": "R8A0500003815 — CHV-M 50/3,81",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r8a0500003815",
+      "recordPath": "equipment/circutor-article-r8a0500003815.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r8a0500003815.json"
+    },
+    {
+      "id": "circutor-article-r8a075000381e",
+      "name": "R8A075000381E — CHV-M 75/3,81",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r8a075000381e",
+      "recordPath": "equipment/circutor-article-r8a075000381e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r8a075000381e.json"
+    },
+    {
+      "id": "circutor-article-r8a100000381e",
+      "name": "R8A100000381E — CHV-M 100/3,81",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r8a100000381e",
+      "recordPath": "equipment/circutor-article-r8a100000381e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r8a100000381e.json"
+    },
+    {
+      "id": "circutor-article-r8a150000381e",
+      "name": "R8A150000381E — CHV-M 150/3,81",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r8a150000381e",
+      "recordPath": "equipment/circutor-article-r8a150000381e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r8a150000381e.json"
+    },
+    {
+      "id": "circutor-article-r8a167000381e",
+      "name": "R8A167000381E — CHV-M 167/3,81",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r8a167000381e",
+      "recordPath": "equipment/circutor-article-r8a167000381e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r8a167000381e.json"
+    },
+    {
+      "id": "circutor-article-r8a200000381e",
+      "name": "R8A200000381E — CHV-M 200/3,81",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r8a200000381e",
+      "recordPath": "equipment/circutor-article-r8a200000381e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r8a200000381e.json"
+    },
+    {
+      "id": "circutor-article-r8a250000381e",
+      "name": "R8A250000381E — CHV-M 250/3,81",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r8a250000381e",
+      "recordPath": "equipment/circutor-article-r8a250000381e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r8a250000381e.json"
+    },
+    {
+      "id": "circutor-article-r8a300000381e",
+      "name": "R8A300000381E — CHV-M 300/3,81",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r8a300000381e",
+      "recordPath": "equipment/circutor-article-r8a300000381e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r8a300000381e.json"
+    },
+    {
+      "id": "circutor-article-r8a333000381e",
+      "name": "R8A333000381E — CHV-M 333/3,81",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r8a333000381e",
+      "recordPath": "equipment/circutor-article-r8a333000381e.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r8a333000381e.json"
+    },
+    {
+      "id": "circutor-article-r9bmf0",
+      "name": "R9BMF0. — BMFC3-066-120",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r9bmf0",
+      "recordPath": "equipment/circutor-article-r9bmf0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r9bmf0.json"
+    },
+    {
+      "id": "circutor-article-r9cma0",
+      "name": "R9CMA0. — CMFC3-066-120",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r9cma0",
+      "recordPath": "equipment/circutor-article-r9cma0.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r9cma0.json"
+    },
+    {
+      "id": "circutor-article-r9cmfr",
+      "name": "R9CMFR. — CMFR3-066-120",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r9cmfr",
+      "recordPath": "equipment/circutor-article-r9cmfr.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r9cmfr.json"
+    },
+    {
+      "id": "circutor-article-r4p3m6",
+      "name": "R4P3M6 — SVGm-3WF-075M-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4p3m6",
+      "recordPath": "equipment/circutor-article-r4p3m6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4p3m6.json"
+    },
+    {
+      "id": "circutor-article-r4p3r2",
+      "name": "R4P3R2 — SVGm-3WF-100R-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4p3r2",
+      "recordPath": "equipment/circutor-article-r4p3r2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4p3r2.json"
+    },
+    {
+      "id": "circutor-article-r4p4ma",
+      "name": "R4P4MA — SVGm-4WF-020M-400",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4p4ma",
+      "recordPath": "equipment/circutor-article-r4p4ma.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4p4ma.json"
+    },
+    {
+      "id": "circutor-article-r4p4mc",
+      "name": "R4P4MC — SVGm-4WF-069M-400",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4p4mc",
+      "recordPath": "equipment/circutor-article-r4p4mc.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4p4mc.json"
+    },
+    {
+      "id": "circutor-article-r4p4ml",
+      "name": "R4P4ML — SVGm-4WF-050M-400",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4p4ml",
+      "recordPath": "equipment/circutor-article-r4p4ml.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4p4ml.json"
+    },
+    {
+      "id": "circutor-article-r4p5f4",
+      "name": "R4P5F4 — SVGm-3WF-300C-690",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4p5f4",
+      "recordPath": "equipment/circutor-article-r4p5f4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4p5f4.json"
+    },
+    {
+      "id": "circutor-article-r4p5f5",
+      "name": "R4P5F5 — SVGm-3WF-400C-690",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4p5f5",
+      "recordPath": "equipment/circutor-article-r4p5f5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4p5f5.json"
+    },
+    {
+      "id": "circutor-article-r4t3f2",
+      "name": "R4T3F2 — SVGm-3WP-100C-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4t3f2",
+      "recordPath": "equipment/circutor-article-r4t3f2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4t3f2.json"
+    },
+    {
+      "id": "circutor-article-r4t3f3",
+      "name": "R4T3F3 — SVGm-3WP-200C-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4t3f3",
+      "recordPath": "equipment/circutor-article-r4t3f3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4t3f3.json"
+    },
+    {
+      "id": "circutor-article-r4t3f4",
+      "name": "R4T3F4 — SVGm-3WP-300C-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4t3f4",
+      "recordPath": "equipment/circutor-article-r4t3f4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4t3f4.json"
+    },
+    {
+      "id": "circutor-article-r4t3f5",
+      "name": "R4T3F5 — SVGm-3WP-400C-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4t3f5",
+      "recordPath": "equipment/circutor-article-r4t3f5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4t3f5.json"
+    },
+    {
+      "id": "circutor-article-r4t3r2",
+      "name": "R4T3R2 — SVGm-3WP-100R-480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4t3r2",
+      "recordPath": "equipment/circutor-article-r4t3r2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4t3r2.json"
+    },
+    {
+      "id": "circutor-article-r4t5f2",
+      "name": "R4T5F2 — SVGm-3WP-100C-690",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4t5f2",
+      "recordPath": "equipment/circutor-article-r4t5f2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4t5f2.json"
+    },
+    {
+      "id": "circutor-article-r4t5f3",
+      "name": "R4T5F3 — SVGm-3WP-200C-690",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4t5f3",
+      "recordPath": "equipment/circutor-article-r4t5f3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4t5f3.json"
+    },
+    {
+      "id": "circutor-article-rg20f1",
+      "name": "RG20F1. — OPTIM SVGm-200-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-rg20f1",
+      "recordPath": "equipment/circutor-article-rg20f1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-rg20f1.json"
+    },
+    {
+      "id": "circutor-article-rg20f3",
+      "name": "RG20F3. — OPTIM SVGm-300-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-rg20f3",
+      "recordPath": "equipment/circutor-article-rg20f3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-rg20f3.json"
+    },
+    {
+      "id": "circutor-article-rg20f5",
+      "name": "RG20F5. — OPTIM SVGm-400-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-rg20f5",
+      "recordPath": "equipment/circutor-article-rg20f5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-rg20f5.json"
+    },
+    {
+      "id": "circutor-article-rg20f7",
+      "name": "RG20F7. — OPTIM SVGm-500-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-rg20f7",
+      "recordPath": "equipment/circutor-article-rg20f7.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-rg20f7.json"
+    },
+    {
+      "id": "circutor-article-rg20f9",
+      "name": "RG20F9. — OPTIM SVGm-600-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-rg20f9",
+      "recordPath": "equipment/circutor-article-rg20f9.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-rg20f9.json"
+    },
+    {
+      "id": "circutor-article-rg20fb",
+      "name": "RG20FB. — OPTIM SVGm-700-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-rg20fb",
+      "recordPath": "equipment/circutor-article-rg20fb.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-rg20fb.json"
+    },
+    {
+      "id": "circutor-article-rg20fd",
+      "name": "RG20FD. — OPTIM SVGm-800-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-rg20fd",
+      "recordPath": "equipment/circutor-article-rg20fd.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-rg20fd.json"
+    },
+    {
+      "id": "circutor-article-rg26f1",
+      "name": "RG26F1. — OPTIM SVGm-175-480-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-rg26f1",
+      "recordPath": "equipment/circutor-article-rg26f1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-rg26f1.json"
+    },
+    {
+      "id": "circutor-article-rg26f5",
+      "name": "RG26F5. — OPTIM SVGm-325-480-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-rg26f5",
+      "recordPath": "equipment/circutor-article-rg26f5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-rg26f5.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wf-100r-480",
+      "name": "AFQm-3WF-100R-480 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wf-100r-480",
+      "recordPath": "equipment/circutor-article-afqm-3wf-100r-480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wf-100r-480.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wf-280c-690",
+      "name": "AFQm-3WF-280C-690 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wf-280c-690",
+      "recordPath": "equipment/circutor-article-afqm-3wf-280c-690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wf-280c-690.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wp-070c-690",
+      "name": "AFQm-3WP-070C-690 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wp-070c-690",
+      "recordPath": "equipment/circutor-article-afqm-3wp-070c-690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wp-070c-690.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wp-070r-690",
+      "name": "AFQm-3WP-070R-690 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wp-070r-690",
+      "recordPath": "equipment/circutor-article-afqm-3wp-070r-690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wp-070r-690.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wp-100c-480",
+      "name": "AFQm-3WP-100C-480 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wp-100c-480",
+      "recordPath": "equipment/circutor-article-afqm-3wp-100c-480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wp-100c-480.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wp-100r-480",
+      "name": "AFQm-3WP-100R-480 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wp-100r-480",
+      "recordPath": "equipment/circutor-article-afqm-3wp-100r-480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wp-100r-480.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wp-140c-690",
+      "name": "AFQm-3WP-140C-690 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wp-140c-690",
+      "recordPath": "equipment/circutor-article-afqm-3wp-140c-690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wp-140c-690.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wp-200c-480",
+      "name": "AFQm-3WP-200C-480 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wp-200c-480",
+      "recordPath": "equipment/circutor-article-afqm-3wp-200c-480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wp-200c-480.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wp-210c-690",
+      "name": "AFQm-3WP-210C-690 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wp-210c-690",
+      "recordPath": "equipment/circutor-article-afqm-3wp-210c-690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wp-210c-690.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wp-280c-690",
+      "name": "AFQm-3WP-280C-690 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wp-280c-690",
+      "recordPath": "equipment/circutor-article-afqm-3wp-280c-690.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wp-280c-690.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wp-300c-480",
+      "name": "AFQm-3WP-300C-480 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wp-300c-480",
+      "recordPath": "equipment/circutor-article-afqm-3wp-300c-480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wp-300c-480.json"
+    },
+    {
+      "id": "circutor-article-afqm-3wp-400c-480",
+      "name": "AFQm-3WP-400C-480 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-3wp-400c-480",
+      "recordPath": "equipment/circutor-article-afqm-3wp-400c-480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-3wp-400c-480.json"
+    },
+    {
+      "id": "circutor-article-afqm-4wf-030m-400",
+      "name": "AFQm-4WF-030M-400 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-4wf-030m-400",
+      "recordPath": "equipment/circutor-article-afqm-4wf-030m-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-4wf-030m-400.json"
+    },
+    {
+      "id": "circutor-article-afqm-4wf-075m-400",
+      "name": "AFQm-4WF-075M-400 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-4wf-075m-400",
+      "recordPath": "equipment/circutor-article-afqm-4wf-075m-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-4wf-075m-400.json"
+    },
+    {
+      "id": "circutor-article-afqm-4wf-100m-400",
+      "name": "AFQm-4WF-100M-400 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-4wf-100m-400",
+      "recordPath": "equipment/circutor-article-afqm-4wf-100m-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-4wf-100m-400.json"
+    },
+    {
+      "id": "circutor-article-afqm-4wf-100r-400",
+      "name": "AFQm-4WF-100R-400 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-4wf-100r-400",
+      "recordPath": "equipment/circutor-article-afqm-4wf-100r-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-4wf-100r-400.json"
+    },
+    {
+      "id": "circutor-article-afqm-4wp-100c-400",
+      "name": "AFQm-4WP-100C-400 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-4wp-100c-400",
+      "recordPath": "equipment/circutor-article-afqm-4wp-100c-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-4wp-100c-400.json"
+    },
+    {
+      "id": "circutor-article-afqm-4wp-100r-400",
+      "name": "AFQm-4WP-100R-400 — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqm-4wp-100r-400",
+      "recordPath": "equipment/circutor-article-afqm-4wp-100r-400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqm-4wp-100r-400.json"
+    },
+    {
+      "id": "circutor-article-afqs-3wf-030m",
+      "name": "AFQs-3WF-030M — Circutor active harmonic filter",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-afqs-3wf-030m",
+      "recordPath": "equipment/circutor-article-afqs-3wf-030m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-afqs-3wf-030m.json"
+    },
+    {
+      "id": "circutor-article-r3z220",
+      "name": "R3Z220 — RD-60 2X1000",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3z220",
+      "recordPath": "equipment/circutor-article-r3z220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3z220.json"
+    },
+    {
+      "id": "circutor-article-r3z230",
+      "name": "R3Z230 — RD-100 2X1000",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3z230",
+      "recordPath": "equipment/circutor-article-r3z230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3z230.json"
+    },
+    {
+      "id": "circutor-article-r3z320",
+      "name": "R3Z320 — IR-10",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3z320",
+      "recordPath": "equipment/circutor-article-r3z320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3z320.json"
+    },
+    {
+      "id": "circutor-article-r3z330",
+      "name": "R3Z330 — IR-25",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3z330",
+      "recordPath": "equipment/circutor-article-r3z330.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3z330.json"
+    },
+    {
+      "id": "circutor-article-r3z350",
+      "name": "R3Z350 — IR-50",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3z350",
+      "recordPath": "equipment/circutor-article-r3z350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3z350.json"
+    },
+    {
+      "id": "circutor-article-r3l110",
+      "name": "R3L110 — OPTIM 3 P&P-12,5-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l110",
+      "recordPath": "equipment/circutor-article-r3l110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l110.json"
+    },
+    {
+      "id": "circutor-article-r3l120",
+      "name": "R3L120 — OPTIM 3 P&P-17,5-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l120",
+      "recordPath": "equipment/circutor-article-r3l120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l120.json"
+    },
+    {
+      "id": "circutor-article-r3l130",
+      "name": "R3L130 — OPTIM 3 P&P-25-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l130",
+      "recordPath": "equipment/circutor-article-r3l130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l130.json"
+    },
+    {
+      "id": "circutor-article-r3l140",
+      "name": "R3L140 — OPTIM 3 P&P-31,25-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l140",
+      "recordPath": "equipment/circutor-article-r3l140.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l140.json"
+    },
+    {
+      "id": "circutor-article-r3l150",
+      "name": "R3L150 — OPTIM 3 P&P-37,5-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l150",
+      "recordPath": "equipment/circutor-article-r3l150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l150.json"
+    },
+    {
+      "id": "circutor-article-r3l160",
+      "name": "R3L160 — OPTIM 3 P&P-43,75-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l160",
+      "recordPath": "equipment/circutor-article-r3l160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l160.json"
+    },
+    {
+      "id": "circutor-article-r3l170",
+      "name": "R3L170 — OPTIM 3 P&P-52,5-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l170",
+      "recordPath": "equipment/circutor-article-r3l170.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l170.json"
+    },
+    {
+      "id": "circutor-article-r3l180",
+      "name": "R3L180 — OPTIM 3 P&P-62,5-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l180",
+      "recordPath": "equipment/circutor-article-r3l180.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l180.json"
+    },
+    {
+      "id": "circutor-article-r3l210",
+      "name": "R3L210 — OPTIM 5 P&P-55-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l210",
+      "recordPath": "equipment/circutor-article-r3l210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l210.json"
+    },
+    {
+      "id": "circutor-article-r3l220",
+      "name": "R3L220 — OPTIM 5 P&P-70-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l220",
+      "recordPath": "equipment/circutor-article-r3l220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l220.json"
+    },
+    {
+      "id": "circutor-article-r41321",
+      "name": "R41321 — EMB-2PH-25-400",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r41321",
+      "recordPath": "equipment/circutor-article-r41321.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r41321.json"
+    },
+    {
+      "id": "circutor-article-r4132m",
+      "name": "R4132M — EMB-M-2PH-80-400",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r4132m",
+      "recordPath": "equipment/circutor-article-r4132m.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r4132m.json"
+    },
+    {
+      "id": "circutor-article-r46420",
+      "name": "R46420 — OPTIM EMK4-175-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r46420",
+      "recordPath": "equipment/circutor-article-r46420.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r46420.json"
+    },
+    {
+      "id": "circutor-article-r46422",
+      "name": "R46422 — OPTIM EMK4-250-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r46422",
+      "recordPath": "equipment/circutor-article-r46422.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r46422.json"
+    },
+    {
+      "id": "circutor-article-r46424",
+      "name": "R46424 — OPTIM EMK4-300-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r46424",
+      "recordPath": "equipment/circutor-article-r46424.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r46424.json"
+    },
+    {
+      "id": "circutor-article-r46425",
+      "name": "R46425 — OPTIM EMK4-350-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r46425",
+      "recordPath": "equipment/circutor-article-r46425.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r46425.json"
+    },
+    {
+      "id": "circutor-article-r46426",
+      "name": "R46426 — OPTIM EMK4-400-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r46426",
+      "recordPath": "equipment/circutor-article-r46426.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r46426.json"
+    },
+    {
+      "id": "circutor-article-r46431",
+      "name": "R46431 — OPTIM EMK6-400-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r46431",
+      "recordPath": "equipment/circutor-article-r46431.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r46431.json"
+    },
+    {
+      "id": "circutor-article-r46435",
+      "name": "R46435 — OPTIM EMK6-450-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r46435",
+      "recordPath": "equipment/circutor-article-r46435.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r46435.json"
+    },
+    {
+      "id": "circutor-article-r46437",
+      "name": "R46437 — OPTIM EMK6-550-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r46437",
+      "recordPath": "equipment/circutor-article-r46437.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r46437.json"
+    },
+    {
+      "id": "circutor-article-r46438",
+      "name": "R46438 — OPTIM EMK6-600-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r46438",
+      "recordPath": "equipment/circutor-article-r46438.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r46438.json"
+    },
+    {
+      "id": "circutor-article-r46442",
+      "name": "R46442 — OPTIM EMK8-600-440",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r46442",
+      "recordPath": "equipment/circutor-article-r46442.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r46442.json"
+    },
+    {
+      "id": "circutor-article-r3l2d1",
+      "name": "R3L2D1 — OPTIM 5 P&P-125-480-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l2d1",
+      "recordPath": "equipment/circutor-article-r3l2d1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l2d1.json"
+    },
+    {
+      "id": "circutor-article-r3l2d3",
+      "name": "R3L2D3 — OPTIM 5 P&P-50-480-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l2d3",
+      "recordPath": "equipment/circutor-article-r3l2d3.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l2d3.json"
+    },
+    {
+      "id": "circutor-article-r3l2d6",
+      "name": "R3L2D6 — OPTIM 5 P&P-75-480-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l2d6",
+      "recordPath": "equipment/circutor-article-r3l2d6.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l2d6.json"
+    },
+    {
+      "id": "circutor-article-r3l2d8",
+      "name": "R3L2D8 — OPTIM 5 P&P-100-480-60Hz",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-r3l2d8",
+      "recordPath": "equipment/circutor-article-r3l2d8.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-r3l2d8.json"
     }
   ]
 }

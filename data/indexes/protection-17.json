@@ -1,0 +1,2218 @@
+{
+  "schemaVersion": 1,
+  "category": "protection",
+  "page": 17,
+  "entries": [
+    {
+      "id": "schneider-electric-article-rel52003",
+      "name": "REL52003 — Easergy P3U 3CT 1Io 4VT 16DI 8DO 48-230V DI24V 2RJ45",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52003",
+      "recordPath": "equipment/schneider-electric-article-rel52003.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52003.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52032",
+      "name": "REL52032 — Easergy P3U20, 4L, 1U, 10DI/5DO, Uaux: 48-230V, DI: 24-230V, RS-485",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52032",
+      "recordPath": "equipment/schneider-electric-article-rel52032.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52032.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52034",
+      "name": "REL52034 — Easergy P3U20, 4L ringlug, 1U, 10DI/5DO, Uaux: 48-230V, DI: 24-230V, RS-485",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52034",
+      "recordPath": "equipment/schneider-electric-article-rel52034.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52034.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52038",
+      "name": "REL52038 — PowerLogic P3U20, 4L, 1U, 10DI/5DO, Uaux: 48-230V, DI: 110-230V, 2 x LC",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52038",
+      "recordPath": "equipment/schneider-electric-article-rel52038.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52038.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52047",
+      "name": "REL52047 — Easergy P3U30, 4L ringlug, 4U, 16DI/8DO, Uaux: 48-230V, DI: 24-230V, RS-485",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52047",
+      "recordPath": "equipment/schneider-electric-article-rel52047.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52047.json"
+    },
+    {
+      "id": "schneider-electric-article-rel53097",
+      "name": "REL53097 — generator protection relay, PowerLogic P3G32 6CT 3Io ringlug 4VT 6DI 9DO 24-48V DI24V RS485 RJ45 ANSI",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel53097",
+      "recordPath": "equipment/schneider-electric-article-rel53097.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel53097.json"
+    },
+    {
+      "id": "schneider-electric-article-rel53156",
+      "name": "REL53156 — generator protection relay, PowerLogic P3G30 3CT 2Io ringlug 4VT 24DI 21DO 24-48V DI24V RS232 RJ45 ANSI",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel53156",
+      "recordPath": "equipment/schneider-electric-article-rel53156.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel53156.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52102",
+      "name": "REL52102 — Easergy P3F30 110-230V 28DI 17DO 3CT 4VT 2Io 2RJ45 110V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52102",
+      "recordPath": "equipment/schneider-electric-article-rel52102.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52102.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52104",
+      "name": "REL52104 — PowerLogic P3F30 110-230V 22DI 13DO 3CT 4VT 2Io RS232 DI 220V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52104",
+      "recordPath": "equipment/schneider-electric-article-rel52104.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52104.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52109",
+      "name": "REL52109 — Easergy P3F30 110-230V 16DI 9DO 3CT 4VT 2Io RS232 RJ45 DI24V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52109",
+      "recordPath": "equipment/schneider-electric-article-rel52109.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52109.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52111",
+      "name": "REL52111 — PowerLogic P3F30 110-230V 16DI 9DO 4Arc 3CT 4VT 2Io 2RJ45 DI24V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52111",
+      "recordPath": "equipment/schneider-electric-article-rel52111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52111.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52112",
+      "name": "REL52112 — Easergy P3F30 110-230V 26DI 9DO 3CT 4VT 2Io 2RJ45 DI24V",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52112",
+      "recordPath": "equipment/schneider-electric-article-rel52112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52112.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52119",
+      "name": "REL52119 — Schneider Electric feeder protection relay",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52119",
+      "recordPath": "equipment/schneider-electric-article-rel52119.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52119.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-749m-01",
+      "name": "749M#01 — Schweitzer Engineering Laboratories (SEL) motor protection relay",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-749m-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-749m-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-749m-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-787-01",
+      "name": "787#01 — Schweitzer Engineering Laboratories (SEL) transformer protection relay",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-787-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-787-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-787-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-787-02",
+      "name": "787#02 — Schweitzer Engineering Laboratories (SEL) transformer protection relay",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-787-02",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-787-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-787-02.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-sel-311c-1",
+      "name": "SEL-311C-1 — SEL-311C Transmission Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-sel-311c-1",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-sel-311c-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-sel-311c-1.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-411l-01",
+      "name": "411L#01 — SEL-411L Advanced Line Differential Protection, Automation, and Control System",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-411l-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-411l-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-411l-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-411l-02",
+      "name": "411L#02 — SEL-411L Advanced Line Differential Protection, Automation, and Control System",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-411l-02",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-411l-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-411l-02.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-411l-03",
+      "name": "411L#03 — SEL-411L",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-411l-03",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-411l-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-411l-03.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-421-01",
+      "name": "421#01 — SEL-421",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-421-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-421-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-421-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-421-02",
+      "name": "421#02 — SEL-421",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-421-02",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-421-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-421-02.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-487v-01",
+      "name": "487V#01 — SEL-487V Capacitor Bank Protection, Automation, and Control System",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-487v-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-487v-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-487v-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-487v-02",
+      "name": "487V#02 — SEL-487V Capacitor Bank Protection, Automation, and Control System",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-487v-02",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-487v-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-487v-02.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-351a-01",
+      "name": "351A#01 — SEL-351A Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-351a-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-351a-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-351a-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-351a-02",
+      "name": "351A#02 — SEL-351A Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-351a-02",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-351a-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-351a-02.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-351s-01",
+      "name": "351S#01 — SEL-351S Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-351s-01",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-351s-01.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-351s-01.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-351s-02",
+      "name": "351S#02 — SEL-351S Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-351s-02",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-351s-02.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-351s-02.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-351s-03",
+      "name": "351S#03 — SEL-351S Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-351s-03",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-351s-03.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-351s-03.json"
+    },
+    {
+      "id": "schweitzer-engineering-laboratories-sel-article-351s-04",
+      "name": "351S#04 — SEL-351S Protection System",
+      "manufacturer": "Schweitzer Engineering Laboratories (SEL)",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schweitzer-engineering-laboratories-sel-article-351s-04",
+      "recordPath": "equipment/schweitzer-engineering-laboratories-sel-article-351s-04.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schweitzer-engineering-laboratories-sel-article-351s-04.json"
+    },
+    {
+      "id": "rittal-article-3530-000",
+      "name": "3530.000 — Bus-mounting fuse bases (3-pole)",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3530-000",
+      "recordPath": "equipment/rittal-article-3530-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3530-000.json"
+    },
+    {
+      "id": "rittal-article-3531-000",
+      "name": "3531.000 — Bus-mounting fuse bases (3-pole)",
+      "manufacturer": "Rittal",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/rittal-article-3531-000",
+      "recordPath": "equipment/rittal-article-3531-000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/rittal-article-3531-000.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431506",
+      "name": "LV431506 — trip unit MicroLogic 6.2 E for ComPact NSX 250 circuit breakers, electronic, rating 250A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431506",
+      "recordPath": "equipment/schneider-electric-article-lv431506.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431506.json"
+    },
+    {
+      "id": "schneider-electric-article-lv432112",
+      "name": "LV432112 — trip unit MicroLogic 6.3 E for ComPact NSX 400/630 circuit breakers, electronic, rating 400A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv432112",
+      "recordPath": "equipment/schneider-electric-article-lv432112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv432112.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431480",
+      "name": "LV431480 — trip unit MicroLogic 2.2 for ComPact NSX 250 circuit breakers, electronic, rating 250A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431480",
+      "recordPath": "equipment/schneider-electric-article-lv431480.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431480.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430515",
+      "name": "LV430515 — trip unit MicroLogic 6.2 A for ComPact NSX 160/250 circuit breakers, electronic, rating 160A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430515",
+      "recordPath": "equipment/schneider-electric-article-lv430515.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430515.json"
+    },
+    {
+      "id": "schneider-electric-article-lv430516",
+      "name": "LV430516 — trip unit MicroLogic 6.2 E for ComPact NSX 160/250 circuit breakers, electronic, rating 160A, 4 poles 4d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv430516",
+      "recordPath": "equipment/schneider-electric-article-lv430516.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv430516.json"
+    },
+    {
+      "id": "schneider-electric-article-lv431470",
+      "name": "LV431470 — trip unit MicroLogic 2.2 for ComPact NSX 250 circuit breakers, electronic, rating 250A, 3 poles 3d",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv431470",
+      "recordPath": "equipment/schneider-electric-article-lv431470.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv431470.json"
+    },
+    {
+      "id": "schneider-electric-article-c2535z250",
+      "name": "C2535Z250 — Elektronisches Auslösegerät MicroLogic 5.2 AZ 16 Hz 2/3 Netzschutz 250A 3P3D für Leistungsschalter ComPacT NSX250",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-c2535z250",
+      "recordPath": "equipment/schneider-electric-article-c2535z250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-c2535z250.json"
+    },
+    {
+      "id": "bender-article-b71016304",
+      "name": "B71016304 — ISOMETER IR423D4-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71016304",
+      "recordPath": "equipment/bender-article-b71016304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71016304.json"
+    },
+    {
+      "id": "bender-article-b71016304w",
+      "name": "B71016304W — ISOMETER IR423-D4W-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71016304w",
+      "recordPath": "equipment/bender-article-b71016304w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71016304w.json"
+    },
+    {
+      "id": "bender-article-b71016305",
+      "name": "B71016305 — ISOMETER IR423D4-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71016305",
+      "recordPath": "equipment/bender-article-b71016305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71016305.json"
+    },
+    {
+      "id": "bender-article-b71016305w",
+      "name": "B71016305W — ISOMETER IR423-D4W-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71016305w",
+      "recordPath": "equipment/bender-article-b71016305w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71016305w.json"
+    },
+    {
+      "id": "bender-article-b71016405",
+      "name": "B71016405 — ISOMETER IR420-D4-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71016405",
+      "recordPath": "equipment/bender-article-b71016405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71016405.json"
+    },
+    {
+      "id": "bender-article-b71016409",
+      "name": "B71016409 — ISOMETER IR420-D4-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71016409",
+      "recordPath": "equipment/bender-article-b71016409.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71016409.json"
+    },
+    {
+      "id": "bender-article-b71036402",
+      "name": "B71036402 — ISOMETER IR425-D4-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036402",
+      "recordPath": "equipment/bender-article-b71036402.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036402.json"
+    },
+    {
+      "id": "bender-article-b71036403",
+      "name": "B71036403 — ISOMETER IR425-D4-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036403",
+      "recordPath": "equipment/bender-article-b71036403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036403.json"
+    },
+    {
+      "id": "bender-article-b71037000w",
+      "name": "B71037000W — ISOMETER isoRW425-D4W-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71037000w",
+      "recordPath": "equipment/bender-article-b71037000w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71037000w.json"
+    },
+    {
+      "id": "bender-article-b71603000",
+      "name": "B71603000 — ISOMETER iso415R-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71603000",
+      "recordPath": "equipment/bender-article-b71603000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71603000.json"
+    },
+    {
+      "id": "bender-article-b72075301",
+      "name": "B72075301 — ISOMETER isoMED427P-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b72075301",
+      "recordPath": "equipment/bender-article-b72075301.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b72075301.json"
+    },
+    {
+      "id": "bender-article-b72075306",
+      "name": "B72075306 — ISOMETER isoMED427-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b72075306",
+      "recordPath": "equipment/bender-article-b72075306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b72075306.json"
+    },
+    {
+      "id": "bender-article-b72075307",
+      "name": "B72075307 — ISOMETER isoMED427P-PT",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b72075307",
+      "recordPath": "equipment/bender-article-b72075307.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b72075307.json"
+    },
+    {
+      "id": "bender-article-b81604000",
+      "name": "B81604000 — ISOMETER iso415R-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b81604000",
+      "recordPath": "equipment/bender-article-b81604000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b81604000.json"
+    },
+    {
+      "id": "bender-article-b91016304",
+      "name": "B91016304 — ISOMETER IR423D4-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91016304",
+      "recordPath": "equipment/bender-article-b91016304.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91016304.json"
+    },
+    {
+      "id": "bender-article-b91016304w",
+      "name": "B91016304W — ISOMETER IR423-D4W-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91016304w",
+      "recordPath": "equipment/bender-article-b91016304w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91016304w.json"
+    },
+    {
+      "id": "bender-article-b91016305",
+      "name": "B91016305 — ISOMETER IR423D4-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91016305",
+      "recordPath": "equipment/bender-article-b91016305.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91016305.json"
+    },
+    {
+      "id": "bender-article-b91016305w",
+      "name": "B91016305W — ISOMETER IR423-D4W-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91016305w",
+      "recordPath": "equipment/bender-article-b91016305w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91016305w.json"
+    },
+    {
+      "id": "bender-article-b91016405",
+      "name": "B91016405 — ISOMETER IR420-D4-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91016405",
+      "recordPath": "equipment/bender-article-b91016405.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91016405.json"
+    },
+    {
+      "id": "bender-article-b91016409",
+      "name": "B91016409 — ISOMETER IR420-D4-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91016409",
+      "recordPath": "equipment/bender-article-b91016409.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91016409.json"
+    },
+    {
+      "id": "bender-article-b91036402",
+      "name": "B91036402 — ISOMETER IR425-D4-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91036402",
+      "recordPath": "equipment/bender-article-b91036402.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91036402.json"
+    },
+    {
+      "id": "bender-article-b91036403",
+      "name": "B91036403 — ISOMETER IR425-D4-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91036403",
+      "recordPath": "equipment/bender-article-b91036403.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91036403.json"
+    },
+    {
+      "id": "bender-article-b91037000w",
+      "name": "B91037000W — ISOMETER isoRW425-D4W-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91037000w",
+      "recordPath": "equipment/bender-article-b91037000w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91037000w.json"
+    },
+    {
+      "id": "bender-article-b91067010",
+      "name": "B91067010 — ISOMETER iso685-D",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067010",
+      "recordPath": "equipment/bender-article-b91067010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067010.json"
+    },
+    {
+      "id": "bender-article-b91067010w",
+      "name": "B91067010W — ISOMETER iso685W-D",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067010w",
+      "recordPath": "equipment/bender-article-b91067010w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067010w.json"
+    },
+    {
+      "id": "bender-article-b91067210",
+      "name": "B91067210 — ISOMETER iso685-S + FP200",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067210",
+      "recordPath": "equipment/bender-article-b91067210.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067210.json"
+    },
+    {
+      "id": "bender-article-b91067210w",
+      "name": "B91067210W — ISOMETER iso685W-S + FP200",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067210w",
+      "recordPath": "equipment/bender-article-b91067210w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067210w.json"
+    },
+    {
+      "id": "bender-article-b913033",
+      "name": "B913033 — AGH520S",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b913033",
+      "recordPath": "equipment/bender-article-b913033.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b913033.json"
+    },
+    {
+      "id": "bender-article-b913055",
+      "name": "B913055 — AGH676S-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b913055",
+      "recordPath": "equipment/bender-article-b913055.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b913055.json"
+    },
+    {
+      "id": "bender-article-b914013",
+      "name": "B914013 — AGH204S-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b914013",
+      "recordPath": "equipment/bender-article-b914013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b914013.json"
+    },
+    {
+      "id": "bender-article-b92075301",
+      "name": "B92075301 — ISOMETER isoMED427P-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b92075301",
+      "recordPath": "equipment/bender-article-b92075301.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b92075301.json"
+    },
+    {
+      "id": "bender-article-b92075306",
+      "name": "B92075306 — ISOMETER isoMED427-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b92075306",
+      "recordPath": "equipment/bender-article-b92075306.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b92075306.json"
+    },
+    {
+      "id": "bender-article-b92075307",
+      "name": "B92075307 — ISOMETER isoMED427P-PT",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b92075307",
+      "recordPath": "equipment/bender-article-b92075307.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b92075307.json"
+    },
+    {
+      "id": "bender-article-b98018006",
+      "name": "B98018006 — AGH150W-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98018006",
+      "recordPath": "equipment/bender-article-b98018006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98018006.json"
+    },
+    {
+      "id": "bender-article-b91067012w",
+      "name": "B91067012W — ISOMETER isoRW685W-D",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067012w",
+      "recordPath": "equipment/bender-article-b91067012w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067012w.json"
+    },
+    {
+      "id": "bender-article-b91067014",
+      "name": "B91067014 — ISOMETER isoNAV685-D",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067014",
+      "recordPath": "equipment/bender-article-b91067014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067014.json"
+    },
+    {
+      "id": "bender-article-b91067020",
+      "name": "B91067020 — ISOMETER iso685-D-B",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067020",
+      "recordPath": "equipment/bender-article-b91067020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067020.json"
+    },
+    {
+      "id": "bender-article-b91067020w",
+      "name": "B91067020W — ISOMETER iso685W-D-B",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067020w",
+      "recordPath": "equipment/bender-article-b91067020w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067020w.json"
+    },
+    {
+      "id": "bender-article-b91067022w",
+      "name": "B91067022W — ISOMETER isoRW685W-D-B",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067022w",
+      "recordPath": "equipment/bender-article-b91067022w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067022w.json"
+    },
+    {
+      "id": "bender-article-b91067024",
+      "name": "B91067024 — ISOMETER isoNAV685-D-B",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067024",
+      "recordPath": "equipment/bender-article-b91067024.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067024.json"
+    },
+    {
+      "id": "bender-article-b91067025w",
+      "name": "B91067025W — isoHR685W-D-I-B",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067025w",
+      "recordPath": "equipment/bender-article-b91067025w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067025w.json"
+    },
+    {
+      "id": "bender-article-b91067030",
+      "name": "B91067030 — iso685-D-P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067030",
+      "recordPath": "equipment/bender-article-b91067030.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067030.json"
+    },
+    {
+      "id": "bender-article-b91067030w",
+      "name": "B91067030W — iso685W-D-P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067030w",
+      "recordPath": "equipment/bender-article-b91067030w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067030w.json"
+    },
+    {
+      "id": "bender-article-b91067220",
+      "name": "B91067220 — iso685-S-B + FP200",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067220",
+      "recordPath": "equipment/bender-article-b91067220.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067220.json"
+    },
+    {
+      "id": "bender-article-b91067220w",
+      "name": "B91067220W — iso685W-S-B + FP200",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067220w",
+      "recordPath": "equipment/bender-article-b91067220w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067220w.json"
+    },
+    {
+      "id": "bender-article-b91067225w",
+      "name": "B91067225W — isoHR685W-S-I-B + FP200W",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067225w",
+      "recordPath": "equipment/bender-article-b91067225w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067225w.json"
+    },
+    {
+      "id": "bender-article-b91067230",
+      "name": "B91067230 — iso685-S-P + FP200",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067230",
+      "recordPath": "equipment/bender-article-b91067230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067230.json"
+    },
+    {
+      "id": "bender-article-b91067230w",
+      "name": "B91067230W — iso685W-S-P + FP200W",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91067230w",
+      "recordPath": "equipment/bender-article-b91067230w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91067230w.json"
+    },
+    {
+      "id": "bender-article-b91080201",
+      "name": "B91080201 — EDS440-S-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91080201",
+      "recordPath": "equipment/bender-article-b91080201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91080201.json"
+    },
+    {
+      "id": "bender-article-b91080201w",
+      "name": "B91080201W — EDS440W-S-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91080201w",
+      "recordPath": "equipment/bender-article-b91080201w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91080201w.json"
+    },
+    {
+      "id": "bender-article-b91080202",
+      "name": "B91080202 — EDS440-L-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91080202",
+      "recordPath": "equipment/bender-article-b91080202.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91080202.json"
+    },
+    {
+      "id": "bender-article-b91080202w",
+      "name": "B91080202W — EDS440W-L-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91080202w",
+      "recordPath": "equipment/bender-article-b91080202w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91080202w.json"
+    },
+    {
+      "id": "bender-article-b91080204",
+      "name": "B91080204 — EDS441-S-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91080204",
+      "recordPath": "equipment/bender-article-b91080204.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91080204.json"
+    },
+    {
+      "id": "bender-article-b91080204w",
+      "name": "B91080204W — EDS441W-S-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91080204w",
+      "recordPath": "equipment/bender-article-b91080204w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91080204w.json"
+    },
+    {
+      "id": "bender-article-b91080205",
+      "name": "B91080205 — EDS441-L-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91080205",
+      "recordPath": "equipment/bender-article-b91080205.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91080205.json"
+    },
+    {
+      "id": "bender-article-b91080205w",
+      "name": "B91080205W — EDS441W-L-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91080205w",
+      "recordPath": "equipment/bender-article-b91080205w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91080205w.json"
+    },
+    {
+      "id": "bender-article-b91080207",
+      "name": "B91080207 — EDS441-LAB-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91080207",
+      "recordPath": "equipment/bender-article-b91080207.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91080207.json"
+    },
+    {
+      "id": "bender-article-b91080207w",
+      "name": "B91080207W — EDS441W-LAB-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91080207w",
+      "recordPath": "equipment/bender-article-b91080207w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91080207w.json"
+    },
+    {
+      "id": "bender-article-b91065603",
+      "name": "B91065603 — isoPV1685RTU-425",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065603",
+      "recordPath": "equipment/bender-article-b91065603.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065603.json"
+    },
+    {
+      "id": "bender-article-b91065604",
+      "name": "B91065604 — isoPV1685P-425",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065604",
+      "recordPath": "equipment/bender-article-b91065604.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065604.json"
+    },
+    {
+      "id": "bender-article-b91065802",
+      "name": "B91065802 — iso1685DP-425",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065802",
+      "recordPath": "equipment/bender-article-b91065802.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065802.json"
+    },
+    {
+      "id": "bender-article-b91065803",
+      "name": "B91065803 — isoLR1685DP-325",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065803",
+      "recordPath": "equipment/bender-article-b91065803.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065803.json"
+    },
+    {
+      "id": "bender-article-b91065805",
+      "name": "B91065805 — isoHV1685D-425",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065805",
+      "recordPath": "equipment/bender-article-b91065805.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065805.json"
+    },
+    {
+      "id": "bender-article-b91065806w",
+      "name": "B91065806W — isoHR1685DW-925",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065806w",
+      "recordPath": "equipment/bender-article-b91065806w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065806w.json"
+    },
+    {
+      "id": "bender-article-b91065808",
+      "name": "B91065808 — isoPV1685DP-425",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065808",
+      "recordPath": "equipment/bender-article-b91065808.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065808.json"
+    },
+    {
+      "id": "bender-article-b71016407",
+      "name": "B71016407 — IR420-D6-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71016407",
+      "recordPath": "equipment/bender-article-b71016407.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71016407.json"
+    },
+    {
+      "id": "bender-article-b71016415",
+      "name": "B71016415 — IR420-D6-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71016415",
+      "recordPath": "equipment/bender-article-b71016415.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71016415.json"
+    },
+    {
+      "id": "bender-article-b71036303",
+      "name": "B71036303 — isoPV425-D4 with AGH420",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036303",
+      "recordPath": "equipment/bender-article-b71036303.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036303.json"
+    },
+    {
+      "id": "bender-article-b71036320",
+      "name": "B71036320 — isoUG425-D4-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036320",
+      "recordPath": "equipment/bender-article-b71036320.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036320.json"
+    },
+    {
+      "id": "bender-article-b71036325",
+      "name": "B71036325 — isoGEN423-D4-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036325",
+      "recordPath": "equipment/bender-article-b71036325.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036325.json"
+    },
+    {
+      "id": "bender-article-b71036325w",
+      "name": "B71036325W — isoGEN423-D4W-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036325w",
+      "recordPath": "equipment/bender-article-b71036325w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036325w.json"
+    },
+    {
+      "id": "bender-article-b71037020",
+      "name": "B71037020 — isoES425-D4-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71037020",
+      "recordPath": "equipment/bender-article-b71037020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71037020.json"
+    },
+    {
+      "id": "bender-article-b72075300",
+      "name": "B72075300 — IR427-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b72075300",
+      "recordPath": "equipment/bender-article-b72075300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b72075300.json"
+    },
+    {
+      "id": "bender-article-b81625521",
+      "name": "B81625521 — isoMED527-L-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b81625521",
+      "recordPath": "equipment/bender-article-b81625521.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b81625521.json"
+    },
+    {
+      "id": "bender-article-b81625524",
+      "name": "B81625524 — isoMED527-L-2 with function module A",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b81625524",
+      "recordPath": "equipment/bender-article-b81625524.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b81625524.json"
+    },
+    {
+      "id": "bender-article-b81674000",
+      "name": "B81674000 — isoGEN413R-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b81674000",
+      "recordPath": "equipment/bender-article-b81674000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b81674000.json"
+    },
+    {
+      "id": "bender-article-b91016407",
+      "name": "B91016407 — IR420-D6-2, screw-type",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91016407",
+      "recordPath": "equipment/bender-article-b91016407.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91016407.json"
+    },
+    {
+      "id": "bender-article-b91016415",
+      "name": "B91016415 — IR420-D6-1, screw-type",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91016415",
+      "recordPath": "equipment/bender-article-b91016415.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91016415.json"
+    },
+    {
+      "id": "bender-article-b91036303",
+      "name": "B91036303 — isoPV425-D4 with AGH420, screw-type",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91036303",
+      "recordPath": "equipment/bender-article-b91036303.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91036303.json"
+    },
+    {
+      "id": "bender-article-b91065130w",
+      "name": "B91065130W — isoPV-327",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065130w",
+      "recordPath": "equipment/bender-article-b91065130w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065130w.json"
+    },
+    {
+      "id": "bender-article-b91065131w",
+      "name": "B91065131W — isoPV-335",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065131w",
+      "recordPath": "equipment/bender-article-b91065131w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065131w.json"
+    },
+    {
+      "id": "bender-article-b91065132w",
+      "name": "B91065132W — isoPV-327 with AGH-PV",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065132w",
+      "recordPath": "equipment/bender-article-b91065132w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065132w.json"
+    },
+    {
+      "id": "bender-article-b91065133w",
+      "name": "B91065133W — isoPV-335 with AGH-PV",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065133w",
+      "recordPath": "equipment/bender-article-b91065133w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065133w.json"
+    },
+    {
+      "id": "bender-article-b915576",
+      "name": "B915576 — AGH150W",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b915576",
+      "recordPath": "equipment/bender-article-b915576.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b915576.json"
+    },
+    {
+      "id": "bender-article-b92075300",
+      "name": "B92075300 — IR427-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b92075300",
+      "recordPath": "equipment/bender-article-b92075300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b92075300.json"
+    },
+    {
+      "id": "bender-article-b95100201",
+      "name": "B95100201 — MK7",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b95100201",
+      "recordPath": "equipment/bender-article-b95100201.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b95100201.json"
+    },
+    {
+      "id": "bender-article-b71036324",
+      "name": "B71036324 — isoBAT425-D4-4",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036324",
+      "recordPath": "equipment/bender-article-b71036324.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036324.json"
+    },
+    {
+      "id": "bender-article-b71036326",
+      "name": "B71036326 — ZE420",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036326",
+      "recordPath": "equipment/bender-article-b71036326.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036326.json"
+    },
+    {
+      "id": "bender-article-b71036327",
+      "name": "B71036327 — isoBAT425-D4-4 with ZE420",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036327",
+      "recordPath": "equipment/bender-article-b71036327.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036327.json"
+    },
+    {
+      "id": "bender-article-b71036501",
+      "name": "B71036501 — isoHV425-D4-4 with AGH422",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036501",
+      "recordPath": "equipment/bender-article-b71036501.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036501.json"
+    },
+    {
+      "id": "bender-article-b71036501w",
+      "name": "B71036501W — isoHV425W-D4-4 with AGH422W",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036501w",
+      "recordPath": "equipment/bender-article-b71036501w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036501w.json"
+    },
+    {
+      "id": "bender-article-b71036503",
+      "name": "B71036503 — isoHV425-D4M-4 with AGH422",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036503",
+      "recordPath": "equipment/bender-article-b71036503.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036503.json"
+    },
+    {
+      "id": "bender-article-b71036503w",
+      "name": "B71036503W — isoHV425W-D4M-4 with AGH422W",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b71036503w",
+      "recordPath": "equipment/bender-article-b71036503w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b71036503w.json"
+    },
+    {
+      "id": "bender-article-b91065120",
+      "name": "B91065120 — IRDH275BM-7",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065120",
+      "recordPath": "equipment/bender-article-b91065120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065120.json"
+    },
+    {
+      "id": "bender-article-b91065700w",
+      "name": "B91065700W — isoLR275-327",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065700w",
+      "recordPath": "equipment/bender-article-b91065700w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065700w.json"
+    },
+    {
+      "id": "bender-article-b91065701w",
+      "name": "B91065701W — isoLR275-335",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065701w",
+      "recordPath": "equipment/bender-article-b91065701w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065701w.json"
+    },
+    {
+      "id": "bender-article-b91065702w",
+      "name": "B91065702W — isoLR275-327 + AGH-LR-3",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065702w",
+      "recordPath": "equipment/bender-article-b91065702w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065702w.json"
+    },
+    {
+      "id": "bender-article-b91065703w",
+      "name": "B91065703W — isoLR275-335 + AGH-LR",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b91065703w",
+      "recordPath": "equipment/bender-article-b91065703w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b91065703w.json"
+    },
+    {
+      "id": "bender-article-b913058",
+      "name": "B913058 — AGH675S-7MV15-500",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b913058",
+      "recordPath": "equipment/bender-article-b913058.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b913058.json"
+    },
+    {
+      "id": "bender-article-b913060",
+      "name": "B913060 — AGH675S-7-500",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b913060",
+      "recordPath": "equipment/bender-article-b913060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b913060.json"
+    },
+    {
+      "id": "bender-article-b913061",
+      "name": "B913061 — AGH675S-7-2000",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b913061",
+      "recordPath": "equipment/bender-article-b913061.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b913061.json"
+    },
+    {
+      "id": "bender-article-b98039022w",
+      "name": "B98039022W — AGH-LR-3",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b98039022w",
+      "recordPath": "equipment/bender-article-b98039022w.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b98039022w.json"
+    },
+    {
+      "id": "bender-article-b74014001",
+      "name": "B74014001 — RCM420-D-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b74014001",
+      "recordPath": "equipment/bender-article-b74014001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b74014001.json"
+    },
+    {
+      "id": "bender-article-b74014002",
+      "name": "B74014002 — RCM420-D-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b74014002",
+      "recordPath": "equipment/bender-article-b74014002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b74014002.json"
+    },
+    {
+      "id": "bender-article-b74043001",
+      "name": "B74043001 — RCMA420-D-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b74043001",
+      "recordPath": "equipment/bender-article-b74043001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b74043001.json"
+    },
+    {
+      "id": "bender-article-b74043002",
+      "name": "B74043002 — RCMA420-D-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b74043002",
+      "recordPath": "equipment/bender-article-b74043002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b74043002.json"
+    },
+    {
+      "id": "bender-article-b74043023",
+      "name": "B74043023 — RCMA423-D-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b74043023",
+      "recordPath": "equipment/bender-article-b74043023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b74043023.json"
+    },
+    {
+      "id": "bender-article-b74043025",
+      "name": "B74043025 — LINETRAXX RCMA423-D-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b74043025",
+      "recordPath": "equipment/bender-article-b74043025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b74043025.json"
+    },
+    {
+      "id": "bender-article-b74043100",
+      "name": "B74043100 — RCMB301",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b74043100",
+      "recordPath": "equipment/bender-article-b74043100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b74043100.json"
+    },
+    {
+      "id": "bender-article-b74043160",
+      "name": "B74043160 — LINETRAXX RCMB330",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b74043160",
+      "recordPath": "equipment/bender-article-b74043160.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b74043160.json"
+    },
+    {
+      "id": "bender-article-b78120013",
+      "name": "B78120013 — CTUB102-CTBC35",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120013",
+      "recordPath": "equipment/bender-article-b78120013.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120013.json"
+    },
+    {
+      "id": "bender-article-b78120014",
+      "name": "B78120014 — CTUB101-CTBC60",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120014",
+      "recordPath": "equipment/bender-article-b78120014.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120014.json"
+    },
+    {
+      "id": "bender-article-b78120015",
+      "name": "B78120015 — CTUB102-CTBC60",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120015",
+      "recordPath": "equipment/bender-article-b78120015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120015.json"
+    },
+    {
+      "id": "bender-article-b78120016",
+      "name": "B78120016 — CTUB101-CTBC120",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120016",
+      "recordPath": "equipment/bender-article-b78120016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120016.json"
+    },
+    {
+      "id": "bender-article-b78120017",
+      "name": "B78120017 — CTUB102-CTBC120",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120017",
+      "recordPath": "equipment/bender-article-b78120017.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120017.json"
+    },
+    {
+      "id": "bender-article-b78120018",
+      "name": "B78120018 — CTUB101-CTBC210",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120018",
+      "recordPath": "equipment/bender-article-b78120018.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120018.json"
+    },
+    {
+      "id": "bender-article-b78120019",
+      "name": "B78120019 — CTUB102-CTBC210",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120019",
+      "recordPath": "equipment/bender-article-b78120019.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120019.json"
+    },
+    {
+      "id": "bender-article-b78120020",
+      "name": "B78120020 — CTUB101-CTBC20P",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b78120020",
+      "recordPath": "equipment/bender-article-b78120020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b78120020.json"
+    },
+    {
+      "id": "bender-article-b84604040",
+      "name": "B84604040 — LINETRAXX SmartDetect RCMS410",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b84604040",
+      "recordPath": "equipment/bender-article-b84604040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b84604040.json"
+    },
+    {
+      "id": "bender-article-b84604041",
+      "name": "B84604041 — LINETRAXX SmartDetect RCMS410",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b84604041",
+      "recordPath": "equipment/bender-article-b84604041.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b84604041.json"
+    },
+    {
+      "id": "bender-article-b84604042",
+      "name": "B84604042 — LINETRAXX SmartDetect RCMS410",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b84604042",
+      "recordPath": "equipment/bender-article-b84604042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b84604042.json"
+    },
+    {
+      "id": "bender-article-b84605040",
+      "name": "B84605040 — LINETRAXX SmartDetect RCMS425-L",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b84605040",
+      "recordPath": "equipment/bender-article-b84605040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b84605040.json"
+    },
+    {
+      "id": "bender-article-b84605041",
+      "name": "B84605041 — LINETRAXX SmartDetect RCMS425-L",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b84605041",
+      "recordPath": "equipment/bender-article-b84605041.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b84605041.json"
+    },
+    {
+      "id": "bender-article-b84605042",
+      "name": "B84605042 — LINETRAXX SmartDetect RCMS425-L",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b84605042",
+      "recordPath": "equipment/bender-article-b84605042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b84605042.json"
+    },
+    {
+      "id": "bender-article-b84606040",
+      "name": "B84606040 — LINETRAXX SmartDetect RCMS425-D",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b84606040",
+      "recordPath": "equipment/bender-article-b84606040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b84606040.json"
+    },
+    {
+      "id": "bender-article-b84606041",
+      "name": "B84606041 — LINETRAXX® SmartDetect RCMS425-D",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b84606041",
+      "recordPath": "equipment/bender-article-b84606041.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b84606041.json"
+    },
+    {
+      "id": "bender-article-b84606042",
+      "name": "B84606042 — LINETRAXX® SmartDetect RCMS425-D",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b84606042",
+      "recordPath": "equipment/bender-article-b84606042.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b84606042.json"
+    },
+    {
+      "id": "bender-article-b94014001",
+      "name": "B94014001 — RCM420-D-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94014001",
+      "recordPath": "equipment/bender-article-b94014001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94014001.json"
+    },
+    {
+      "id": "bender-article-b94014002",
+      "name": "B94014002 — RCM420-D-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94014002",
+      "recordPath": "equipment/bender-article-b94014002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94014002.json"
+    },
+    {
+      "id": "bender-article-b94043001",
+      "name": "B94043001 — RCMA420-D-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94043001",
+      "recordPath": "equipment/bender-article-b94043001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94043001.json"
+    },
+    {
+      "id": "bender-article-b94043002",
+      "name": "B94043002 — RCMA420-D-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94043002",
+      "recordPath": "equipment/bender-article-b94043002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94043002.json"
+    },
+    {
+      "id": "bender-article-b94043023",
+      "name": "B94043023 — RCMA423-D-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94043023",
+      "recordPath": "equipment/bender-article-b94043023.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94043023.json"
+    },
+    {
+      "id": "bender-article-b94043025",
+      "name": "B94043025 — RCMA423-D-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94043025",
+      "recordPath": "equipment/bender-article-b94043025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94043025.json"
+    },
+    {
+      "id": "bender-article-b94053005",
+      "name": "B94053005 — RCMS490-D-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94053005",
+      "recordPath": "equipment/bender-article-b94053005.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94053005.json"
+    },
+    {
+      "id": "bender-article-b94053006",
+      "name": "B94053006 — RCMS490-D-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94053006",
+      "recordPath": "equipment/bender-article-b94053006.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94053006.json"
+    },
+    {
+      "id": "bender-article-b94053007",
+      "name": "B94053007 — RCMS490-L-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94053007",
+      "recordPath": "equipment/bender-article-b94053007.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94053007.json"
+    },
+    {
+      "id": "bender-article-b94053008",
+      "name": "B94053008 — RCMS490-L-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94053008",
+      "recordPath": "equipment/bender-article-b94053008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94053008.json"
+    },
+    {
+      "id": "bender-article-b94053011",
+      "name": "B94053011 — RCMS490-D4-1",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94053011",
+      "recordPath": "equipment/bender-article-b94053011.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94053011.json"
+    },
+    {
+      "id": "bender-article-b94053012",
+      "name": "B94053012 — RCMS490-D4-2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94053012",
+      "recordPath": "equipment/bender-article-b94053012.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94053012.json"
+    },
+    {
+      "id": "bender-article-b95100001",
+      "name": "B95100001 — COMTRAXX MK2430-11",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b95100001",
+      "recordPath": "equipment/bender-article-b95100001.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b95100001.json"
+    },
+    {
+      "id": "bender-article-b95100002",
+      "name": "B95100002 — COMTRAXX MK2430-12",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b95100002",
+      "recordPath": "equipment/bender-article-b95100002.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b95100002.json"
+    },
+    {
+      "id": "ge-vernova-article-b30",
+      "name": "Multilin B30",
+      "manufacturer": "GE Vernova",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-b30",
+      "recordPath": "equipment/ge-vernova-article-b30.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-b30.json"
+    },
+    {
+      "id": "schneider-electric-article-lv833982",
+      "name": "LV833982 — Sensor plug, MasterPact MTZ2 with MicroLogic X, 2000A rating",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv833982",
+      "recordPath": "equipment/schneider-electric-article-lv833982.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv833982.json"
+    },
+    {
+      "id": "schneider-electric-article-lv833983",
+      "name": "LV833983 — Sensor plug, MasterPact MTZ2 with MicroLogic X, 2500A rating",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv833983",
+      "recordPath": "equipment/schneider-electric-article-lv833983.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv833983.json"
+    },
+    {
+      "id": "schneider-electric-article-lv833984",
+      "name": "LV833984 — Sensor plug, MasterPact MTZ2 with MicroLogic X, 3200A rating",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv833984",
+      "recordPath": "equipment/schneider-electric-article-lv833984.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv833984.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847820",
+      "name": "LV847820 — Sensor plug, MasterPact MTZ2 with MicroLogic X, 4000A rating",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847820",
+      "recordPath": "equipment/schneider-electric-article-lv847820.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847820.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847821",
+      "name": "LV847821 — Sensor plug, MasterPact MTZ3 with MicroLogic X, 2000A rating",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847821",
+      "recordPath": "equipment/schneider-electric-article-lv847821.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847821.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847822",
+      "name": "LV847822 — Sensor plug, MasterPact MTZ3 with MicroLogic X, 2500A rating",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847822",
+      "recordPath": "equipment/schneider-electric-article-lv847822.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847822.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847823",
+      "name": "LV847823 — Sensor plug, MasterPact MTZ3 with MicroLogic X, 3200A rating",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847823",
+      "recordPath": "equipment/schneider-electric-article-lv847823.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847823.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847824",
+      "name": "LV847824 — Sensor plug, MasterPact MTZ3 with MicroLogic X, 4000A rating",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847824",
+      "recordPath": "equipment/schneider-electric-article-lv847824.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847824.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847825",
+      "name": "LV847825 — Sensor plug, MasterPact MTZ3 with MicroLogic X, 5000A rating",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847825",
+      "recordPath": "equipment/schneider-electric-article-lv847825.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847825.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847826",
+      "name": "LV847826 — Sensor plug, MasterPact MTZ3 with MicroLogic X, 6300A rating",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847826",
+      "recordPath": "equipment/schneider-electric-article-lv847826.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847826.json"
+    },
+    {
+      "id": "schneider-electric-article-lv848825",
+      "name": "LV848825 — Sensor plug, MasterPact MTZ2 with MicroLogic X, 3000A rating",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv848825",
+      "recordPath": "equipment/schneider-electric-article-lv848825.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv848825.json"
+    },
+    {
+      "id": "schneider-electric-article-lv847604fs",
+      "name": "LV847604FS — Micrologic 7.0 X",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv847604fs",
+      "recordPath": "equipment/schneider-electric-article-lv847604fs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv847604fs.json"
+    },
+    {
+      "id": "schneider-electric-article-s33575",
+      "name": "S33575 — Circuit breaker accessory, PowerPacT P, neutral current transformers, 250A sensor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-s33575",
+      "recordPath": "equipment/schneider-electric-article-s33575.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-s33575.json"
+    },
+    {
+      "id": "schneider-electric-article-s33576",
+      "name": "S33576 — Circuit breaker accessory, PowerPacT P, neutral current transformer, 400A to 1600A sensor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-s33576",
+      "recordPath": "equipment/schneider-electric-article-s33576.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-s33576.json"
+    },
+    {
+      "id": "schneider-electric-article-s34036",
+      "name": "S34036 — Neutral current transformer, PowerPacT R, 400 to 1600A sensor",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-s34036",
+      "recordPath": "equipment/schneider-electric-article-s34036.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-s34036.json"
+    },
+    {
+      "id": "schneider-electric-article-s429521",
+      "name": "S429521 — Circuit breaker accessory, PowerPacT H, Micrologic, external neutral current transformer, ENCT, 60A to 100A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-s429521",
+      "recordPath": "equipment/schneider-electric-article-s429521.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-s429521.json"
+    },
+    {
+      "id": "schneider-electric-article-s432575",
+      "name": "S432575 — Circuit breaker accessory, PowerPacT L, MicroLogic, external neutral current transformer, ENCT, 400A to 600A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-s432575",
+      "recordPath": "equipment/schneider-electric-article-s432575.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-s432575.json"
+    },
+    {
+      "id": "schneider-electric-article-s48891",
+      "name": "S48891 — Protection accessory, MasterPacT NW, restraint interface module, modified differential ground fault, RIM",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-s48891",
+      "recordPath": "equipment/schneider-electric-article-s48891.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-s48891.json"
+    },
+    {
+      "id": "schneider-electric-article-s48896",
+      "name": "S48896 — Neutral current transformer, PowerPacT R, 2000A sensor, MasterPacT with oversized neutral protection, 1200 to 1250A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-s48896",
+      "recordPath": "equipment/schneider-electric-article-s48896.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-s48896.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52001r",
+      "name": "REL52001R — Universal protection relay, PowerLogic P3U",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52001r",
+      "recordPath": "equipment/schneider-electric-article-rel52001r.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52001r.json"
+    }
+  ]
+}

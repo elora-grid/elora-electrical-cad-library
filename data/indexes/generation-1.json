@@ -1035,6 +1035,985 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/panasonic-article-fc-h99pgd1p",
       "recordPath": "equipment/panasonic-article-fc-h99pgd1p.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/panasonic-article-fc-h99pgd1p.json"
+    },
+    {
+      "id": "woodward-article-8440-1934",
+      "name": "8440-1934 — easYgen-3500-5/P1",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-1934",
+      "recordPath": "equipment/woodward-article-8440-1934.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-1934.json"
+    },
+    {
+      "id": "woodward-article-8440-1935",
+      "name": "8440-1935 — easYgen-3500-1/P1",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-1935",
+      "recordPath": "equipment/woodward-article-8440-1935.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-1935.json"
+    },
+    {
+      "id": "woodward-article-8440-1936",
+      "name": "8440-1936 — easYgen-3500-5/P2",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-1936",
+      "recordPath": "equipment/woodward-article-8440-1936.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-1936.json"
+    },
+    {
+      "id": "woodward-article-8440-1937",
+      "name": "8440-1937 — easYgen-3500-1/P2",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-1937",
+      "recordPath": "equipment/woodward-article-8440-1937.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-1937.json"
+    },
+    {
+      "id": "woodward-article-8440-1945",
+      "name": "8440-1945 — easYgen-3000",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-1945",
+      "recordPath": "equipment/woodward-article-8440-1945.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-1945.json"
+    },
+    {
+      "id": "woodward-article-8440-1956",
+      "name": "8440-1956 — easYgen-3000",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-1956",
+      "recordPath": "equipment/woodward-article-8440-1956.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-1956.json"
+    },
+    {
+      "id": "woodward-article-8440-2044",
+      "name": "8440-2044 — easYgen-3400-1/P1-MARINE",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2044",
+      "recordPath": "equipment/woodward-article-8440-2044.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2044.json"
+    },
+    {
+      "id": "woodward-article-8440-2045",
+      "name": "8440-2045 — easYgen-3400-5/P1-MARINE",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2045",
+      "recordPath": "equipment/woodward-article-8440-2045.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2045.json"
+    },
+    {
+      "id": "woodward-article-8440-2046",
+      "name": "8440-2046 — easYgen-3500-1/P1-MARINE",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2046",
+      "recordPath": "equipment/woodward-article-8440-2046.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2046.json"
+    },
+    {
+      "id": "woodward-article-8440-2047",
+      "name": "8440-2047 — easYgen-3500-5/P1-MARINE",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2047",
+      "recordPath": "equipment/woodward-article-8440-2047.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2047.json"
+    },
+    {
+      "id": "woodward-article-8440-2049",
+      "name": "8440-2049 — easYgen-3200-1/P1",
+      "manufacturer": "Woodward",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/woodward-article-8440-2049",
+      "recordPath": "equipment/woodward-article-8440-2049.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/woodward-article-8440-2049.json"
+    },
+    {
+      "id": "generac-industrial-article-sd010",
+      "name": "SD010 | 2.2L | 10 kW",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd010",
+      "recordPath": "equipment/generac-industrial-article-sd010.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd010.json"
+    },
+    {
+      "id": "generac-industrial-article-sd010na",
+      "name": "SD010NA — Stationary Generator | 10kW | Diesel | 2.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd010na",
+      "recordPath": "equipment/generac-industrial-article-sd010na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd010na.json"
+    },
+    {
+      "id": "generac-industrial-article-sd010t",
+      "name": "SD010T — Stationary Generator | 10kW | Diesel | 2.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd010t",
+      "recordPath": "equipment/generac-industrial-article-sd010t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd010t.json"
+    },
+    {
+      "id": "generac-industrial-article-sd015",
+      "name": "SD015 | 2.2L | 15 kW",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd015",
+      "recordPath": "equipment/generac-industrial-article-sd015.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd015.json"
+    },
+    {
+      "id": "generac-industrial-article-sd015na",
+      "name": "SD015NA — Stationary Generator | 15kW | Diesel | 2.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd015na",
+      "recordPath": "equipment/generac-industrial-article-sd015na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd015na.json"
+    },
+    {
+      "id": "generac-industrial-article-sd015t",
+      "name": "SD015T — Stationary Generator | 15kW | Diesel | 2.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd015t",
+      "recordPath": "equipment/generac-industrial-article-sd015t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd015t.json"
+    },
+    {
+      "id": "generac-industrial-article-sd020",
+      "name": "SD020 | 2.2L | 20 kW",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd020",
+      "recordPath": "equipment/generac-industrial-article-sd020.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd020.json"
+    },
+    {
+      "id": "generac-industrial-article-sd020na",
+      "name": "SD020NA — Stationary Generator | 20kW | Diesel | 2.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd020na",
+      "recordPath": "equipment/generac-industrial-article-sd020na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd020na.json"
+    },
+    {
+      "id": "generac-industrial-article-sd025t",
+      "name": "SD025T — Stationary Generator | 25kW | Diesel | 2.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd025t",
+      "recordPath": "equipment/generac-industrial-article-sd025t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd025t.json"
+    },
+    {
+      "id": "generac-industrial-article-sd030t",
+      "name": "SD030T — Stationary Generator | 30kW | Diesel | 2.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd030t",
+      "recordPath": "equipment/generac-industrial-article-sd030t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd030t.json"
+    },
+    {
+      "id": "generac-industrial-article-sg035",
+      "name": "SG035 — Stationary Generator | 35kW | Gaseous | 4.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg035",
+      "recordPath": "equipment/generac-industrial-article-sg035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg035.json"
+    },
+    {
+      "id": "generac-industrial-article-sg040",
+      "name": "SG040 — Stationary Generator | 40kW | Gaseous | 4.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg040",
+      "recordPath": "equipment/generac-industrial-article-sg040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg040.json"
+    },
+    {
+      "id": "generac-industrial-article-sg045",
+      "name": "SG045 — Stationary Generator | 45kW | Gaseous | 4.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg045",
+      "recordPath": "equipment/generac-industrial-article-sg045.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg045.json"
+    },
+    {
+      "id": "generac-industrial-article-sg050na",
+      "name": "SG050NA — Stationary Generator | 50kW | Gaseous | 4.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg050na",
+      "recordPath": "equipment/generac-industrial-article-sg050na.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg050na.json"
+    },
+    {
+      "id": "generac-industrial-article-sg050t",
+      "name": "SG050T — Stationary Generator | 50kW | Gaseous | 4.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg050t",
+      "recordPath": "equipment/generac-industrial-article-sg050t.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg050t.json"
+    },
+    {
+      "id": "generac-industrial-article-sg060",
+      "name": "SG060 — Stationary Generator | 60kW | Gaseous | 4.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg060",
+      "recordPath": "equipment/generac-industrial-article-sg060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg060.json"
+    },
+    {
+      "id": "generac-industrial-article-sd060",
+      "name": "SD060 — Stationary Generator | 60kW | Diesel | 4.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd060",
+      "recordPath": "equipment/generac-industrial-article-sd060.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd060.json"
+    },
+    {
+      "id": "generac-industrial-article-md1250",
+      "name": "MD1250 — Stationary Generator | 1250kW | Diesel | 46.0L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-md1250",
+      "recordPath": "equipment/generac-industrial-article-md1250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-md1250.json"
+    },
+    {
+      "id": "generac-industrial-article-md500",
+      "name": "MD500 — Stationary Generator | 500kW | Diesel | 15.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-md500",
+      "recordPath": "equipment/generac-industrial-article-md500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-md500.json"
+    },
+    {
+      "id": "generac-industrial-article-md500-t4",
+      "name": "MD500-T4 — Stationary Generator | 500kW | Diesel | 18.1L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-md500-t4",
+      "recordPath": "equipment/generac-industrial-article-md500-t4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-md500-t4.json"
+    },
+    {
+      "id": "generac-industrial-article-md600",
+      "name": "MD600 — Stationary Generator | 600kW | Diesel | 18.1L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-md600",
+      "recordPath": "equipment/generac-industrial-article-md600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-md600.json"
+    },
+    {
+      "id": "generac-industrial-article-md750-18-1",
+      "name": "MD750-18-1 — Stationary Generator | 750kW | Diesel | 18.1L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-md750-18-1",
+      "recordPath": "equipment/generac-industrial-article-md750-18-1.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-md750-18-1.json"
+    },
+    {
+      "id": "generac-industrial-article-mg500",
+      "name": "MG500 — Stationary Generator | 500kW | Gaseous | 25.8L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-mg500",
+      "recordPath": "equipment/generac-industrial-article-mg500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-mg500.json"
+    },
+    {
+      "id": "generac-industrial-article-mg625",
+      "name": "MG625 — Stationary Generator | 625kW | Gaseous | 33.9L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-mg625",
+      "recordPath": "equipment/generac-industrial-article-mg625.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-mg625.json"
+    },
+    {
+      "id": "generac-industrial-article-mg750",
+      "name": "MG750 — Stationary Generator | 750kW | Gaseous | 33.9L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-mg750",
+      "recordPath": "equipment/generac-industrial-article-mg750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-mg750.json"
+    },
+    {
+      "id": "generac-industrial-article-sd1250",
+      "name": "SD1250 — Stationary Generator | 1250kW | Diesel | 46.0L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd1250",
+      "recordPath": "equipment/generac-industrial-article-sd1250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd1250.json"
+    },
+    {
+      "id": "generac-industrial-article-sd500",
+      "name": "SD500 — Stationary Generator | 500kW | Diesel | 15.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd500",
+      "recordPath": "equipment/generac-industrial-article-sd500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd500.json"
+    },
+    {
+      "id": "generac-industrial-article-sd500-t4",
+      "name": "SD500-T4 — Stationary Generator | 500kW | Diesel | 18.1L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd500-t4",
+      "recordPath": "equipment/generac-industrial-article-sd500-t4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd500-t4.json"
+    },
+    {
+      "id": "generac-industrial-article-sd600",
+      "name": "SD600 — Stationary Generator | 600kW | Diesel | 18.1L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd600",
+      "recordPath": "equipment/generac-industrial-article-sd600.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd600.json"
+    },
+    {
+      "id": "generac-industrial-article-sd750",
+      "name": "SD750 — Stationary Generator | 750kW | Diesel | 18.1L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd750",
+      "recordPath": "equipment/generac-industrial-article-sd750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd750.json"
+    },
+    {
+      "id": "generac-industrial-article-sdmd1000",
+      "name": "SDMD1000 — Stationary Generator | 1000kW | Diesel | 30.6L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sdmd1000",
+      "recordPath": "equipment/generac-industrial-article-sdmd1000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sdmd1000.json"
+    },
+    {
+      "id": "generac-industrial-article-sdmd900",
+      "name": "SDMD900 — Stationary Generator | 900kW | Diesel | 30.6L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sdmd900",
+      "recordPath": "equipment/generac-industrial-article-sdmd900.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sdmd900.json"
+    },
+    {
+      "id": "generac-industrial-article-sg1000",
+      "name": "SG1000 — Stationary Generator | 1000kW | Gaseous | 49.0L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg1000",
+      "recordPath": "equipment/generac-industrial-article-sg1000.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg1000.json"
+    },
+    {
+      "id": "generac-industrial-article-sg500",
+      "name": "SG500 — Stationary Generator | 500kW | Gaseous | 25.8L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg500",
+      "recordPath": "equipment/generac-industrial-article-sg500.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg500.json"
+    },
+    {
+      "id": "generac-industrial-article-sg625",
+      "name": "SG625 — Stationary Generator | 625kW | Gaseous | 33.9L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg625",
+      "recordPath": "equipment/generac-industrial-article-sg625.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg625.json"
+    },
+    {
+      "id": "generac-industrial-article-sg750",
+      "name": "SG750 — Stationary Generator | 750kW | Gaseous | 33.9L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg750",
+      "recordPath": "equipment/generac-industrial-article-sg750.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg750.json"
+    },
+    {
+      "id": "generac-industrial-article-sd080",
+      "name": "SD080 — Stationary Generator | 80kW | Diesel | 4.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd080",
+      "recordPath": "equipment/generac-industrial-article-sd080.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd080.json"
+    },
+    {
+      "id": "generac-industrial-article-sd100",
+      "name": "SD100 — Stationary Generator | 100kW | Diesel | 6.7L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd100",
+      "recordPath": "equipment/generac-industrial-article-sd100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd100.json"
+    },
+    {
+      "id": "generac-industrial-article-sd100-4",
+      "name": "SD100-4 — Stationary Generator | 100kW | Diesel | 6.7L T4F",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd100-4",
+      "recordPath": "equipment/generac-industrial-article-sd100-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd100-4.json"
+    },
+    {
+      "id": "generac-industrial-article-sd130-4",
+      "name": "SD130-4 — Stationary Generator | 130kW | Diesel | 6.7L T4F",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd130-4",
+      "recordPath": "equipment/generac-industrial-article-sd130-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd130-4.json"
+    },
+    {
+      "id": "generac-industrial-article-sd130",
+      "name": "SD130 — Stationary Generator | 130kW | Diesel | 6.7L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd130",
+      "recordPath": "equipment/generac-industrial-article-sd130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd130.json"
+    },
+    {
+      "id": "generac-industrial-article-sd150-4",
+      "name": "SD150-4 — Stationary Generator | 150kW | Diesel | 6.7L T4F",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd150-4",
+      "recordPath": "equipment/generac-industrial-article-sd150-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd150-4.json"
+    },
+    {
+      "id": "generac-industrial-article-sd150",
+      "name": "SD150 — Stationary Generator | 150kW | Diesel | 6.7L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd150",
+      "recordPath": "equipment/generac-industrial-article-sd150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd150.json"
+    },
+    {
+      "id": "generac-industrial-article-sg070",
+      "name": "SG070 — Stationary Generator | 70kW | Gaseous | 4.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg070",
+      "recordPath": "equipment/generac-industrial-article-sg070.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg070.json"
+    },
+    {
+      "id": "generac-industrial-article-sg100",
+      "name": "SG100 — Stationary Generator | 100kW | Gaseous | 8.8L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg100",
+      "recordPath": "equipment/generac-industrial-article-sg100.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg100.json"
+    },
+    {
+      "id": "generac-industrial-article-sg130",
+      "name": "SG130 — Stationary Generator | 130kW | Gaseous | 8.8L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg130",
+      "recordPath": "equipment/generac-industrial-article-sg130.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg130.json"
+    },
+    {
+      "id": "generac-industrial-article-sg150-14-2",
+      "name": "SG150_14_2 — Stationary Generator | 150kW | Gaseous | 14.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg150-14-2",
+      "recordPath": "equipment/generac-industrial-article-sg150-14-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg150-14-2.json"
+    },
+    {
+      "id": "generac-industrial-article-sg150",
+      "name": "SG150 — Stationary Generator | 150kW | Gaseous | 8.8L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg150",
+      "recordPath": "equipment/generac-industrial-article-sg150.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg150.json"
+    },
+    {
+      "id": "generac-industrial-article-sg80-4-5",
+      "name": "SG80_4_5 — Stationary Generator | 80kW | Gaseous | 4.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg80-4-5",
+      "recordPath": "equipment/generac-industrial-article-sg80-4-5.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg80-4-5.json"
+    },
+    {
+      "id": "generac-industrial-article-md300",
+      "name": "MD300 — Stationary Generator | 300kW | Diesel | 10.3L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-md300",
+      "recordPath": "equipment/generac-industrial-article-md300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-md300.json"
+    },
+    {
+      "id": "generac-industrial-article-md400",
+      "name": "MD400 — Stationary Generator | 400kW | Diesel | 12.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-md400",
+      "recordPath": "equipment/generac-industrial-article-md400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-md400.json"
+    },
+    {
+      "id": "generac-industrial-article-mg150-14-2",
+      "name": "MG150_14_2 — Stationary Generator | 150kW | Gaseous | 14.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-mg150-14-2",
+      "recordPath": "equipment/generac-industrial-article-mg150-14-2.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-mg150-14-2.json"
+    },
+    {
+      "id": "generac-industrial-article-mg200",
+      "name": "MG200 — Stationary Generator | 200kW | Gaseous | 14.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-mg200",
+      "recordPath": "equipment/generac-industrial-article-mg200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-mg200.json"
+    },
+    {
+      "id": "generac-industrial-article-mg250",
+      "name": "MG250 — Stationary Generator | 250kW | Gaseous | 14.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-mg250",
+      "recordPath": "equipment/generac-industrial-article-mg250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-mg250.json"
+    },
+    {
+      "id": "generac-industrial-article-mg300",
+      "name": "MG300 — Stationary Generator | 300kW | Gaseous | 14.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-mg300",
+      "recordPath": "equipment/generac-industrial-article-mg300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-mg300.json"
+    },
+    {
+      "id": "generac-industrial-article-mg350",
+      "name": "MG350 — Stationary Generator | 350kW | Gaseous | 21.9L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-mg350",
+      "recordPath": "equipment/generac-industrial-article-mg350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-mg350.json"
+    },
+    {
+      "id": "generac-industrial-article-mg400",
+      "name": "MG400 — Stationary Generator | 400kW | Gaseous | 21.9L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-mg400",
+      "recordPath": "equipment/generac-industrial-article-mg400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-mg400.json"
+    },
+    {
+      "id": "generac-industrial-article-mg450",
+      "name": "MG450 — Stationary Generator | 450kW | Gaseous | 21.9L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-mg450",
+      "recordPath": "equipment/generac-industrial-article-mg450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-mg450.json"
+    },
+    {
+      "id": "generac-industrial-article-sd175-4",
+      "name": "SD175-4 — Stationary Generator | 175kW | Diesel | 6.7L T4F",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd175-4",
+      "recordPath": "equipment/generac-industrial-article-sd175-4.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd175-4.json"
+    },
+    {
+      "id": "generac-industrial-article-sd175",
+      "name": "SD175 — Stationary Generator | 175kW | Diesel | 6.7L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd175",
+      "recordPath": "equipment/generac-industrial-article-sd175.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd175.json"
+    },
+    {
+      "id": "generac-industrial-article-sd200",
+      "name": "SD200 — Stationary Generator | 200kW | Diesel | 8.7L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd200",
+      "recordPath": "equipment/generac-industrial-article-sd200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd200.json"
+    },
+    {
+      "id": "generac-industrial-article-sd230",
+      "name": "SD230 — Stationary Generator | 230kW | Diesel | 8.7L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd230",
+      "recordPath": "equipment/generac-industrial-article-sd230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd230.json"
+    },
+    {
+      "id": "generac-industrial-article-sd250",
+      "name": "SD250 — Stationary Generator | 250kW | Diesel | 8.7L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd250",
+      "recordPath": "equipment/generac-industrial-article-sd250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd250.json"
+    },
+    {
+      "id": "generac-industrial-article-sd275",
+      "name": "SD275 — Stationary Generator | 275kW | Diesel | 10.3L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd275",
+      "recordPath": "equipment/generac-industrial-article-sd275.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd275.json"
+    },
+    {
+      "id": "generac-industrial-article-sd300",
+      "name": "SD300 — Stationary Generator | 300kW | Diesel | 10.3L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd300",
+      "recordPath": "equipment/generac-industrial-article-sd300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd300.json"
+    },
+    {
+      "id": "generac-industrial-article-sd400",
+      "name": "SD400 — Stationary Generator | 400kW | Diesel | 12.5L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd400",
+      "recordPath": "equipment/generac-industrial-article-sd400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd400.json"
+    },
+    {
+      "id": "generac-industrial-article-sd035",
+      "name": "SD035 — Stationary Generator | 35kW | Diesel | 3.3L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd035",
+      "recordPath": "equipment/generac-industrial-article-sd035.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd035.json"
+    },
+    {
+      "id": "generac-industrial-article-sd040",
+      "name": "SD040 — Stationary Generator | 40kW | Diesel | 3.3L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd040",
+      "recordPath": "equipment/generac-industrial-article-sd040.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd040.json"
+    },
+    {
+      "id": "generac-industrial-article-sg230",
+      "name": "SG230 — Stationary Generator | 230kW | Gaseous | 14.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg230",
+      "recordPath": "equipment/generac-industrial-article-sg230.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg230.json"
+    },
+    {
+      "id": "generac-industrial-article-sg250",
+      "name": "SG250 — Stationary Generator | 250kW | Gaseous | 14.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg250",
+      "recordPath": "equipment/generac-industrial-article-sg250.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg250.json"
+    },
+    {
+      "id": "generac-industrial-article-sg275",
+      "name": "SG275 — Stationary Generator | 275kW | Gaseous | 14.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg275",
+      "recordPath": "equipment/generac-industrial-article-sg275.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg275.json"
+    },
+    {
+      "id": "generac-industrial-article-sg300",
+      "name": "SG300 — Stationary Generator | 300kW | Gaseous | 14.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg300",
+      "recordPath": "equipment/generac-industrial-article-sg300.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg300.json"
+    },
+    {
+      "id": "generac-industrial-article-sd050",
+      "name": "SD050 — Stationary Generator | 50kW | Diesel | 3.3L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sd050",
+      "recordPath": "equipment/generac-industrial-article-sd050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sd050.json"
+    },
+    {
+      "id": "generac-industrial-article-sg175",
+      "name": "SG175 — Stationary Generator | 175kW | Gaseous | 14.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg175",
+      "recordPath": "equipment/generac-industrial-article-sg175.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg175.json"
+    },
+    {
+      "id": "generac-industrial-article-sg200",
+      "name": "SG200 — Stationary Generator | 200kW | Gaseous | 14.2L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg200",
+      "recordPath": "equipment/generac-industrial-article-sg200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg200.json"
+    },
+    {
+      "id": "generac-industrial-article-sg350",
+      "name": "SG350 — Stationary Generator | 350kW | Gaseous | 21.9L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg350",
+      "recordPath": "equipment/generac-industrial-article-sg350.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg350.json"
+    },
+    {
+      "id": "generac-industrial-article-sg400",
+      "name": "SG400 — Stationary Generator | 400kW | Gaseous | 21.9L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg400",
+      "recordPath": "equipment/generac-industrial-article-sg400.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg400.json"
+    },
+    {
+      "id": "generac-industrial-article-sg450",
+      "name": "SG450 — Stationary Generator | 450kW | Gaseous | 21.9L",
+      "manufacturer": "Generac Industrial",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/generac-industrial-article-sg450",
+      "recordPath": "equipment/generac-industrial-article-sg450.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/generac-industrial-article-sg450.json"
     }
   ]
 }

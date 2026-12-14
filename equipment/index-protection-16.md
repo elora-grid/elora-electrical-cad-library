@@ -250,3 +250,5 @@
 - [GE Vernova: 760-P5-G5-S5-HI-A10-R — Multilin 750/760 - Legacy](ge-vernova-article-760-p5-g5-s5-hi-a10-r.md)
 - [GE Vernova: 760-P5-G5-S5-HI-A20-R-T — Multilin 750/760 - Legacy](ge-vernova-article-760-p5-g5-s5-hi-a20-r-t.md)
 - [GE Vernova: 760-P5-G5-S5-LO-A20-R — Multilin 750/760 - Legacy](ge-vernova-article-760-p5-g5-s5-lo-a20-r.md)
+- [Schneider Electric: REL52050 discontinued. To order it, click on blue Product Selector button, configure P3U30, and use its output xml file](schneider-electric-article-rel52050.md)
+- [Schneider Electric: REL52502 — P3M30, Motor protection relay](schneider-electric-article-rel52502.md)

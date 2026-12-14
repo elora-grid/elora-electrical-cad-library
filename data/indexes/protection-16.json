@@ -2782,6 +2782,28 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/ge-vernova-article-760-p5-g5-s5-lo-a20-r",
       "recordPath": "equipment/ge-vernova-article-760-p5-g5-s5-lo-a20-r.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/ge-vernova-article-760-p5-g5-s5-lo-a20-r.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52050",
+      "name": "REL52050 discontinued. To order it, click on blue Product Selector button, configure P3U30, and use its output xml file",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52050",
+      "recordPath": "equipment/schneider-electric-article-rel52050.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52050.json"
+    },
+    {
+      "id": "schneider-electric-article-rel52502",
+      "name": "REL52502 — P3M30, Motor protection relay",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-rel52502",
+      "recordPath": "equipment/schneider-electric-article-rel52502.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-rel52502.json"
     }
   ]
 }

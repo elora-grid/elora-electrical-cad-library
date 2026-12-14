@@ -2016,6 +2016,535 @@
       "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/danfoss-article-130b1208",
       "recordPath": "equipment/danfoss-article-130b1208.md",
       "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/danfoss-article-130b1208.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups50kr0b5hs",
+      "name": "GVSUPS50KR0B5HS — Galaxy VS UPS 50kW 400V with N+1 power module, for 5 smart modular 9Ah battery strings, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups50kr0b5hs",
+      "recordPath": "equipment/schneider-electric-article-gvsups50kr0b5hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups50kr0b5hs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups10kfs",
+      "name": "GVSUPS10KFS — Galaxy VS UPS 10kW 208V for External Batteries, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups10kfs",
+      "recordPath": "equipment/schneider-electric-article-gvsups10kfs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups10kfs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups30kb4hs",
+      "name": "GVSUPS30KB4HS — Galaxy VS UPS 30kW 400V, 2 internal 9Ah smart modular battery strings, expandable to 4, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups30kb4hs",
+      "recordPath": "equipment/schneider-electric-article-gvsups30kb4hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups30kb4hs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups30krfs",
+      "name": "GVSUPS30KRFS — Galaxy VS UPS 30kW 208V with N+1 power module for external batteries, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups30krfs",
+      "recordPath": "equipment/schneider-electric-article-gvsups30krfs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups30krfs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvl500kds",
+      "name": "GVL500KDS — Galaxy VL UPS 500 kW, 400/480V, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvl500kds",
+      "recordPath": "equipment/schneider-electric-article-gvl500kds.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvl500kds.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups80k0b5gs",
+      "name": "GVSUPS80K0B5GS — Galaxy VS UPS 80kW 480V for up to 5 internal 9Ah smart modular battery strings, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups80k0b5gs",
+      "recordPath": "equipment/schneider-electric-article-gvsups80k0b5gs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups80k0b5gs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups40kb4hs",
+      "name": "GVSUPS40KB4HS — Zasilacz UPS Galaxy VS 40 kW, 400 V, 2 wewnętrzne modułowe baterie akumulatorów 9 Ah, rozszerzalne do 4 modułów",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups40kb4hs",
+      "recordPath": "equipment/schneider-electric-article-gvsups40kb4hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups40kb4hs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups60k0b5hs",
+      "name": "GVSUPS60K0B5HS — Galaxy VS UPS 60kW 400V for up to 5 internal 9Ah smart modular battery strings, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups60k0b5hs",
+      "recordPath": "equipment/schneider-electric-article-gvsups60k0b5hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups60k0b5hs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups80kb5hs",
+      "name": "GVSUPS80KB5HS — Zasilacz UPS Galaxy VS 80 kW, 400 V, 3 wewnętrzne modułowe inteligentne baterie szeregowo połączonych akumulatorów 9 Ah, rozszerzalne do 5, usługa rozruchu 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups80kb5hs",
+      "recordPath": "equipment/schneider-electric-article-gvsups80kb5hs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups80kb5hs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups40k0b5fs",
+      "name": "GVSUPS40K0B5FS — UPS Galaxy VS de 40 kW y 208 V para hasta 5 series de baterías internas modulares inteligentes de 9 Ah, puesta en marcha 5 x 8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups40k0b5fs",
+      "recordPath": "equipment/schneider-electric-article-gvsups40k0b5fs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups40k0b5fs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups40krfs",
+      "name": "GVSUPS40KRFS — Galaxy VS UPS 40kW 208V with N+1 power module for external batteries, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups40krfs",
+      "recordPath": "equipment/schneider-electric-article-gvsups40krfs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups40krfs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups50kb5fs",
+      "name": "GVSUPS50KB5FS — Galaxy VS UPS 50kW 208V, 3 internal 9Ah smart modular battery strings, expandable to 5, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups50kb5fs",
+      "recordPath": "equipment/schneider-electric-article-gvsups50kb5fs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups50kb5fs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups50krfs",
+      "name": "GVSUPS50KRFS — Galaxy VS UPS 50kW 208V with N+1 power module for external batteries, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups50krfs",
+      "recordPath": "equipment/schneider-electric-article-gvsups50krfs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups50krfs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups60kfs",
+      "name": "GVSUPS60KFS — Galaxy VS 60kW 208V for external batteries, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups60kfs",
+      "recordPath": "equipment/schneider-electric-article-gvsups60kfs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups60kfs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsopt008",
+      "name": "GVSOPT008 — Galaxy VS Seismic kit for Maintenance Bypass Cabinet with Transfomer",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsopt008",
+      "recordPath": "equipment/schneider-electric-article-gvsopt008.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsopt008.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsopt016",
+      "name": "GVSOPT016 — Galaxy VS Seismic Kit for 1970mm tall UPS or modular battery cabinet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsopt016",
+      "recordPath": "equipment/schneider-electric-article-gvsopt016.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsopt016.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsopt025",
+      "name": "GVSOPT025 — Galaxy VS Seismic Kit for 1970mm (77.6in) tall auxiliary cabinet",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsopt025",
+      "recordPath": "equipment/schneider-electric-article-gvsopt025.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsopt025.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups40k0b4gs",
+      "name": "GVSUPS40K0B4GS — Galaxy VS UPS 40kW 480V for up to 4 internal 9Ah smart modular battery strings, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups40k0b4gs",
+      "recordPath": "equipment/schneider-electric-article-gvsups40k0b4gs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups40k0b4gs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups40krgs",
+      "name": "GVSUPS40KRGS — Galaxy VS UPS 40kW 480V with N+1 power module for external batteries, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups40krgs",
+      "recordPath": "equipment/schneider-electric-article-gvsups40krgs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups40krgs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups50k150gs",
+      "name": "GVSUPS50K150GS — Galaxy VS UPS 50kW 480V scalable to 150kW for external batteries, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups50k150gs",
+      "recordPath": "equipment/schneider-electric-article-gvsups50k150gs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups50k150gs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups50kb4gs",
+      "name": "GVSUPS50KB4GS — Galaxy VS UPS 50kW 480V, 2 internal 9Ah smart modular battery strings, expandable to 4, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups50kb4gs",
+      "recordPath": "equipment/schneider-electric-article-gvsups50kb4gs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups50kb4gs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups50krgs",
+      "name": "GVSUPS50KRGS — Galaxy VS UPS 50kW 480V with N+1 power module for external batteries, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups50krgs",
+      "recordPath": "equipment/schneider-electric-article-gvsups50krgs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups50krgs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups60k0b5gs",
+      "name": "GVSUPS60K0B5GS — Galaxy VS UPS 60kW 480V for up to 5 internal 9Ah smart modular battery strings, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups60k0b5gs",
+      "recordPath": "equipment/schneider-electric-article-gvsups60k0b5gs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups60k0b5gs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups60kb5gs",
+      "name": "GVSUPS60KB5GS — Galaxy VS UPS 60kW 480V, 3 internal 9Ah smart modular battery strings, expandable to 5, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups60kb5gs",
+      "recordPath": "equipment/schneider-electric-article-gvsups60kb5gs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups60kb5gs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups60kgs",
+      "name": "GVSUPS60KGS — Galaxy VS UPS 60kW 480V for External Batteries, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups60kgs",
+      "recordPath": "equipment/schneider-electric-article-gvsups60kgs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups60kgs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups60krgs",
+      "name": "GVSUPS60KRGS — Galaxy VS UPS 60kW 480V with N+1 power module for external batteries, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups60krgs",
+      "recordPath": "equipment/schneider-electric-article-gvsups60krgs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups60krgs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups80kb5gs",
+      "name": "GVSUPS80KB5GS — Galaxy VS UPS 80kW 480V, 3 internal 9Ah smart modular battery strings, expandable to 5, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups80kb5gs",
+      "recordPath": "equipment/schneider-electric-article-gvsups80kb5gs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups80kb5gs.json"
+    },
+    {
+      "id": "schneider-electric-article-gvsups80krgs",
+      "name": "GVSUPS80KRGS — Galaxy VS UPS 80kW 480V with N+1 power module for external batteries, Start-up 5x8",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-gvsups80krgs",
+      "recordPath": "equipment/schneider-electric-article-gvsups80krgs.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-gvsups80krgs.json"
+    },
+    {
+      "id": "legrand-article-414945",
+      "name": "414945 — Alimentation modulaire EMS CX³ 500mA 12V= stabilisé - 1 module",
+      "manufacturer": "Legrand",
+      "formats": [
+        "DWG",
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/legrand-article-414945",
+      "recordPath": "equipment/legrand-article-414945.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/legrand-article-414945.json"
+    },
+    {
+      "id": "delta-electronics-article-dph-120k",
+      "name": "DPH-120K — DPH Series UPS, Three Phase, 20 – 80/120 kVA",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-dph-120k",
+      "recordPath": "equipment/delta-electronics-article-dph-120k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-dph-120k.json"
+    },
+    {
+      "id": "delta-electronics-article-dph-80k",
+      "name": "DPH-80K — DPH Series UPS, Three Phase, 20 – 80/120 kVA",
+      "manufacturer": "Delta Electronics",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/delta-electronics-article-dph-80k",
+      "recordPath": "equipment/delta-electronics-article-dph-80k.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/delta-electronics-article-dph-80k.json"
+    },
+    {
+      "id": "bender-article-b94053110",
+      "name": "B94053110 — STEP-PS/1 AC/24 DC/0.5",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94053110",
+      "recordPath": "equipment/bender-article-b94053110.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94053110.json"
+    },
+    {
+      "id": "bender-article-b94053111",
+      "name": "B94053111 — STEP-PS/1 AC/24 DC/1.75",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94053111",
+      "recordPath": "equipment/bender-article-b94053111.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94053111.json"
+    },
+    {
+      "id": "bender-article-b94053112",
+      "name": "B94053112 — STEP-PS/1 AC/24 DC/4.2",
+      "manufacturer": "Bender",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/bender-article-b94053112",
+      "recordPath": "equipment/bender-article-b94053112.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/bender-article-b94053112.json"
+    },
+    {
+      "id": "circutor-article-m8401a",
+      "name": "M8401A. — MYeBOX-PS480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8401a",
+      "recordPath": "equipment/circutor-article-m8401a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8401a.json"
+    },
+    {
+      "id": "circutor-article-m8441a",
+      "name": "M8441A. — MYeBOX-PSN480",
+      "manufacturer": "Circutor",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/circutor-article-m8441a",
+      "recordPath": "equipment/circutor-article-m8441a.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/circutor-article-m8441a.json"
+    },
+    {
+      "id": "schneider-electric-article-lv833593sp",
+      "name": "LV833593SP — Ersatzbatterie für Auslösesystem Micrologic X",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv833593sp",
+      "recordPath": "equipment/schneider-electric-article-lv833593sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv833593sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv850060sp",
+      "name": "LV850060SP — Voltage power supply, MasterPact MTZ1/MTZ2/MTZ3, MicroLogic X, VPS module, 24VDC output, spare part",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv850060sp",
+      "recordPath": "equipment/schneider-electric-article-lv850060sp.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv850060sp.json"
+    },
+    {
+      "id": "schneider-electric-article-lv454441",
+      "name": "LV454441 — external power supply module, input voltage 48 V DC to 60 V DC, output voltage 24 V DC, output current 1 A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv454441",
+      "recordPath": "equipment/schneider-electric-article-lv454441.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv454441.json"
+    },
+    {
+      "id": "schneider-electric-article-lv454444",
+      "name": "LV454444 — External power supply module, input voltage 200VAC to 240VAC 50/60Hz, output voltage 24VDC, output current 1A",
+      "manufacturer": "Schneider Electric",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/schneider-electric-article-lv454444",
+      "recordPath": "equipment/schneider-electric-article-lv454444.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/schneider-electric-article-lv454444.json"
+    },
+    {
+      "id": "kehua-article-kr331200",
+      "name": "KR331200 — KR33 Series",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-kr331200",
+      "recordPath": "equipment/kehua-article-kr331200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-kr331200.json"
+    },
+    {
+      "id": "kehua-article-mr33120",
+      "name": "MR33120 — MR33(30kW module) Series",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-mr33120",
+      "recordPath": "equipment/kehua-article-mr33120.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-mr33120.json"
+    },
+    {
+      "id": "kehua-article-mr331200",
+      "name": "MR331200 — MR33(100kW module) Series",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-mr331200",
+      "recordPath": "equipment/kehua-article-mr331200.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-mr331200.json"
+    },
+    {
+      "id": "kehua-article-kr40kva-rm",
+      "name": "KR40KVA-RM — KR-RM Series",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-kr40kva-rm",
+      "recordPath": "equipment/kehua-article-kr40kva-rm.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-kr40kva-rm.json"
+    },
+    {
+      "id": "kehua-article-fr-uk33500-12p",
+      "name": "FR-UK33500-12P_/_ — FR-UK33 Series",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-fr-uk33500-12p",
+      "recordPath": "equipment/kehua-article-fr-uk33500-12p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-fr-uk33500-12p.json"
+    },
+    {
+      "id": "kehua-article-fr-uk3360",
+      "name": "FR-UK3360_/_ — FR-UK33 Series",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-fr-uk3360",
+      "recordPath": "equipment/kehua-article-fr-uk3360.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-fr-uk3360.json"
+    },
+    {
+      "id": "kehua-article-fr-uk33600-12p",
+      "name": "FR-UK33600-12P — FR-UK33 Series",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-fr-uk33600-12p",
+      "recordPath": "equipment/kehua-article-fr-uk33600-12p.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-fr-uk33600-12p.json"
+    },
+    {
+      "id": "kehua-article-fr-uk3380",
+      "name": "FR-UK3380_/_ — FR-UK33 Series",
+      "manufacturer": "Kehua",
+      "formats": [
+        "PDF"
+      ],
+      "canonicalUrl": "https://eloragrid.ai/equipment-library/equipment/kehua-article-fr-uk3380",
+      "recordPath": "equipment/kehua-article-fr-uk3380.md",
+      "jsonUrl": "https://eloragrid.ai/tools/cad-library/entries/kehua-article-fr-uk3380.json"
     }
   ]
 }

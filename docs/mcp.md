@@ -5,7 +5,7 @@ Add `https://mcp.eloragrid.ai/mcp` to your MCP client using Streamable HTTP. One
 - [Elora API & MCP](https://mcp.eloragrid.ai/docs): connection instructions and examples.
 - [Official guide for agents](https://mcp.eloragrid.ai/docs/agents.md): current tools, workflows, permissions and credits.
 
-Public equipment searches, datasheets and manuals need no Elora login. Private workspace tools require OAuth consent on the same connection. Your agent application may ask you to approve the connection or individual calls. Drawing generation uses your Elora credits; public catalogue queries do not start AI work. Follow each file’s current access policy for downloads.
+Searching equipment and reading file, datasheet and manual details need no Elora login. Downloading a file needs a free agent key (the `create_agent_key` tool) or Elora sign-in. Private workspace tools require OAuth consent on the same connection. Your agent application may ask you to approve the connection or individual calls. Drawing generation uses your Elora credits; public catalogue queries do not start AI work. Follow each file’s current access policy for downloads.
 
 Use `search_cad` to find the exact model, then `get_cad_equipment` with the returned `equipment_id` for its available resources and published previews. Include the Elora equipment page alongside download links and preserve manufacturer attribution. Missing documents mean none is verified in the library, not that none exists.
 

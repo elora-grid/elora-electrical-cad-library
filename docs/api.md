@@ -34,13 +34,15 @@ POST selection bodies contain only `{"artifact_ids":["record-id:file-id"]}`. Thi
 
 Selection results distinguish file availability from caller eligibility. Download only results with `status=ready` and `eligibility.allowed=true`; follow each blocked result's `next_action`. Planning reserves no quota, and actual downloads recheck access and allowances.
 
-The v1 access policy allows a limited anonymous trial for standard manufacturer originals, reviewed public equivalents, datasheets and manuals. Website downloads require email registration. Reviewed exclusive conversions require a verified CAD account and separate scoped agent consent. Read the artifact’s current access result rather than inferring availability from this snapshot. Stable links renew short-lived attachments; verify delivered bytes against the artifact/delivery SHA-256, and source bytes against the original SHA-256.
+Searching and reading metadata need no login. Downloading any file needs a registered email: standard manufacturer originals, reviewed public equivalents, datasheets and manuals need a free agent key through the API and MCP, or email registration on the website. There is no unregistered download allowance. A file's `access: "public"` names the kind of file, not a download without registration. Reviewed exclusive conversions require a verified CAD account and separate scoped agent consent. Read the artifact’s current access result rather than inferring availability from this snapshot. Stable links renew short-lived attachments; verify delivered bytes against the artifact/delivery SHA-256, and source bytes against the original SHA-256.
 
 Hosted file bytes are delivered through `eloragrid.ai`, with Google Cloud Storage behind the service. A CAD API download may redirect to a short-lived Elora attachment URL; follow it without forwarding Authorization. PDF downloads normally stream directly. `?response=json` returns a readable download note and an Elora attachment link for the same admission. Manufacturer-source links and capacity fallbacks can leave Elora. Preview images are separate and can use public Google Cloud URLs. Save the stable API URL, not the temporary attachment.
 
-Public artifact access remains subject to delivery allowances. Once the
-anonymous allowance is used, `401 registration_required` directs the caller to
-reusable email registration. Follow current capabilities and allowance responses
+Public artifact access remains subject to delivery allowances. Without an agent
+key, a download answers `401 registration_required` and its `next_action` gives
+the one request that creates a free key (`POST /api/cad/v1/agent-keys`). A new
+registration can download its first 5 files immediately, then up to 60 files per
+24 hours once its email is confirmed. Follow current capabilities and allowance responses
 for registered file windows, daily byte safeguards and verified existing paid-plan
 access. Metadata and public MCP discovery do not require registration.
 
